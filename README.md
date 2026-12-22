@@ -17,15 +17,15 @@ A rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 
 
 ## Layout
 - **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 7 in (178 mm) storage space between them, reached through rounded slots in the front, back and end aprons. Corners are chamfered 3 in so the arms can come out of them.
-- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued face to face and stood on edge: 3 in tall x 1-1/2 in wide x 33 in long, so the deep direction resists vertical bending. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box. The front-right and back-left arms run on the bottom skin; the other two hang under the top skin, so the pairs cross without touching.
-- **Anchors:** a 12 in smooth 3/8 in steel pin stands in a 5-layer plywood riser at the end of each arm, held by a shaft collar on top (glue it in or add a second collar under the arm). The Maslow belt end ring drops over it; the pin reaches about 4 in above the work surface.
-- **Lock:** with the arm out, a 3/8 x 3 in clevis pin goes across the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.
+- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued face to face and stood on edge (3 in deep x 1-1/2 in wide), so the deep direction resists vertical bending. The outer end of each arm's profile turns up into a post with a 45 degree gusset, so the belt anchor sits just above the work surface without a separate riser. The front-right and back-left arms run on the bottom skin and rise about 5 in at the end; the other two hang under the top skin and kick up about 1 in. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box, and the pairs cross without touching.
+- **Belt end holders (3D printed):** a fork screwed to the top of each arm's post with two #10 x 1-1/4 in screws. The belt end ring (10 mm hole, 20 mm round end, about 16 mm thick) goes between the jaws on a 3/8 x 4 in clevis pin that drops through both jaws into a 3/8 in hole drilled in the post. The 60 mm gap lets the ring float to its belt height (about 7/8 to 2-5/8 in above the top). The STL is in the Belt End Holder molecule's Export; print it on its back wall to avoid supports.
+- **Lock:** with the arm out, a 3/8 x 4 in clevis pin goes across the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.
 - **Below:** four drawers on 22 in full-extension slides (left bay), a shelf and open storage sized for the Mini (right bay).
 - **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge.
 - **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.
 
 ## Inputs
-- `Arm_Extension` (slider, 0 to 11.5 in in 1/2 in steps): 0 pushes all four arms in, with the anchor pins just past the corners; 11.5 in pulls them out to the cutting position, with the pins 12 in past the corners. The Mini placeholder's belts follow the anchors.
+- `Arm_Extension` (slider, 0 to 10 in, in 1/2 in steps): 0 pushes all four arms in, with the holders 2 in past the corners; 10 in pulls them out to the cutting position, with the belt pins 12 in past the corners. The Mini placeholder's belts follow the anchors.
 - Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).
 
 ## Notes
@@ -33,7 +33,7 @@ A rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 
 - The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).
 - Dog holes directly over the two arms that run under the top skin are left out, because the arms block them.
 - When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.
-- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout; see the Cut Sheets molecule.
+- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout; see the Cut Sheets molecule. The belt holders are tagged 3d printed.
 
 
 

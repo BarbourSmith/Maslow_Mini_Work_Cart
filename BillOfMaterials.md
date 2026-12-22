@@ -2,9 +2,8 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Everbilt 3/8 in x 4 ft plain steel round rod, cut into four 12 in anchor pins|1|$10.92|https://www.homedepot.com/p/Everbilt-3-8-in-x-4-ft-Plain-Steel-Solid-Round-Rod-0008/332734010|
-|Hillman 3/8 in x 3 in single-hole clevis pins, 5-pack (beam lock; add hitch pin clips)|1|$8.48|https://www.homedepot.com/p/Hillman-3-8-in-x-3-in-Single-Hole-Clevis-Pin-5-Pack-883479/204726495|
+|#10 x 1-1/4 in zinc Phillips flat head wood screws, 100-pack (belt holders)|1|$11.44|https://www.homedepot.com/p/10-x-1-1-4-in-Zinc-Plated-Phillips-Flat-Head-Wood-Screw-100-Pack-801892/204275484|
 |Drawer Slide 22 inches|4|$152.00|https://www.mcmaster.com/11435A14/|
-|Global GSC-037-Z 3/8 in bore set-screw shaft collar, zinc-plated steel|4|$5.80|https://www.zoro.com/global-gsc-037-z-set-screw-collar-gsc-037-z/i/G6759200/|
 |POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)|1|$50.00|https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/|
-|Total: |11|$227.20| |
+|Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (4 arm locks + 4 belt holders; add 4 hitch pin clips for the locks)|1|$14.96|https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/|
+|Total: |7|$228.40| |
