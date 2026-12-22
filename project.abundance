@@ -11594,8 +11594,8 @@
         },
         {
           "atomType": "CutOrient",
-          "x": 0.4173,
-          "y": 0.7114,
+          "x": 0.4187,
+          "y": 0.7082,
           "uniqueID": "id-3852",
           "name": "Cut Orient",
           "ioValues": [
@@ -12161,8 +12161,8 @@
         },
         {
           "atomType": "CutLayout",
-          "x": 0.6958,
-          "y": 0.7222,
+          "x": 0.6997,
+          "y": 0.7243,
           "uniqueID": "id-3871",
           "name": "Cut Layout",
           "ioValues": [
