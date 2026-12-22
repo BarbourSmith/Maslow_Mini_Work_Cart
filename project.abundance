@@ -12684,8 +12684,8 @@
         },
         {
           "atomType": "CutOrient",
-          "x": 0.4117,
-          "y": 0.7222,
+          "x": 0.4173,
+          "y": 0.7114,
           "uniqueID": "id-3852",
           "name": "Cut Orient",
           "ioValues": [
@@ -12736,8 +12736,8 @@
         },
         {
           "atomType": "CutLayout",
-          "x": 0.6958,
-          "y": 0.3222,
+          "x": 0.6944,
+          "y": 0.3072,
           "uniqueID": "id-3855",
           "name": "Cut Layout",
           "ioValues": [
@@ -13076,8 +13076,8 @@
         },
         {
           "atomType": "CutLayout",
-          "x": 0.6958,
-          "y": 0.5222,
+          "x": 0.6984,
+          "y": 0.5174,
           "uniqueID": "id-3863",
           "name": "Cut Layout",
           "ioValues": [
