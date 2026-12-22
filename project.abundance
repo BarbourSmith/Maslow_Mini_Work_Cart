@@ -127,8 +127,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -232,8 +231,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 473.5,
-                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
+                      "ioValue": 501.65,
+                      "currentEquation": "Work_Height - 368.9 - 3*Ply"
                     }
                   ]
                 },
@@ -254,13 +253,12 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 226.5,
-                      "currentEquation": "190.5 + 2*Ply"
+                      "ioValue": 208.5,
+                      "currentEquation": "190.5 + Ply"
                     }
                   ]
                 },
@@ -355,8 +353,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 473.5,
-                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
+                      "ioValue": 501.65,
+                      "currentEquation": "Work_Height - 368.9 - 3*Ply"
                     }
                   ]
                 },
@@ -372,8 +370,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -382,8 +379,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 226.5,
-                      "currentEquation": "190.5 + 2*Ply"
+                      "ioValue": 208.5,
+                      "currentEquation": "190.5 + Ply"
                     }
                   ]
                 },
@@ -495,17 +492,15 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 700,
+                      "ioValue": 710.15,
                       "currentEquation": "Work_Height - 2*Ply - 178.4"
                     }
                   ]
@@ -601,8 +596,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 473.5,
-                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
+                      "ioValue": 501.65,
+                      "currentEquation": "Work_Height - 368.9 - 3*Ply"
                     }
                   ]
                 },
@@ -618,8 +613,8 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 30.149999999999977,
+                      "currentEquation": "Cart_Length/2 - 1.5*Ply - 603.25"
                     },
                     {
                       "name": "yDist",
@@ -628,8 +623,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 226.5,
-                      "currentEquation": "190.5 + 2*Ply"
+                      "ioValue": 208.5,
+                      "currentEquation": "190.5 + Ply"
                     }
                   ]
                 },
@@ -702,8 +697,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 633.4,
-                      "currentEquation": "Cart_Length/2 - 1.5*Ply"
+                      "ioValue": 603.25
                     },
                     {
                       "name": "y length",
@@ -741,8 +735,8 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 325.7,
-                      "currentEquation": "Cart_Length/4 - Ply/4"
+                      "ioValue": 340.775,
+                      "currentEquation": "Cart_Length/2 - Ply - 603.25/2"
                     },
                     {
                       "name": "yDist",
@@ -751,8 +745,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 454.25,
-                      "currentEquation": "190.5 + 2*Ply + (Work_Height - 368.9 - 5*Ply)/2"
+                      "ioValue": 450.325,
+                      "currentEquation": "190.5 + Ply + (Work_Height - 368.9 - 4*Ply)/2"
                     }
                   ]
                 },
@@ -800,33 +794,6 @@
             {
               "atomType": "Move",
               "x": 0.2825,
-              "y": 0.1333,
-              "uniqueID": "id-1201",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": 18,
-                  "currentEquation": "Ply"
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.2825,
               "y": 0.2889,
               "uniqueID": "id-1207",
               "ioValues": [
@@ -841,13 +808,11 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -892,10 +857,6 @@
                 {
                   "name": "Shape8",
                   "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape9",
-                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -914,11 +875,6 @@
             }
           ],
           "allConnectors": [
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-1075",
-              "ap2ID": "id-1201"
-            },
             {
               "ap2Name": "Shape 1",
               "ap1ID": "id-1075",
@@ -952,11 +908,6 @@
             {
               "ap2Name": "Shape8",
               "ap1ID": "id-1180",
-              "ap2ID": "id-1213"
-            },
-            {
-              "ap2Name": "Shape2",
-              "ap1ID": "id-1201",
               "ap2ID": "id-1213"
             },
             {
@@ -1083,8 +1034,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 473.5,
-                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
+                      "ioValue": 501.65,
+                      "currentEquation": "Work_Height - 368.9 - 3*Ply"
                     }
                   ]
                 },
@@ -1100,8 +1051,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -1110,8 +1060,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 226.5,
-                      "currentEquation": "190.5 + 2*Ply"
+                      "ioValue": 208.5,
+                      "currentEquation": "190.5 + Ply"
                     }
                   ]
                 },
@@ -1206,8 +1156,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 473.5,
-                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
+                      "ioValue": 501.65,
+                      "currentEquation": "Work_Height - 368.9 - 3*Ply"
                     }
                   ]
                 },
@@ -1233,8 +1183,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 226.5,
-                      "currentEquation": "190.5 + 2*Ply"
+                      "ioValue": 208.5,
+                      "currentEquation": "190.5 + Ply"
                     }
                   ]
                 },
@@ -1296,13 +1246,11 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -1607,13 +1555,11 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
@@ -1705,8 +1651,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -1762,8 +1707,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -1771,8 +1715,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -1984,8 +1927,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -2011,8 +1953,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -2038,8 +1979,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -2065,8 +2005,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 }
               ]
             },
@@ -2362,17 +2301,15 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 896.4,
+                      "ioValue": 906.55,
                       "currentEquation": "Work_Height - Ply"
                     }
                   ]
@@ -2382,7 +2319,7 @@
                   "x": 0.6958,
                   "y": 0.5,
                   "uniqueID": "id-1882",
-                  "name": "cnc 18mm blank C",
+                  "name": "panel saw + cnc 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -2390,7 +2327,7 @@
                     }
                   ],
                   "tags": [
-                    "cnc 18mm blank C"
+                    "panel saw + cnc 18mm"
                   ]
                 },
                 {
@@ -2793,13 +2730,11 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3154,8 +3089,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -3163,8 +3097,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -3840,13 +3773,11 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             }
                           ]
                         },
@@ -3866,13 +3797,11 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             }
                           ]
                         },
@@ -3999,8 +3928,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -4009,7 +3937,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 807.1999999999999,
+                          "ioValue": 817.3499999999999,
                           "currentEquation": "Work_Height - Ply - 89.2"
                         }
                       ]
@@ -4019,7 +3947,7 @@
                       "x": 0.825,
                       "y": 0.5,
                       "uniqueID": "id-2780",
-                      "name": "cnc 18mm blank B",
+                      "name": "panel saw + cnc 18mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -4027,7 +3955,7 @@
                         }
                       ],
                       "tags": [
-                        "cnc 18mm blank B"
+                        "panel saw + cnc 18mm"
                       ]
                     }
                   ],
@@ -4082,8 +4010,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "yDist",
@@ -4092,8 +4019,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4392,12 +4318,11 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 807.1999999999999,
+                          "ioValue": 817.3499999999999,
                           "currentEquation": "Work_Height - Ply - 89.2"
                         }
                       ]
@@ -4407,7 +4332,7 @@
                       "x": 0.825,
                       "y": 0.5,
                       "uniqueID": "id-2848",
-                      "name": "cnc 18mm blank B",
+                      "name": "panel saw + cnc 18mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -4415,7 +4340,7 @@
                         }
                       ],
                       "tags": [
-                        "cnc 18mm blank B"
+                        "panel saw + cnc 18mm"
                       ]
                     }
                   ],
@@ -4475,13 +4400,11 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ]
                 },
@@ -4723,7 +4646,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -4750,7 +4673,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -4801,7 +4724,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -4828,7 +4751,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -5064,17 +4987,15 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 718,
+                          "ioValue": 728.15,
                           "currentEquation": "Work_Height - Ply - 178.4"
                         }
                       ]
@@ -5343,8 +5264,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
@@ -5450,7 +5370,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 539.75
+                          "ioValue": 457.2
                         },
                         {
                           "name": "y length",
@@ -5487,7 +5407,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -381.525
+                          "ioValue": -340.25
                         },
                         {
                           "name": "yDist",
@@ -5495,8 +5415,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -5607,7 +5526,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": 546.1
+                              "ioValue": 457.2
                             },
                             {
                               "name": "y length",
@@ -5627,7 +5546,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -365.65
+                              "ioValue": -321.2
                             },
                             {
                               "name": "yDist",
@@ -5635,8 +5554,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             }
                           ]
                         },
@@ -5692,8 +5610,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -5718,13 +5635,11 @@
                                 },
                                 {
                                   "name": "distY",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "distZ",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ],
                               "topLevel": false,
@@ -6152,8 +6067,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -6161,8 +6075,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -6171,7 +6084,7 @@
                       "x": 0.67,
                       "y": 0.5,
                       "uniqueID": "id-4822",
-                      "name": "cnc 18mm blank B",
+                      "name": "panel saw + cnc 18mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -6179,7 +6092,7 @@
                         }
                       ],
                       "tags": [
-                        "cnc 18mm blank B"
+                        "panel saw + cnc 18mm"
                       ]
                     },
                     {
@@ -6358,13 +6271,11 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "zDist",
@@ -6460,8 +6371,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "yDist",
@@ -6665,8 +6575,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "yDist",
@@ -6819,13 +6728,11 @@
                         },
                         {
                           "name": "distY",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "distZ",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ],
                       "topLevel": false,
@@ -7156,13 +7063,11 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     }
@@ -7272,7 +7177,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 718,
+                  "ioValue": 728.15,
                   "currentEquation": "Work_Height - Ply - 178.4"
                 }
               ]
@@ -7323,7 +7228,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 718,
+                  "ioValue": 728.15,
                   "currentEquation": "Work_Height - Ply - 178.4"
                 }
               ]
@@ -7398,7 +7303,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 896.4,
+                  "ioValue": 906.55,
                   "currentEquation": "Work_Height - Ply"
                 }
               ]
@@ -7449,7 +7354,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 896.4,
+                  "ioValue": 906.55,
                   "currentEquation": "Work_Height - Ply"
                 }
               ]
@@ -7606,8 +7511,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -7647,8 +7551,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -7712,8 +7615,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -7829,7 +7731,7 @@
                           "x": 0.794,
                           "y": 0.5,
                           "uniqueID": "id-3954",
-                          "name": "cnc 18mm blank A",
+                          "name": "cnc arm 18mm",
                           "ioValues": [
                             {
                               "name": "geometry",
@@ -7837,7 +7739,7 @@
                             }
                           ],
                           "tags": [
-                            "cnc 18mm blank A"
+                            "cnc arm 18mm"
                           ]
                         },
                         {
@@ -7892,8 +7794,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -7918,13 +7819,11 @@
                                 },
                                 {
                                   "name": "distY",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "distZ",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ],
                               "topLevel": false,
@@ -8666,13 +8565,11 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -8822,13 +8719,11 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             }
@@ -8880,8 +8775,7 @@
                               "ioValues": [
                                 {
                                   "name": "x length",
-                                  "ioValue": 10,
-                                  "currentEquation": "10"
+                                  "ioValue": 10
                                 },
                                 {
                                   "name": "y length",
@@ -8921,8 +8815,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "zDist",
@@ -9018,8 +8911,7 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "zDist",
@@ -9143,8 +9035,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -9168,8 +9059,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 }
                               ]
                             },
@@ -9456,13 +9346,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "zDist",
@@ -9510,13 +9398,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "zDist",
@@ -9702,13 +9588,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "zDist",
@@ -9756,13 +9640,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
+                              "ioValue": 0
                             },
                             {
                               "name": "zDist",
@@ -9908,8 +9790,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -9933,8 +9814,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         }
                       ]
                     },
@@ -10027,8 +9907,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "zDist",
@@ -10106,7 +9985,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -10157,7 +10036,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -10208,7 +10087,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -10259,7 +10138,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 718,
+                      "ioValue": 728.15,
                       "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
@@ -10544,7 +10423,7 @@
       "y": 0.5333,
       "uniqueID": "id-110",
       "name": "Work_Height",
-      "value": 914.4
+      "value": 924.55
     },
     {
       "atomType": "Constant",
@@ -10694,13 +10573,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
@@ -10848,8 +10725,7 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": 0
                 },
                 {
                   "name": "zDist",
@@ -11043,17 +10919,15 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "zDist",
-              "ioValue": 914.4,
+              "ioValue": 924.55,
               "currentEquation": "Work_Height"
             }
           ]
@@ -11280,8 +11154,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
@@ -11290,8 +11163,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 531.3,
-              "currentEquation": "190.5 + 2*Ply + 304.8"
+              "ioValue": 513.3,
+              "currentEquation": "190.5 + Ply + 304.8"
             }
           ]
         },
@@ -11307,8 +11180,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "yDist",
@@ -11317,8 +11189,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 531.3,
-              "currentEquation": "190.5 + 2*Ply + 304.8"
+              "ioValue": 513.3,
+              "currentEquation": "190.5 + Ply + 304.8"
             }
           ]
         },
@@ -11481,7 +11353,7 @@
           "x": 0.1275,
           "y": 0.3222,
           "uniqueID": "id-3837",
-          "name": "Extract cnc 18mm blank A",
+          "name": "Extract cnc arm 18mm",
           "ioValues": [
             {
               "name": "geometry",
@@ -11490,7 +11362,7 @@
           ],
           "tagIndex": 0,
           "selectedTags": [
-            "cnc 18mm blank A"
+            "cnc arm 18mm"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -11500,7 +11372,7 @@
           "x": 0.1275,
           "y": 0.5222,
           "uniqueID": "id-3840",
-          "name": "Extract cnc 18mm blank B",
+          "name": "Extract panel saw + cnc 18mm",
           "ioValues": [
             {
               "name": "geometry",
@@ -11509,7 +11381,7 @@
           ],
           "tagIndex": 0,
           "selectedTags": [
-            "cnc 18mm blank B"
+            "panel saw + cnc 18mm"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -11519,7 +11391,7 @@
           "x": 0.1275,
           "y": 0.7222,
           "uniqueID": "id-3843",
-          "name": "Extract cnc 18mm blank C",
+          "name": "Extract panel saw 18mm, panel saw + cnc 18mm, cnc arm 18mm",
           "ioValues": [
             {
               "name": "geometry",
@@ -11528,7 +11400,9 @@
           ],
           "tagIndex": 0,
           "selectedTags": [
-            "cnc 18mm blank C"
+            "panel saw 18mm",
+            "panel saw + cnc 18mm",
+            "cnc arm 18mm"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -11635,6 +11509,15 @@
           ],
           "orientations": [
             {
+              "downwardFaceIndex": 136,
+              "faceCount": 138,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
               "downwardFaceIndex": 16,
               "faceCount": 18,
               "faceNormal": [
@@ -11707,7 +11590,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 8
+          "orientationsForHashed": 9
         },
         {
           "atomType": "CutOrient",
@@ -11723,6 +11606,96 @@
           ],
           "orientations": [
             {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
               "downwardFaceIndex": 136,
               "faceCount": 138,
               "faceNormal": [
@@ -11730,9 +11703,234 @@
                 0,
                 -1
               ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                -0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865476,
+                0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865474,
+                -0.7071067811865477,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 16,
+              "faceCount": 18,
+              "faceNormal": [
+                0,
+                1,
+                -1.1102230246251565e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 16,
+              "faceCount": 18,
+              "faceNormal": [
+                0,
+                1,
+                -1.1102230246251565e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                -1.0000000000000004,
+                -2.2204460492503136e-16,
+                -4.930380657631324e-32
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                -1.0000000000000004,
+                -2.2204460492503136e-16,
+                -4.930380657631324e-32
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 20,
+              "faceCount": 22,
+              "faceNormal": [
+                0.5,
+                0.8660254037844386,
+                -2.478074198696142e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.49999999999999994,
+                -0.8660254037844387,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 20,
+              "faceCount": 22,
+              "faceNormal": [
+                -0.5000000000000002,
+                -0.866025403784439,
+                -3.033185711008721e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.49999999999999994,
+                0.8660254037844388,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 20,
+              "faceCount": 22,
+              "faceNormal": [
+                0.5,
+                -0.8660254037844386,
+                2.3392963206179975e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.5000000000000003,
+                0.8660254037844389,
+                -1.1829179713786698e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 20,
+              "faceCount": 22,
+              "faceNormal": [
+                -0.5,
+                0.8660254037844393,
+                1.9329264897387941e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.5000000000000003,
+                -0.8660254037844396,
+                -3.1696191514317643e-17
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                0.49999999999999994,
+                0.8660254037844387,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                0.49999999999999994,
+                0.8660254037844387,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                -0.49999999999999994,
+                -0.8660254037844388,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                -0.49999999999999994,
+                -0.8660254037844388,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                -0.49999999999999994,
+                0.8660254037844387,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                -0.49999999999999994,
+                0.8660254037844387,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                0.49999999999999994,
+                -0.8660254037844388,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 13,
+              "faceCount": 15,
+              "faceNormal": [
+                0.49999999999999994,
+                -0.8660254037844388,
+                -1.11022302462516e-16
+              ]
             }
           ],
-          "orientationsForHashed": 1
+          "orientationsForHashed": 36
         },
         {
           "atomType": "CutLayout",
@@ -11747,15 +11945,15 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 1114.4
+              "ioValue": 215.9
             },
             {
               "name": "Sheet Height",
-              "ioValue": 818.1
+              "ioValue": 787.4
             },
             {
               "name": "Part Padding",
-              "ioValue": 8
+              "ioValue": 2
             },
             {
               "name": "Orientations",
@@ -11763,75 +11961,87 @@
             },
             {
               "name": "Search Time (minutes)",
-              "ioValue": 4
+              "ioValue": 1
             }
           ],
           "placements": [
             [
               {
-                "id": 4,
-                "rotate": 90,
-                "translate": {
-                  "x": 383.95001220703125,
-                  "y": 105.19999694824219
-                }
-              },
-              {
-                "id": 1,
+                "id": 7,
                 "rotate": 0,
                 "translate": {
-                  "x": 873.0999755859375,
-                  "y": 383.95001220703125
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 270,
-                "translate": {
-                  "x": 383.95001220703125,
-                  "y": 293.3599853515625
-                }
-              },
-              {
-                "id": 6,
-                "rotate": 90,
-                "translate": {
-                  "x": 383.95001220703125,
-                  "y": 503.72998046875
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
                 }
               }
             ],
             [
               {
-                "id": 7,
-                "rotate": 90,
-                "translate": {
-                  "x": 383.95001220703125,
-                  "y": 105.19999694824219
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 270,
-                "translate": {
-                  "x": 383.95001220703125,
-                  "y": 293.3699951171875
-                }
-              },
-              {
                 "id": 0,
-                "rotate": 90,
+                "rotate": 0,
                 "translate": {
-                  "x": 383.95001220703125,
-                  "y": 503.77001953125
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
                 }
-              },
+              }
+            ],
+            [
               {
                 "id": 5,
-                "rotate": 270,
+                "rotate": 180,
                 "translate": {
-                  "x": 383.95001220703125,
-                  "y": 691.9600219726562
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 6,
+                "rotate": 180,
+                "translate": {
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 3,
+                "rotate": 180,
+                "translate": {
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 2,
+                "rotate": 180,
+                "translate": {
+                  "x": 102.19000244140625,
+                  "y": 380.95001220703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 1,
+                "rotate": 0,
+                "translate": {
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 4,
+                "rotate": 0,
+                "translate": {
+                  "x": 102.19999694824219,
+                  "y": 380.95001220703125
                 }
               }
             ]
@@ -11856,11 +12066,11 @@
             },
             {
               "name": "Sheet Height",
-              "ioValue": 397.9
+              "ioValue": 1219.2
             },
             {
               "name": "Part Padding",
-              "ioValue": 8
+              "ioValue": 25
             },
             {
               "name": "Orientations",
@@ -11877,66 +12087,72 @@
                 "id": 0,
                 "rotate": 90,
                 "translate": {
-                  "x": 588.7000122070312,
-                  "y": 93.69999694824219
-                }
-              },
-              {
-                "id": 1,
-                "rotate": 270,
-                "translate": {
-                  "x": 588.7000122070312,
-                  "y": 281.0999755859375
+                  "x": 673.4000854492188,
+                  "y": 368.5999755859375
                 }
               },
               {
                 "id": 2,
-                "rotate": 270,
-                "translate": {
-                  "x": 1461.300048828125,
-                  "y": 93.69999694824219
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 270,
-                "translate": {
-                  "x": 1461.300048828125,
-                  "y": 281.0999755859375
-                }
-              },
-              {
-                "id": 6,
                 "rotate": 90,
                 "translate": {
-                  "x": 2022.7398681640625,
-                  "y": 93.69999694824219
+                  "x": 597.2000122070312,
+                  "y": 839.3800048828125
                 }
               },
               {
-                "id": 7,
-                "rotate": 270,
+                "id": 1,
+                "rotate": 90,
                 "translate": {
-                  "x": 2022.739990234375,
-                  "y": 281.0999755859375
-                }
-              }
-            ],
-            [
-              {
-                "id": 4,
-                "rotate": 270,
-                "translate": {
-                  "x": 277.5400085449219,
-                  "y": 93.69999694824219
+                  "x": 597.2000122070312,
+                  "y": 1043.75
                 }
               },
               {
                 "id": 5,
+                "rotate": 0,
+                "translate": {
+                  "x": 1384.77001953125,
+                  "y": 951.5799560546875
+                }
+              },
+              {
+                "id": 6,
                 "rotate": 270,
                 "translate": {
-                  "x": 277.5400085449219,
-                  "y": 281.0999755859375
+                  "x": 1588.4000244140625,
+                  "y": 607.77001953125
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 90,
+                "translate": {
+                  "x": 1639.199951171875,
+                  "y": 403.3800048828125
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 270,
+                "translate": {
+                  "x": 1639.2000732421875,
+                  "y": 198.97999572753906
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 180,
+                "translate": {
+                  "x": 1589.159912109375,
+                  "y": 951.56005859375
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 180,
+                "translate": {
+                  "x": 1793.5400390625,
+                  "y": 951.5799560546875
                 }
               }
             ]
@@ -11956,15 +12172,15 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 1346.2
+              "ioValue": 2440.4
             },
             {
               "name": "Sheet Height",
-              "ioValue": 736.6
+              "ioValue": 4725.2
             },
             {
               "name": "Part Padding",
-              "ioValue": 8
+              "ioValue": 0
             },
             {
               "name": "Orientations",
@@ -11981,8 +12197,288 @@
                 "id": 0,
                 "rotate": 90,
                 "translate": {
-                  "x": 664.9000854492188,
-                  "y": 360.10003662109375
+                  "x": 661.4,
+                  "y": 3152.45
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 0,
+                "translate": {
+                  "x": 1575.8,
+                  "y": 356.6
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 0,
+                "translate": {
+                  "x": 2080.625,
+                  "y": 356.6
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 90,
+                "translate": {
+                  "x": 643.4,
+                  "y": 2337.4
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 90,
+                "translate": {
+                  "x": 661.4,
+                  "y": 1727.8
+                }
+              },
+              {
+                "id": 5,
+                "rotate": 0,
+                "translate": {
+                  "x": 1575.8,
+                  "y": 1718.8
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 0,
+                "translate": {
+                  "x": 2131.425,
+                  "y": 1718.8
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 90,
+                "translate": {
+                  "x": 661.4,
+                  "y": 966.2
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 0,
+                "translate": {
+                  "x": 1369.425,
+                  "y": 966.2
+                }
+              },
+              {
+                "id": 9,
+                "rotate": 0,
+                "translate": {
+                  "x": 1461.5,
+                  "y": 966.2
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 90,
+                "translate": {
+                  "x": 661.4,
+                  "y": 356.6
+                }
+              },
+              {
+                "id": 11,
+                "rotate": 0,
+                "translate": {
+                  "x": 2351.625,
+                  "y": 90.2
+                }
+              },
+              {
+                "id": 12,
+                "rotate": 0,
+                "translate": {
+                  "x": 2388.8,
+                  "y": 90.2
+                }
+              },
+              {
+                "id": 13,
+                "rotate": 0,
+                "translate": {
+                  "x": 2351.625,
+                  "y": 271.775
+                }
+              },
+              {
+                "id": 14,
+                "rotate": 0,
+                "translate": {
+                  "x": 2388.8,
+                  "y": 271.775
+                }
+              },
+              {
+                "id": 15,
+                "rotate": 90,
+                "translate": {
+                  "x": 585.2,
+                  "y": 3653.875
+                }
+              },
+              {
+                "id": 16,
+                "rotate": 90,
+                "translate": {
+                  "x": 1756.775,
+                  "y": 3653.875
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 90,
+                "translate": {
+                  "x": 1604.375,
+                  "y": 3270.75
+                }
+              },
+              {
+                "id": 18,
+                "rotate": 90,
+                "translate": {
+                  "x": 1604.375,
+                  "y": 3452.325
+                }
+              },
+              {
+                "id": 19,
+                "rotate": 90,
+                "translate": {
+                  "x": 1626.575,
+                  "y": 2394.85
+                }
+              },
+              {
+                "id": 20,
+                "rotate": 90,
+                "translate": {
+                  "x": 2198.1,
+                  "y": 1023.65
+                }
+              },
+              {
+                "id": 21,
+                "rotate": 90,
+                "translate": {
+                  "x": 1737.725,
+                  "y": 1023.65
+                }
+              },
+              {
+                "id": 22,
+                "rotate": 90,
+                "translate": {
+                  "x": 2115.55,
+                  "y": 3270.75
+                }
+              },
+              {
+                "id": 23,
+                "rotate": 90,
+                "translate": {
+                  "x": 2195.95,
+                  "y": 2394.85
+                }
+              },
+              {
+                "id": 24,
+                "rotate": 90,
+                "translate": {
+                  "x": 2115.55,
+                  "y": 3452.325
+                }
+              },
+              {
+                "id": 25,
+                "rotate": 90,
+                "translate": {
+                  "x": 229.6,
+                  "y": 4203.8
+                }
+              },
+              {
+                "id": 26,
+                "rotate": 90,
+                "translate": {
+                  "x": 689.975,
+                  "y": 4203.8
+                }
+              },
+              {
+                "id": 27,
+                "rotate": 90,
+                "translate": {
+                  "x": 229.6,
+                  "y": 4385.375
+                }
+              },
+              {
+                "id": 28,
+                "rotate": 90,
+                "translate": {
+                  "x": 1902.825,
+                  "y": 823.325
+                }
+              },
+              {
+                "id": 29,
+                "rotate": 90,
+                "translate": {
+                  "x": 1682.675,
+                  "y": 2194.525
+                }
+              },
+              {
+                "id": 30,
+                "rotate": 90,
+                "translate": {
+                  "x": 1718.675,
+                  "y": 2851.35
+                }
+              },
+              {
+                "id": 31,
+                "rotate": 90,
+                "translate": {
+                  "x": 1718.675,
+                  "y": 3070.425
+                }
+              },
+              {
+                "id": 32,
+                "rotate": 90,
+                "translate": {
+                  "x": 394.7,
+                  "y": 3854.425
+                }
+              },
+              {
+                "id": 33,
+                "rotate": 90,
+                "translate": {
+                  "x": 1185.275,
+                  "y": 3854.425
+                }
+              },
+              {
+                "id": 34,
+                "rotate": 90,
+                "translate": {
+                  "x": 1975.85,
+                  "y": 3854.425
+                }
+              },
+              {
+                "id": 35,
+                "rotate": 90,
+                "translate": {
+                  "x": 394.7,
+                  "y": 4585.7
                 }
               }
             ]

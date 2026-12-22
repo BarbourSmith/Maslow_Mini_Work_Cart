@@ -55,5 +55,7 @@ On a 4 x 8 CNC bed both B strips fit side by side in one setup, and so do both A
 - When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.
 - Plywood parts are tagged by how they're cut: `panel saw 18mm` for the rectangles, and `cnc 18mm blank A`, `B` and `C` for the CNC parts. The belt holders are tagged 3d printed.
 
+__GEOMETRY_INPUT__
+
 
 
