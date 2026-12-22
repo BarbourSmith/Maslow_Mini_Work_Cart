@@ -12150,8 +12150,8 @@
                     },
                     {
                       "atomType": "Move",
-                      "x": 0.515,
-                      "y": 0.3722,
+                      "x": 0.5165,
+                      "y": 0.346,
                       "uniqueID": "id-8975",
                       "ioValues": [
                         {
@@ -12160,8 +12160,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -13277,8 +13276,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",
@@ -14326,8 +14324,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 0
                         },
                         {
                           "name": "yDist",

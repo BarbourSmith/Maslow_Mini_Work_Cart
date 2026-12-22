@@ -52,7 +52,5 @@ The corner fillers are small; cut them on a table or miter saw if the panel saw 
 - When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.
 - Plywood parts are tagged by how they're made: `panel saw 18mm` (sawn only, including the arm layers) and `panel saw + cnc 18mm` (sawn, then holes or slots on the CNC). The belt holders are tagged 3d printed.
 
-__GEOMETRY_INPUT__
-
 
 
