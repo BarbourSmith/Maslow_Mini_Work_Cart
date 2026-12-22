@@ -11080,7 +11080,7 @@
             },
             {
               "atomType": "ExtractTag",
-              "x": 0.1275,
+              "x": 0.3406,
               "y": 0.5,
               "uniqueID": "id-8659",
               "name": "Extract panel saw 18mm, panel saw + cnc 18mm",
@@ -11100,7 +11100,7 @@
             },
             {
               "atomType": "CutOrient",
-              "x": 0.3406,
+              "x": 0.5537,
               "y": 0.5,
               "uniqueID": "id-8660",
               "name": "Cut Orient",
@@ -11422,7 +11422,7 @@
             },
             {
               "atomType": "CutLayout",
-              "x": 0.5537,
+              "x": 0.7669,
               "y": 0.5,
               "uniqueID": "id-8661",
               "name": "Cut Layout",
@@ -11740,50 +11740,28 @@
               "options": []
             },
             {
-              "atomType": "Label",
-              "x": 0.7669,
-              "y": 0.5889,
-              "uniqueID": "id-8710",
+              "atomType": "Text",
+              "x": 0.1275,
+              "y": 0.1333,
+              "uniqueID": "id-8722",
               "ioValues": [
                 {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
+                  "name": "Font Size",
+                  "ioValue": 60
                 },
                 {
-                  "name": "text",
-                  "ioValue": ""
+                  "name": "Text",
+                  "ioValue": "TOP SKIN",
+                  "currentEquation": "TOP SKIN"
                 },
                 {
-                  "name": "startPosition",
-                  "ioValue": [
-                    0,
-                    0,
-                    0
-                  ]
-                },
-                {
-                  "name": "endPosition",
-                  "ioValue": [
-                    10,
-                    10,
-                    0
-                  ]
-                },
-                {
-                  "name": "color",
-                  "ioValue": "#3F3CDD",
-                  "currentEquation": "#3F3CDD"
-                },
-                {
-                  "name": "offset",
-                  "ioValue": 0
+                  "name": "Font Family",
+                  "ioValue": "ROBOTO",
+                  "currentEquation": "ROBOTO"
                 }
               ],
-              "anchorModes": {
-                "start": "point",
-                "end": "point"
-              },
-              "textMode": "measure"
+              "fontFamily": "ROBOTO",
+              "selectedFontIndex": 0
             }
           ],
           "allConnectors": [
@@ -11801,11 +11779,6 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-8661",
               "ap2ID": "id-8657"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-8661",
-              "ap2ID": "id-8710"
             },
             {
               "ap2Name": "geometry",
