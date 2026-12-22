@@ -3,7 +3,8 @@
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
 |#10 x 1-1/4 in zinc Phillips flat head wood screws, 100-pack (belt holders)|1|$11.44|https://www.homedepot.com/p/10-x-1-1-4-in-Zinc-Plated-Phillips-Flat-Head-Wood-Screw-100-Pack-801892/204275484|
-|Drawer Slide 22 inches|4|$152.00|https://www.mcmaster.com/11435A14/|
+|McMaster 61125K71 five-arm comfort-grip knob, 5/16-18 x 1-1/2 in steel stud, 1-7/8 in head (arm lock bolts)|8|$36.16|https://www.mcmaster.com/61125K71/|
+|McMaster 90192A161 5/16-18 hex-drive threaded inserts for wood, zinc-plated steel, 10-pack (arm lock bolts; 15/32 in drill, 8 mm hex key)|1|$17.10|https://www.mcmaster.com/90192A161/|
 |POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)|1|$50.00|https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/|
-|Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (4 arm locks + 4 belt holders; add 4 hitch pin clips for the locks)|1|$14.96|https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/|
-|Total: |7|$228.40| |
+|Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (belt holders)|1|$15.00|https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/|
+|Total: |12|$129.70| |
