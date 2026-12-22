@@ -3,11 +3,8 @@
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
 |6 in total-lock swivel plate caster, polyurethane wheel, 4 x 4-1/2 in plate|4|$0.00||
-|1-1/2 in x 36 in 14-gauge perforated square steel tube (cut to 30 in)|4|$0.00||
-|1-1/4 in x 36 in 14-gauge perforated square steel tube (cut to 32 in)|4|$0.00||
-|3/8-16 x 8 in hex bolt, zinc (belt anchor pin)|4|$0.00||
-|3/8 in bore set-screw shaft collar|4|$0.00||
-|5/16-18 x 2-1/2 in carriage bolt, zinc (beam lock)|4|$0.00||
-|5/16-18 female thread star knob (beam lock)|4|$0.00||
+|3/8 in x 4 in clevis pin with hitch pin clip (beam lock)|4|$0.00||
+|3/8-16 x 10 in hex bolt, zinc (belt anchor pin)|4|$0.00||
+|3/8 in bore set-screw shaft collar, zinc-plated steel|4|$0.00||
 |Drawer Slide 22 inches|4|$152.00|https://www.mcmaster.com/11435A14/|
-|Total: |32|$152.00| |
+|Total: |20|$152.00| |
