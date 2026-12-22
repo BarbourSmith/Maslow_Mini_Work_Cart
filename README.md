@@ -13,19 +13,19 @@
 
  # Maslow Mini Work Cart
 
-A rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms, drawers and open shelves below, and a rack on the back for 24 x 48 in sheets.
+A rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms that bolt in place every 2 in, a big open bay and shelves below, and a rack on the back for 24 x 48 in sheets.
 
 ## Layout
 - **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 7 in (178 mm) space between them. The arm sleeves and a center rib divide that space into storage pockets: a triangle at each end and two along the front and back, reached through rounded slots in the aprons. Corners are chamfered 3 in so the arms can come out of them, and a small filler strip closes each corner beside its arm.
-- **Anchor arms:** four arms slide out of the corners at 30 degrees to the long sides, so they reach farther along the cart than across it. Each is two layers of 3/4 in plywood glued face to face and standing on edge the full depth of the top box (about 7 in deep x 1-1/2 in wide), so it is stiff in the vertical direction. Because the arms are full depth they don't cross: they meet in a >< pattern, and each is as long as fits (about 30 in overall). Pushed in, the inner ends of facing arms stop about 3/8 in apart near the middle, with about 24 in of each arm inside the top; pulled out to the cutting position, about 14 in stays inside. The outer end turns up about 1 in into a post with a 45 degree gusset, so the belt holder sits just above the work surface. Each arm slides between two full-depth 1/2 in plywood guides glued between the skins, which also stiffen the top like extra ribs.
+- **Anchor arms:** four arms slide out of the corners at 30 degrees to the long sides, so they reach farther along the cart than across it. Each is two layers of 3/4 in plywood glued face to face and standing on edge the full depth of the top box (about 7 in deep x 1-1/2 in wide), so it is stiff in the vertical direction. Because the arms are full depth they don't cross: they meet in a >< pattern, and each is as long as fits (about 30 in overall). Pushed in, the inner ends of facing arms stop about 3/8 in apart near the middle, with about 24 in of each arm inside the top; pulled out to the cutting position, about 14 in stays inside. The outer end turns up about 1 in into a post with a 45 degree gusset, so the belt holder sits just above the work surface. Each arm slides between a full-depth 1/2 in plywood guide on its apron side and a 3/4 in bolt board on the side facing the end of the cart, both glued between the skins, so they also stiffen the top like extra ribs.
+- **Bolt boards and lock knobs:** each bolt board is 21-1/2 x 7 in with a row of eight 3/8 in holes 2 in apart, cut on the CNC so they line up exactly. Each arm has two 5/16-18 threaded inserts, 4 in apart, in its face toward the board. At every 2 in of travel, from pushed in (0) to fully out (10 in), both inserts line up with holes in the board. Two knobs with 5/16-18 x 1-1/2 in studs go through the board into the inserts and pull the arm tight against the board: the arm can't slide, rattle or flex in its sleeve, and the holes set how far it sticks out. The knobs face the triangle pocket at each end of the cart, so you reach them through the end apron's slot: 3 to 6 in in when the arm is fully out, 11 to 15 in in when it is pushed in. With both knobs out, an arm slides all the way out of its sleeve.
 - **Belt end holders (3D printed):** a fork screwed to the top of each arm's post with two #10 x 1-1/4 in screws. The belt end ring (10 mm hole, 20 mm round end, about 16 mm thick) goes between the jaws on a 3/8 x 4 in clevis pin that drops through both jaws into a 3/8 in hole drilled in the post. The 60 mm gap lets the ring float to its belt height (about 7/8 to 2-5/8 in above the top). The STL is in the Belt End Holder molecule's Export; print it on its back wall to avoid supports.
-- **Lock:** a 3/8 x 4 in clevis pin goes through the arm just outside the corner, parallel to the chamfered face, and bears on the corner so belt tension can't pull the arm in. Drill two 3/8 in holes through each arm 10 in apart (one for pushed in, one for pulled out), angled 15 degrees off square so the pin lies parallel to the corner face. With the pin out, an arm slides all the way out of its sleeve.
-- **Below:** four drawers on 22 in full-extension slides (left bay); a shelf and open storage in the right bay, whose two openings are about 9 in high, so the Mini (about 8-1/4 in tall) fits on either.
+- **Below:** the left bay is one open space, about 25 in wide, 18-5/8 in high and 27-1/4 in deep. The right bay has a shelf, so its two openings are about 9 in high; the Mini (about 8-1/4 in tall) fits on either shelf or in the open bay.
 - **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge; its wall is the same 18-5/8 in height as the cabinet sides.
 - **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.
 
 ## Cutting
-Buy four 4 x 8 sheets of 3/4 in plywood, one of 1/2 in and one of 1/4 in. Every plain rectangle is cut on a panel saw. Only the parts with holes, slots or a shaped profile go to the CNC, and they are cut from the offcuts the panel saw leaves (blanks A, B and C below). Sizes allow a 1/8 in kerf; the millimeter sizes in the model are exact.
+Buy four 4 x 8 sheets of 3/4 in plywood and a 2 x 4 ft panel of 1/2 in plywood. Every plain rectangle is cut on a panel saw. Only the parts with holes, slots or a shaped profile go to the CNC, and they are cut from the offcuts the panel saw leaves (blanks A, B and C below). Sizes allow a 1/8 in kerf; the millimeter sizes in the model are exact.
 
 **3/4 in, panel saw**
 | Sheet | First cut | Then cut | CNC blanks and spare |
@@ -38,26 +38,24 @@ Buy four 4 x 8 sheets of 3/4 in plywood, one of 1/2 in and one of 1/4 in. Every 
 Cut the small Corner Fillers and Rack Ends on a table or miter saw if the panel saw won't take pieces that small.
 
 **3/4 in, CNC** (the Cut Sheets molecule has one layout per blank, sized to the blank)
-- Blank A, two 43-7/8 x 32-3/16 in pieces: the 8 arm layers, four per piece.
-- Blank B, two 96 x 15-11/16 in strips: the 2 long aprons, 2 end aprons and 4 drawer fronts.
+- Blank A, two 43-7/8 x 32-3/16 in pieces: the 8 arm layers, four per piece. Each layer has the two 11.5 mm insert holes; glue the pairs with the holes lined up, then drive the inserts (8 mm hex key) into the face that will sit against the bolt board.
+- Blank B, two 96 x 15-11/16 in strips: the 2 long aprons, 2 end aprons and 4 bolt boards. One strip takes the four aprons and two boards; the other takes the last two boards and leaves about 74 x 15-5/8 in spare.
 - Blank C, one 53 x 29 in piece: the top skin with its dog holes and chamfered corners.
 On a 4 x 8 CNC bed both B strips fit side by side in one setup, and so do both A pieces.
 
-**1/2 in, panel saw:** rip two 7 in strips and crosscut 8 Sleeve Guides at 22 in. Rip three 3-5/16 in strips and crosscut 8 Drawer Sides at 22 in and 4 Drawer Backs at 23 in. About a 23 in strip is left.
-
-**1/4 in, panel saw:** rip one 23-15/16 in strip and crosscut 4 Drawer Bottoms at 22 in. About a 24 in strip is left.
+**1/2 in, panel saw:** rip two 7 in strips from the 2 x 4 ft panel and crosscut two 22 in Sleeve Guides from each.
 
 ## Inputs
-- `Arm_Extension` (slider, 0 to 10 in, in 1/2 in steps): 0 pushes all four arms in, with the holders 2 in past the corners; 10 in pulls them out to the cutting position, with the belt pins 12 in past the corners. The Mini placeholder's belts follow the anchors.
+- `Arm_Extension` (slider, 0 to 10 in, in 2 in steps, one per bolt position): 0 pushes all four arms in, with the holders 2 in past the corners; 10 in pulls them out to the cutting position, with the belt pins 12 in past the corners. The lock knobs and the Mini placeholder's belts follow the arms.
 - Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).
 
 ## Notes
 - Work surface height assumes a 7.5 in caster mounting height. Check yours and adjust `Work_Height` if needed.
 - The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).
-- Dog holes over the arm sleeves are left out (64 of the 84-hole grid remain), because the arms and guides block them.
-- Doorways: with the arms pushed in, the cart is about 59 x 34-5/8 in and 39-3/8 in tall to the top of the holders. With the two front arms slid out of their sleeves it is about 32-1/4 in deep, set by the base, which runs under the sheet rack.
+- Dog holes over the arm sleeves are left out (64 of the 84-hole grid remain), because the arms, guides and bolt boards block them.
+- Doorways: with the arms pushed in, the cart is about 59 x 34-5/8 in and 39-3/8 in tall to the top of the holders. With the two front arms unbolted and slid out of their sleeves it is about 32-1/4 in deep, set by the base, which runs under the sheet rack.
 - When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.
-- Plywood parts are tagged by how they're cut: `panel saw 18mm`, `panel saw 12mm` and `panel saw 6mm` for the rectangles, and `cnc 18mm blank A`, `B` and `C` for the CNC parts. The belt holders are tagged 3d printed.
+- Plywood parts are tagged by how they're cut: `panel saw 18mm` and `panel saw 12mm` for the rectangles, and `cnc 18mm blank A`, `B` and `C` for the CNC parts. The belt holders are tagged 3d printed.
 
 
 
