@@ -3875,7 +3875,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 50.8
+                          "ioValue": 39.7
                         }
                       ]
                     },
@@ -3915,7 +3915,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -25.4
+                          "ioValue": -19.85
                         },
                         {
                           "name": "yDist",
@@ -3980,11 +3980,11 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 101.6
+                          "ioValue": 98.4
                         },
                         {
                           "name": "y length",
-                          "ioValue": 114.3
+                          "ioValue": 111.1
                         }
                       ]
                     },
@@ -4078,7 +4078,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 63.5
+                          "ioValue": 54
                         },
                         {
                           "name": "y length",
@@ -4135,7 +4135,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 54
+                          "ioValue": 44
                         },
                         {
                           "name": "y length",
@@ -4288,27 +4288,28 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "6 in total-lock swivel plate caster, polyurethane wheel, 4 x 4-1/2 in plate",
-                      "currentEquation": "6 in total-lock swivel plate caster, polyurethane wheel, 4 x 4-1/2 in plate"
+                      "ioValue": "POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)",
+                      "currentEquation": "POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)"
                     },
                     {
                       "name": "Number Needed",
-                      "ioValue": 1
+                      "ioValue": 0.25
                     },
                     {
                       "name": "Cost (USD)",
-                      "ioValue": 0
+                      "ioValue": 12.4975
                     },
                     {
                       "name": "Source Link",
-                      "ioValue": ""
+                      "ioValue": "https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/",
+                      "currentEquation": "https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/"
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "6 in total-lock swivel plate caster, polyurethane wheel, 4 x 4-1/2 in plate",
-                    "numberNeeded": 1,
-                    "costUSD": 0,
-                    "source": ""
+                    "BOMitemName": "POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)",
+                    "numberNeeded": 0.25,
+                    "costUSD": 12.4975,
+                    "source": "https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/"
                   }
                 }
               ],
@@ -9858,27 +9859,28 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "3/8 in x 4 in clevis pin with hitch pin clip (beam lock)",
-                          "currentEquation": "3/8 in x 4 in clevis pin with hitch pin clip (beam lock)"
+                          "ioValue": "Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)",
+                          "currentEquation": "Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)"
                         },
                         {
                           "name": "Number Needed",
-                          "ioValue": 1
+                          "ioValue": 0.25
                         },
                         {
                           "name": "Cost (USD)",
-                          "ioValue": 0
+                          "ioValue": 3.7475
                         },
                         {
                           "name": "Source Link",
-                          "ioValue": ""
+                          "ioValue": "https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/",
+                          "currentEquation": "https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/"
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "3/8 in x 4 in clevis pin with hitch pin clip (beam lock)",
-                        "numberNeeded": 1,
-                        "costUSD": 0,
-                        "source": ""
+                        "BOMitemName": "Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)",
+                        "numberNeeded": 0.25,
+                        "costUSD": 3.7475,
+                        "source": "https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/"
                       }
                     }
                   ],
@@ -10190,12 +10192,11 @@
                           "ioValues": [
                             {
                               "name": "number of sides",
-                              "ioValue": 6,
-                              "currentEquation": "6"
+                              "ioValue": 32
                             },
                             {
                               "name": "diameter",
-                              "ioValue": 16.5
+                              "ioValue": 22.2
                             }
                           ]
                         },
@@ -10211,7 +10212,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 6.35
+                              "ioValue": 5.2
                             }
                           ]
                         },
@@ -10237,7 +10238,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": -6.35
+                              "ioValue": -5.2
                             }
                           ]
                         },
@@ -10313,8 +10314,8 @@
                             },
                             {
                               "name": "Item Name",
-                              "ioValue": "3/8-16 x 10 in hex bolt, zinc (belt anchor pin)",
-                              "currentEquation": "3/8-16 x 10 in hex bolt, zinc (belt anchor pin)"
+                              "ioValue": "Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)",
+                              "currentEquation": "Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)"
                             },
                             {
                               "name": "Number Needed",
@@ -10322,18 +10323,19 @@
                             },
                             {
                               "name": "Cost (USD)",
-                              "ioValue": 0
+                              "ioValue": 2.21
                             },
                             {
                               "name": "Source Link",
-                              "ioValue": ""
+                              "ioValue": "https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647",
+                              "currentEquation": "https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647"
                             }
                           ],
                           "BOMitem": {
-                            "BOMitemName": "3/8-16 x 10 in hex bolt, zinc (belt anchor pin)",
+                            "BOMitemName": "Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)",
                             "numberNeeded": 1,
-                            "costUSD": 0,
-                            "source": ""
+                            "costUSD": 2.21,
+                            "source": "https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647"
                           }
                         }
                       ],
@@ -10511,8 +10513,8 @@
                             },
                             {
                               "name": "Item Name",
-                              "ioValue": "3/8 in bore set-screw shaft collar, zinc-plated steel",
-                              "currentEquation": "3/8 in bore set-screw shaft collar, zinc-plated steel"
+                              "ioValue": "Global GSC-037-Z 3/8 in bore set-screw shaft collar, zinc-plated steel",
+                              "currentEquation": "Global GSC-037-Z 3/8 in bore set-screw shaft collar, zinc-plated steel"
                             },
                             {
                               "name": "Number Needed",
@@ -10520,18 +10522,19 @@
                             },
                             {
                               "name": "Cost (USD)",
-                              "ioValue": 0
+                              "ioValue": 1.45
                             },
                             {
                               "name": "Source Link",
-                              "ioValue": ""
+                              "ioValue": "https://www.zoro.com/global-gsc-037-z-set-screw-collar-gsc-037-z/i/G6759200/",
+                              "currentEquation": "https://www.zoro.com/global-gsc-037-z-set-screw-collar-gsc-037-z/i/G6759200/"
                             }
                           ],
                           "BOMitem": {
-                            "BOMitemName": "3/8 in bore set-screw shaft collar, zinc-plated steel",
+                            "BOMitemName": "Global GSC-037-Z 3/8 in bore set-screw shaft collar, zinc-plated steel",
                             "numberNeeded": 1,
-                            "costUSD": 0,
-                            "source": ""
+                            "costUSD": 1.45,
+                            "source": "https://www.zoro.com/global-gsc-037-z-set-screw-collar-gsc-037-z/i/G6759200/"
                           }
                         }
                       ],
@@ -11749,8 +11752,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 927.1,
-              "currentEquation": "Work_Height + 12.7"
+              "ioValue": 914.4,
+              "currentEquation": "Work_Height"
             }
           ]
         }
@@ -11825,7 +11828,7 @@
         {
           "atomType": "Output",
           "x": 0.98,
-          "y": 0.3937,
+          "y": 0.5222,
           "uniqueID": "id-2616",
           "ioValues": [
             {
@@ -11837,7 +11840,7 @@
         {
           "atomType": "Molecule",
           "x": 0.05,
-          "y": 0.475,
+          "y": 0.5222,
           "uniqueID": "id-2618",
           "name": "Sheet 24 x 48",
           "topLevel": false,
@@ -11941,36 +11944,9 @@
           "fileTypeVersion": 1
         },
         {
-          "atomType": "Move",
-          "x": 0.2825,
-          "y": 0.375,
-          "uniqueID": "id-2636",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 0,
-              "currentEquation": "0"
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
-            },
-            {
-              "name": "zDist",
-              "ioValue": 914.4,
-              "currentEquation": "Work_Height"
-            }
-          ]
-        },
-        {
           "atomType": "Rotate",
           "x": 0.2825,
-          "y": 0.575,
+          "y": 0.5222,
           "uniqueID": "id-2642",
           "ioValues": [
             {
@@ -11994,7 +11970,7 @@
         {
           "atomType": "Move",
           "x": 0.515,
-          "y": 0.4733,
+          "y": 0.4222,
           "uniqueID": "id-2648",
           "ioValues": [
             {
@@ -12021,7 +11997,7 @@
         {
           "atomType": "Move",
           "x": 0.515,
-          "y": 0.6733,
+          "y": 0.6222,
           "uniqueID": "id-2654",
           "ioValues": [
             {
@@ -12048,7 +12024,7 @@
         {
           "atomType": "Assembly",
           "x": 0.7475,
-          "y": 0.3937,
+          "y": 0.5222,
           "uniqueID": "id-2660",
           "ioValues": [
             {
@@ -12066,10 +12042,6 @@
             {
               "name": "Shape3",
               "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         }
@@ -12078,17 +12050,7 @@
         {
           "ap2Name": "geometry",
           "ap1ID": "id-2618",
-          "ap2ID": "id-2636"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-2618",
           "ap2ID": "id-2642"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-2636",
-          "ap2ID": "id-2660"
         },
         {
           "ap2Name": "geometry",
@@ -12162,6 +12124,21 @@
       "selectedTags": [],
       "includeUntagged": false,
       "notKeepOut": true
+    },
+    {
+      "atomType": "Readme",
+      "x": 0.3198,
+      "y": 0.3333,
+      "uniqueID": "id-3828",
+      "name": "README",
+      "ioValues": [
+        {
+          "name": "value",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "readMeText": "# Maslow Mini Work Cart\n\nA rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms, drawers and open shelves below, and a rack on the back for 24 x 48 in sheets.\n\n## Layout\n- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 98 mm (3.9 in) storage space between them, reached through rounded slots in the front, back and end aprons. Corners are chamfered 3.75 in so the arms can come out of them.\n- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued flat (3 in wide x 1-1/2 in thick x 33 in long). The belts pull sideways in the plane of the table, so the 3 in width takes that load. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box. The front-right and back-left arms run on the bottom skin; the other two hang under the top skin, so the pairs cross without touching.\n- **Anchors:** a 3/8 in pin (10 in carriage bolt through the arm and a 3-layer plywood riser, held by a shaft collar) sits 1 ft past each corner when the arm is out (Beam_Extension = 11 in) and 1 in past it when stowed. The Maslow belt end ring drops over it; it covers ring heights up to about 5 in above the top.\n- **Lock:** with the arm out, a 3/8 x 4 in clevis pin goes through the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.\n- **Below:** four drawers on 22 in full-extension slides (left bay), a shelf and open storage sized for the Mini (right bay).\n- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge.\n- **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.\n\n## Inputs\n- `Beam_Extension` (slider, 0 to 11 in in 1 in steps): slides all four arms out. The Mini placeholder's belts follow the anchors.\n- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).\n\n## Notes\n- Work surface height assumes a 7.5 in caster mounting height. Check yours and adjust `Work_Height` if needed.\n- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).\n- Dog holes over the two arms that run under the top skin are left out, because the sleeves block them.\n- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.\n- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout.",
+      "global": true
     }
   ],
   "allConnectors": [

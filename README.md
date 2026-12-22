@@ -11,5 +11,29 @@
 
 
 
- 
+ # Maslow Mini Work Cart
+
+A rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms, drawers and open shelves below, and a rack on the back for 24 x 48 in sheets.
+
+## Layout
+- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 98 mm (3.9 in) storage space between them, reached through rounded slots in the front, back and end aprons. Corners are chamfered 3.75 in so the arms can come out of them.
+- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued flat (3 in wide x 1-1/2 in thick x 33 in long). The belts pull sideways in the plane of the table, so the 3 in width takes that load. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box. The front-right and back-left arms run on the bottom skin; the other two hang under the top skin, so the pairs cross without touching.
+- **Anchors:** a 3/8 in pin (10 in carriage bolt through the arm and a 3-layer plywood riser, held by a shaft collar) sits 1 ft past each corner when the arm is out (Beam_Extension = 11 in) and 1 in past it when stowed. The Maslow belt end ring drops over it; it covers ring heights up to about 5 in above the top.
+- **Lock:** with the arm out, a 3/8 x 4 in clevis pin goes through the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.
+- **Below:** four drawers on 22 in full-extension slides (left bay), a shelf and open storage sized for the Mini (right bay).
+- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge.
+- **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.
+
+## Inputs
+- `Beam_Extension` (slider, 0 to 11 in in 1 in steps): slides all four arms out. The Mini placeholder's belts follow the anchors.
+- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).
+
+## Notes
+- Work surface height assumes a 7.5 in caster mounting height. Check yours and adjust `Work_Height` if needed.
+- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).
+- Dog holes over the two arms that run under the top skin are left out, because the sleeves block them.
+- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.
+- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout.
+
+
 
