@@ -8778,13 +8778,11 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 0,
-                                  "currentEquation": "0"
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "zDist",
@@ -11016,7 +11014,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# Maslow Mini Work Cart\n\nA rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms that bolt in place every 2 in, a big open bay and shelves below, and a rack on the back for 24 x 48 in sheets. Every part is sized to come out of three 4 x 8 sheets and a 2 x 4 panel of 3/4 in plywood with straight panel-saw cuts.\n\n## Layout\n- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 7 in (178 mm) space between them. The arm sleeves and a center rib divide that space into storage pockets: a triangle at each end and two along the front and back, reached through rounded slots in the aprons. Corners are chamfered 3 in so the arms can come out of them, and a small filler strip closes each corner beside its arm.\n- **Anchor arms:** four arms slide out of the corners at 30 degrees to the long sides, so they reach farther along the cart than across it. Each is two layers of 3/4 in plywood glued face to face and standing on edge the full depth of the top box (about 7 in deep x 1-1/2 in wide), so it is stiff in the vertical direction. Because the arms are full depth they don't cross: they meet in a >< pattern, and each is as long as fits (about 30 in overall). Pushed in, the inner ends of facing arms stop about 3/8 in apart near the middle, with about 24 in of each arm inside the top; pulled out to the cutting position, about 14 in stays inside. The outer end turns up about 1 in into a post with a 45 degree gusset, so the belt holder sits just above the work surface. Each arm slides between an 18 in long, full-depth 3/4 in guide on its apron side and an 18 in bolt board on the side facing the end of the cart, both glued between the skins, so they also stiffen the top like extra ribs.\n- **Bolt boards and lock knobs:** each bolt board is 18 x 7 in with a row of eight 3/8 in holes 2 in apart, starting 1-1/2 in from its outer end. Each arm has two 5/16-18 threaded inserts, 4 in apart, in its face toward the board. At every 2 in of travel, from pushed in (0) to fully out (10 in), both inserts line up with holes in the board. Two knobs with 5/16-18 x 1-1/2 in studs go through the board into the inserts and pull the arm tight against the board: the arm can't slide, rattle or flex in its sleeve, and the holes set how far it sticks out. The knobs face the triangle pocket at each end of the cart, so you reach them through the end apron's slot: 3 to 6 in in when the arm is fully out, 11 to 15 in in when it is pushed in. With both knobs out, an arm slides all the way out of its sleeve.\n- **Belt end holders (3D printed):** a fork screwed to the top of each arm's post with two #10 x 1-1/4 in screws. The belt end ring (10 mm hole, 20 mm round end, about 16 mm thick) goes between the jaws on a 3/8 x 4 in clevis pin that drops through both jaws into a 3/8 in hole drilled in the post. The 60 mm gap lets the ring float to its belt height (about 7/8 to 2-5/8 in above the top). The STL is in the Belt End Holder molecule's Export; print it on its back wall to avoid supports.\n- **Below:** the cabinet sides, back and divider are 19-3/4 in tall. The left bay is one open space, about 26-1/8 in wide, 19-3/4 in high and 27-1/4 in deep. The right bay is 23-3/4 in wide with a shelf, so its two openings are about 9-1/2 in high; the Mini (about 8-1/4 in tall) fits on either shelf or in the open bay.\n- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge; its wall is the same 19-3/4 in height as the cabinet sides.\n- **Casters:** four 6 in dual-locking swivel casters bolted through a single 3/4 in base. Use 5/16 in carriage bolts with washers and nuts rather than lag screws, since the base is one layer.\n\n## Cutting\nBuy three 4 x 8 sheets and one 2 x 4 ft panel of 3/4 in plywood. Every part, including the ones that go to the CNC, is a rectangle cut to its final size on a panel saw: rip each sheet into strips, then crosscut the strips, always cutting all the way through. Sizes allow a 1/8 in kerf; the millimeter sizes in the model are exact. The Cut Sheets molecule's panel saw layout shows all four boards (sheet 1 at the bottom, the 2 x 4 panel at the top).\n\n| Board | Cuts and parts |\n|---|---|\n| Sheet 1 | Rip a 28 in strip and crosscut it: **Top Skin** 52, **End Panel** 19-3/4, **End Panel** 19-3/4. The last 4-1/8 in gives the four **Corner Fillers** (7 x 1-5/16). Rip the other strip to 19-3/4 in and crosscut: **Rack Wall** 52, two **Rack Ends** 3-1/2. Rip the 36-5/8 in piece left over into an 8-1/2 in strip (**arm blank** 31) and a 7 in strip (**Sleeve Guide** 18, **Bolt Board** 18). |\n| Sheet 2 | Rip a 28 in strip and crosscut it: **Bottom Skin** 52, then 19-3/4 (rip to 27-5/16: **Center Divider**) and 23-3/4 (rip to 27-5/16: **Shelf**). Rip the other strip to 19-3/4 in: **Back Panel** 50-9/16, then rip the 45-1/4 in piece left over into 8-1/2 (**arm blank** 31) and 7 (**Center Rib** 26-9/16, **Sleeve Guide** 18). |\n| Sheet 3 | Rip a 32-3/16 in strip and crosscut it: **Base Panel** 52. Rip the 43-7/8 in end into 8-1/2, 8-1/2, 7 and 7 in strips: two **arm blanks** 31, then **End Apron** 22 + **Bolt Board** 18 twice. Rip a 7 in strip from the other strip: two **Long Aprons** 46. The 8-1/2 in strip left gives three **arm blanks** 31. |\n| 2 x 4 panel | Rip 7, 7 and 8-1/2 in strips: **Sleeve Guide** 18 + **Bolt Board** 18, **Sleeve Guide** 18, and an **arm blank** 31. |\n\nThe fillers and rack ends are small; cut them on a table or miter saw if the panel saw won't take pieces that size.\n\n**CNC** (after sawing; layouts in the Cut Sheets molecule)\n- The top skin, long aprons, end aprons and bolt boards go to the CNC already cut to size: the CNC adds the dog holes and corner chamfers, the apron slots and the bolt-board holes. The CNC Panels layout puts all nine on one 4 x 8 bed. Its outline cuts follow the sawn edges, so line each panel up with its outline.\n- The eight arm layers are cut out of the 31 x 8-1/2 in arm blanks, one per blank, with their two 11.5 mm insert holes. Glue the layers in pairs with the holes lined up, then drive the inserts (8 mm hex key) into the face that will sit against the bolt board.\n- The panel saw layout is placed by hand to show the straight cuts. Don't press Compute Layout on it; that would re-nest the parts in shapes a panel saw can't cut.\n\n## Inputs\n- `Arm_Extension` (slider, 0 to 10 in, in 2 in steps, one per bolt position): 0 pushes all four arms in, with the holders 2 in past the corners; 10 in pulls them out to the cutting position, with the belt pins 12 in past the corners. The lock knobs and the Mini placeholder's belts follow the arms.\n- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36-3/8 in to the top surface, which makes the cabinet panels 19-3/4 in: the strip left beside a 28 in rip), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).\n\n## Notes\n- Work surface height assumes a 7.5 in caster mounting height. Check yours; changing `Work_Height` changes the cabinet panel height and the cut plan.\n- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).\n- Dog holes over the arm sleeves are left out (64 of the 84-hole grid remain), because the arms, guides and bolt boards block them.\n- Doorways: with the arms pushed in, the cart is about 59 x 34-5/8 in and 39-3/4 in tall to the top of the holders. With the two front arms unbolted and slid out of their sleeves it is about 32-1/4 in deep, set by the base, which runs under the sheet rack.\n- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.\n- Plywood parts are tagged by how they're made: `panel saw 18mm` (sawn only), `panel saw + cnc 18mm` (sawn, then holes or slots on the CNC) and `cnc arm 18mm` (cut out of a sawn blank). The belt holders are tagged 3d printed.",
+      "readMeText": "# Maslow Mini Work Cart\n\nA rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms that bolt in place every 2 in, a big open bay and shelves below, and a rack on the back for 24 x 48 in sheets. Every part is sized to come out of three 4 x 8 sheets and a 2 x 4 panel of 3/4 in plywood with straight panel-saw cuts.\n\n## Layout\n- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 7 in (178 mm) space between them. The arm sleeves and a center rib divide that space into storage pockets: a triangle at each end and two along the front and back, reached through rounded slots in the aprons. Corners are chamfered 3 in so the arms can come out of them, and a small filler strip closes each corner beside its arm.\n- **Anchor arms:** four arms slide out of the corners at 30 degrees to the long sides, so they reach farther along the cart than across it. Each is two layers of 3/4 in plywood glued face to face and standing on edge the full depth of the top box (about 7 in deep x 1-1/2 in wide), so it is stiff in the vertical direction. Because the arms are full depth they don't cross: they meet in a >< pattern, and each is as long as fits (about 30 in overall). Pushed in, the inner ends of facing arms stop about 3/8 in apart near the middle, with about 24 in of each arm inside the top; pulled out to the cutting position, about 14 in stays inside. Each layer is a plain 29-7/8 x 6-15/16 in rectangle, straight end to end, so it can be cut with a track saw or panel saw; 6-15/16 in is 1/16 in less than the 7 in box parts so the arm slides between the skins. Each arm slides between a 17 in long, full-depth 3/4 in guide on its apron side and a 17 in bolt board on the side facing the end of the cart, both glued between the skins, so they also stiffen the top like extra ribs.\n- **Bolt boards and lock knobs:** each bolt board is 17 x 7 in with a row of eight 3/8 in holes 2 in apart, starting 1-1/2 in from its outer end. Each arm has two 5/16-18 threaded inserts, 4 in apart, in its face toward the board, in 29/64 in holes at mid-height, 7-1/4 and 11-1/4 in from the arm's inner end. To place them, glue up the arm, push it all the way in, drill 3/8 in through the 6th and 8th holes from the board's outer end into the arm, then open those holes in the arm to 29/64 in. At every 2 in of travel, from pushed in (0) to fully out (10 in), both inserts line up with holes in the board. Two knobs with 5/16-18 x 1-1/2 in studs go through the board into the inserts and pull the arm tight against the board: the arm can't slide, rattle or flex in its sleeve, and the holes set how far it sticks out. The knobs face the triangle pocket at each end of the cart, so you reach them through the end apron's slot: 3 to 6 in in when the arm is fully out, 11 to 15 in in when it is pushed in. With both knobs out, an arm slides all the way out of its sleeve.\n- **Belt end holders (3D printed):** a fork screwed to the top edge of each arm's outer end with two #10 x 2-1/4 in screws. Its base is about 1-5/16 in tall, so although the arm is straight the holder still sits just above the work surface. The belt end ring (10 mm hole, 20 mm round end, about 16 mm thick) goes between the jaws on a 3/8 x 4 in clevis pin that drops through both jaws into a blind hole in the printed base, so the arm needs no hole there. The 60 mm gap lets the ring float to its belt height (about 7/8 to 2-5/8 in above the top). The STL is in the Belt End Holder molecule's Export; print it on its back wall to avoid supports.\n- **Below:** the cabinet sides, back and divider are 19-3/4 in tall. The left bay is one open space, about 26-1/8 in wide, 19-3/4 in high and 27-1/4 in deep. The right bay is 23-3/4 in wide with a shelf, so its two openings are about 9-1/2 in high; the Mini (about 8-1/4 in tall) fits on either shelf or in the open bay.\n- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge. The cabinet's end panels run 32-3/16 in deep, past the back panel to the back of the base, so they also close the ends of the rack, and the rack wall is the same 50-9/16 x 19-3/4 in panel as the back.\n- **Casters:** four 6 in dual-locking swivel casters bolted through a single 3/4 in base. Use 5/16 in carriage bolts with washers and nuts rather than lag screws, since the base is one layer.\n\n## Cutting\nBuy three 4 x 8 sheets and one 2 x 4 ft panel of 3/4 in plywood. Every part, including the ones that go to the CNC, is a rectangle cut to its final size on a panel saw or track saw: rip each sheet into strips, then crosscut the strips, always cutting all the way through. Sizes allow a 1/8 in kerf; the millimeter sizes in the model are exact. The Cut Sheets molecule's panel saw layout shows all four boards (sheet 1 at the bottom, the 2 x 4 panel at the top).\n\n| Board | Cuts and parts |\n|---|---|\n| Sheet 1 | Rip a 28 in strip and crosscut it: **Top Skin** 52, then 19-3/4 (rip to 27-5/16: **Center Divider**) and 23-3/4 (rip to 27-5/16: **Shelf**). Rip the other strip to 19-3/4 in: **Back Panel** 50-9/16. Rip the 45-1/4 in piece left over into a 7 in strip (**Center Rib** 26-9/16, **Sleeve Guide** 17) and a 6-15/16 in strip (**Arm Layer** 29-7/8). |\n| Sheet 2 | Rip a 28 in strip and crosscut it: **Bottom Skin** 52. Rip the 43-7/8 in end into 7, 7 and 6-15/16 in strips: **End Apron** 22 + **Sleeve Guide** 17, **End Apron** 22 + **Bolt Board** 17, and an **Arm Layer** 29-7/8. Rip the other strip to 19-3/4 in: **Rack Wall** 50-9/16, then rip the 45-1/4 in piece left over into two 6-15/16 in strips, an **Arm Layer** from each. |\n| Sheet 3 | Rip a 32-3/16 in strip and crosscut it: **Base Panel** 52, **End Panel** 19-3/4, **End Panel** 19-3/4. The last 4-1/4 in gives the four **Corner Fillers** (7 x 1-5/16). From the other strip rip 7 in: two **Long Aprons** 46. Rip what's left to 6-15/16 in: three **Arm Layers** 29-7/8. |\n| 2 x 4 panel | Rip three 7 in strips: **Arm Layer** 29-7/8 + **Sleeve Guide** 17 (then rip the arm piece to 6-15/16), **Sleeve Guide** 17 + **Bolt Board** 17, and **Bolt Board** 17 + **Bolt Board** 17. |\n\nThe corner fillers are small; cut them on a table or miter saw if the panel saw won't take pieces that size.\n\n**CNC** (after sawing; layouts in the Cut Sheets molecule)\n- The top skin, long aprons, end aprons and bolt boards go to the CNC already cut to size: the CNC adds the dog holes and corner chamfers, the apron slots and the bolt-board holes. The CNC Panels layout puts all nine on one 4 x 8 bed. Its outline cuts follow the sawn edges, so line each panel up with its outline. Everything else, including the arms, needs only a saw and a drill.\n- The panel saw layout is placed by hand to show the straight cuts. Don't press Compute Layout on it; that would re-nest the parts in shapes a panel saw can't cut.\n\n## Inputs\n- `Arm_Extension` (slider, 0 to 10 in, in 2 in steps, one per bolt position): 0 pushes all four arms in, with the holders 2 in past the corners; 10 in pulls them out to the cutting position, with the belt pins 12 in past the corners. The lock knobs and the Mini placeholder's belts follow the arms.\n- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36-3/8 in to the top surface, which makes the cabinet panels 19-3/4 in: the strip left beside a 28 in rip), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).\n\n## Notes\n- Work surface height assumes a 7.5 in caster mounting height. Check yours; changing `Work_Height` changes the cabinet panel height and the cut plan.\n- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).\n- Dog holes over the arm sleeves are left out (64 of the 84-hole grid remain), because the arms, guides and bolt boards block them.\n- Doorways: with the arms pushed in, the cart is about 59 x 34-5/8 in and 39-3/4 in tall to the top of the holders. With the two front arms unbolted and slid out of their sleeves it is about 32-1/4 in deep, set by the base, which runs under the sheet rack.\n- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.\n- Plywood parts are tagged by how they're made: `panel saw 18mm` (sawn only, including the arm layers) and `panel saw + cnc 18mm` (sawn, then holes or slots on the CNC). The belt holders are tagged 3d printed.",
       "global": true
     },
     {
@@ -11078,7 +11076,7 @@
           "x": 0.131,
           "y": 0.7082,
           "uniqueID": "id-3843",
-          "name": "Extract panel saw 18mm, panel saw + cnc 18mm, cnc arm 18mm",
+          "name": "Extract panel saw 18mm, panel saw + cnc 18mm",
           "ioValues": [
             {
               "name": "geometry",
@@ -11088,8 +11086,7 @@
           "tagIndex": 0,
           "selectedTags": [
             "panel saw 18mm",
-            "panel saw + cnc 18mm",
-            "cnc arm 18mm"
+            "panel saw + cnc 18mm"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -11277,24 +11274,6 @@
               ]
             },
             {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
               "downwardFaceIndex": 136,
               "faceCount": 138,
               "faceNormal": [
@@ -11457,8 +11436,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 0.49999999999999994,
                 0.8660254037844387,
@@ -11466,8 +11445,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 0.49999999999999994,
                 0.8660254037844387,
@@ -11475,8 +11454,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 -0.49999999999999994,
                 -0.8660254037844388,
@@ -11484,8 +11463,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 -0.49999999999999994,
                 -0.8660254037844388,
@@ -11493,8 +11472,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 -0.49999999999999994,
                 0.8660254037844387,
@@ -11502,8 +11481,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 -0.49999999999999994,
                 0.8660254037844387,
@@ -11511,8 +11490,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 0.49999999999999994,
                 -0.8660254037844388,
@@ -11520,8 +11499,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
+              "downwardFaceIndex": 8,
+              "faceCount": 10,
               "faceNormal": [
                 0.49999999999999994,
                 -0.8660254037844388,
@@ -11529,7 +11508,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 36
+          "orientationsForHashed": 34
         },
         {
           "atomType": "CutLayout",
@@ -11544,8 +11523,7 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 2438.4,
-              "currentEquation": "2438.4"
+              "ioValue": 2438.4
             },
             {
               "name": "Sheet Height",
@@ -11568,10 +11546,10 @@
             [
               {
                 "id": 0,
-                "rotate": 90,
+                "rotate": 270,
                 "translate": {
-                  "x": 673.4000854492188,
-                  "y": 368.5999755859375
+                  "x": 673.4000244140625,
+                  "y": 368.6000061035156
                 }
               },
               {
@@ -11584,34 +11562,18 @@
               },
               {
                 "id": 1,
-                "rotate": 90,
+                "rotate": 270,
                 "translate": {
                   "x": 597.2000122070312,
-                  "y": 1043.75
+                  "y": 1043.760009765625
                 }
               },
               {
                 "id": 5,
                 "rotate": 0,
                 "translate": {
-                  "x": 1384.77001953125,
-                  "y": 951.5799560546875
-                }
-              },
-              {
-                "id": 6,
-                "rotate": 270,
-                "translate": {
-                  "x": 1588.4000244140625,
-                  "y": 607.77001953125
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 90,
-                "translate": {
-                  "x": 1639.199951171875,
-                  "y": 403.3800048828125
+                  "x": 1359.1300048828125,
+                  "y": 964.280029296875
                 }
               },
               {
@@ -11619,23 +11581,39 @@
                 "rotate": 270,
                 "translate": {
                   "x": 1639.2000732421875,
-                  "y": 198.97999572753906
+                  "y": 633.1799926757812
                 }
               },
               {
                 "id": 8,
-                "rotate": 180,
+                "rotate": 90,
                 "translate": {
-                  "x": 1589.159912109375,
-                  "y": 951.56005859375
+                  "x": 1575.68994140625,
+                  "y": 102.19000244140625
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 1639.2000732421875,
+                  "y": 428.77996826171875
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 270,
+                "translate": {
+                  "x": 1690.219970703125,
+                  "y": 837.5700073242188
                 }
               },
               {
                 "id": 7,
-                "rotate": 180,
+                "rotate": 270,
                 "translate": {
-                  "x": 1793.5400390625,
-                  "y": 951.5799560546875
+                  "x": 1690.22998046875,
+                  "y": 1090.989990234375
                 }
               }
             ]
@@ -11644,8 +11622,8 @@
         },
         {
           "atomType": "CutLayout",
-          "x": 0.6997,
-          "y": 0.7243,
+          "x": 0.707,
+          "y": 0.7049,
           "uniqueID": "id-3871",
           "name": "Cut Layout",
           "ioValues": [
@@ -11689,7 +11667,7 @@
                 "rotate": 0,
                 "translate": {
                   "x": 1575.8,
-                  "y": 356.6
+                  "y": 3152.45
                 }
               },
               {
@@ -11697,7 +11675,7 @@
                 "rotate": 0,
                 "translate": {
                   "x": 2080.625,
-                  "y": 356.6
+                  "y": 3152.45
                 }
               },
               {
@@ -11705,7 +11683,7 @@
                 "rotate": 90,
                 "translate": {
                   "x": 643.4,
-                  "y": 2337.4
+                  "y": 966.2
                 }
               },
               {
@@ -11721,7 +11699,7 @@
                 "rotate": 0,
                 "translate": {
                   "x": 1575.8,
-                  "y": 1718.8
+                  "y": 347.6
                 }
               },
               {
@@ -11729,35 +11707,19 @@
                 "rotate": 0,
                 "translate": {
                   "x": 2131.425,
-                  "y": 1718.8
+                  "y": 347.6
                 }
               },
               {
                 "id": 7,
                 "rotate": 90,
                 "translate": {
-                  "x": 661.4,
-                  "y": 966.2
+                  "x": 643.4,
+                  "y": 2337.4
                 }
               },
               {
                 "id": 8,
-                "rotate": 0,
-                "translate": {
-                  "x": 1369.425,
-                  "y": 966.2
-                }
-              },
-              {
-                "id": 9,
-                "rotate": 0,
-                "translate": {
-                  "x": 1461.5,
-                  "y": 966.2
-                }
-              },
-              {
-                "id": 10,
                 "rotate": 90,
                 "translate": {
                   "x": 661.4,
@@ -11765,11 +11727,27 @@
                 }
               },
               {
+                "id": 9,
+                "rotate": 0,
+                "translate": {
+                  "x": 2351.625,
+                  "y": 2832.6
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 0,
+                "translate": {
+                  "x": 2388.8,
+                  "y": 2832.6
+                }
+              },
+              {
                 "id": 11,
                 "rotate": 0,
                 "translate": {
                   "x": 2351.625,
-                  "y": 90.2
+                  "y": 3014.175
                 }
               },
               {
@@ -11777,27 +11755,11 @@
                 "rotate": 0,
                 "translate": {
                   "x": 2388.8,
-                  "y": 90.2
+                  "y": 3014.175
                 }
               },
               {
                 "id": 13,
-                "rotate": 0,
-                "translate": {
-                  "x": 2351.625,
-                  "y": 271.775
-                }
-              },
-              {
-                "id": 14,
-                "rotate": 0,
-                "translate": {
-                  "x": 2388.8,
-                  "y": 271.775
-                }
-              },
-              {
-                "id": 15,
                 "rotate": 90,
                 "translate": {
                   "x": 585.2,
@@ -11805,7 +11767,7 @@
                 }
               },
               {
-                "id": 16,
+                "id": 14,
                 "rotate": 90,
                 "translate": {
                   "x": 1756.775,
@@ -11813,155 +11775,155 @@
                 }
               },
               {
-                "id": 17,
+                "id": 15,
                 "rotate": 90,
                 "translate": {
                   "x": 1604.375,
-                  "y": 3270.75
+                  "y": 1461.4
+                }
+              },
+              {
+                "id": 16,
+                "rotate": 90,
+                "translate": {
+                  "x": 1604.375,
+                  "y": 1642.975
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 90,
+                "translate": {
+                  "x": 1626.575,
+                  "y": 804.575
                 }
               },
               {
                 "id": 18,
                 "rotate": 90,
                 "translate": {
-                  "x": 1604.375,
-                  "y": 3452.325
+                  "x": 2102.85,
+                  "y": 1642.975
                 }
               },
               {
                 "id": 19,
                 "rotate": 90,
                 "translate": {
-                  "x": 1626.575,
-                  "y": 2394.85
+                  "x": 2183.25,
+                  "y": 804.575
                 }
               },
               {
                 "id": 20,
                 "rotate": 90,
                 "translate": {
-                  "x": 2198.1,
-                  "y": 1023.65
+                  "x": 651.875,
+                  "y": 4385.375
                 }
               },
               {
                 "id": 21,
                 "rotate": 90,
                 "translate": {
-                  "x": 1737.725,
-                  "y": 1023.65
+                  "x": 2102.85,
+                  "y": 1461.4
                 }
               },
               {
                 "id": 22,
                 "rotate": 90,
                 "translate": {
-                  "x": 2115.55,
-                  "y": 3270.75
+                  "x": 216.9,
+                  "y": 4566.95
                 }
               },
               {
                 "id": 23,
                 "rotate": 90,
                 "translate": {
-                  "x": 2195.95,
-                  "y": 2394.85
+                  "x": 978.975,
+                  "y": 4203.8
                 }
               },
               {
                 "id": 24,
                 "rotate": 90,
                 "translate": {
-                  "x": 2115.55,
-                  "y": 3452.325
+                  "x": 651.875,
+                  "y": 4566.95
                 }
               },
               {
                 "id": 25,
                 "rotate": 90,
                 "translate": {
-                  "x": 229.6,
-                  "y": 4203.8
+                  "x": 216.9,
+                  "y": 4385.375
                 }
               },
               {
                 "id": 26,
                 "rotate": 90,
                 "translate": {
-                  "x": 689.975,
-                  "y": 4203.8
+                  "x": 1668.425,
+                  "y": 985.15
                 }
               },
               {
                 "id": 27,
                 "rotate": 90,
                 "translate": {
-                  "x": 229.6,
-                  "y": 4385.375
+                  "x": 1704.425,
+                  "y": 1823.55
                 }
               },
               {
                 "id": 28,
                 "rotate": 90,
                 "translate": {
-                  "x": 1902.825,
-                  "y": 823.325
+                  "x": 1668.425,
+                  "y": 2174.775
                 }
               },
               {
                 "id": 29,
                 "rotate": 90,
                 "translate": {
-                  "x": 1682.675,
-                  "y": 2194.525
+                  "x": 1668.425,
+                  "y": 2354.35
                 }
               },
               {
                 "id": 30,
                 "rotate": 90,
                 "translate": {
-                  "x": 1718.675,
-                  "y": 2851.35
+                  "x": 380.45,
+                  "y": 3834.45
                 }
               },
               {
                 "id": 31,
                 "rotate": 90,
                 "translate": {
-                  "x": 1718.675,
-                  "y": 3070.425
+                  "x": 1142.525,
+                  "y": 3834.45
                 }
               },
               {
                 "id": 32,
                 "rotate": 90,
                 "translate": {
-                  "x": 394.7,
-                  "y": 3854.425
+                  "x": 1904.6,
+                  "y": 3834.45
                 }
               },
               {
                 "id": 33,
                 "rotate": 90,
                 "translate": {
-                  "x": 1185.275,
-                  "y": 3854.425
-                }
-              },
-              {
-                "id": 34,
-                "rotate": 90,
-                "translate": {
-                  "x": 1975.85,
-                  "y": 3854.425
-                }
-              },
-              {
-                "id": 35,
-                "rotate": 90,
-                "translate": {
-                  "x": 394.7,
-                  "y": 4585.7
+                  "x": 380.45,
+                  "y": 4202.8
                 }
               }
             ]
