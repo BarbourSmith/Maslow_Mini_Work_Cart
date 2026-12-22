@@ -22,8 +22,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4848,
-      "y": 0.74,
+      "x": 0.4808,
+      "y": 0.7276,
       "uniqueID": "id-1067",
       "name": "Cart",
       "topLevel": false,
@@ -2098,8 +2098,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.36,
-          "y": 0.9111,
+          "x": 0.3585,
+          "y": 0.8925,
           "uniqueID": "id-1839",
           "name": "Work Top",
           "topLevel": false,
@@ -10994,8 +10994,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4848,
-      "y": 0.54,
+      "x": 0.4821,
+      "y": 0.5271,
       "uniqueID": "id-2614",
       "name": "Example Sheets",
       "topLevel": false,
@@ -11388,8 +11388,8 @@
         },
         {
           "atomType": "ExtractTag",
-          "x": 0.1275,
-          "y": 0.7222,
+          "x": 0.131,
+          "y": 0.7082,
           "uniqueID": "id-3843",
           "name": "Extract panel saw 18mm, panel saw + cnc 18mm, cnc arm 18mm",
           "ioValues": [
