@@ -7,7 +7,7 @@
   "ioValues": [
     {
       "name": "Arm_Extension",
-      "ioValue": 254
+      "ioValue": 0
     }
   ],
   "topLevel": true,
@@ -9260,7 +9260,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 254,
+                          "ioValue": 0,
                           "currentEquation": "Arm_Extension"
                         },
                         {
@@ -10621,7 +10621,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 304.8,
+                      "ioValue": 50.8,
                       "currentEquation": "Arm_Extension + 50.8"
                     },
                     {
@@ -11410,7 +11410,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 938.7577013188738,
+                  "ioValue": 684.8320889853123,
                   "currentEquation": "sqrt((Cart_Length/2 + (Arm_Extension + 50.8)*sqrt(3)/2)^2 + (Cart_Depth/2 + (Arm_Extension + 50.8)/2)^2) - 116"
                 },
                 {
@@ -11447,7 +11447,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 585.3788506594369,
+                  "ioValue": 458.41604449265617,
                   "currentEquation": "(sqrt((Cart_Length/2 + (Arm_Extension + 50.8)*sqrt(3)/2)^2 + (Cart_Depth/2 + (Arm_Extension + 50.8)/2)^2) + 116)/2"
                 },
                 {
@@ -11519,7 +11519,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 28.791731141447606,
+              "ioValue": 28.408529924321805,
               "currentEquation": "atan((Cart_Depth/2 + (Arm_Extension + 50.8)/2)/(Cart_Length/2 + (Arm_Extension + 50.8)*sqrt(3)/2))*180/pi"
             }
           ]
@@ -11544,7 +11544,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 151.2082688585524,
+              "ioValue": 151.5914700756782,
               "currentEquation": "180 - atan((Cart_Depth/2 + (Arm_Extension + 50.8)/2)/(Cart_Length/2 + (Arm_Extension + 50.8)*sqrt(3)/2))*180/pi"
             }
           ]
@@ -11569,7 +11569,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 208.7917311414476,
+              "ioValue": 208.4085299243218,
               "currentEquation": "180 + atan((Cart_Depth/2 + (Arm_Extension + 50.8)/2)/(Cart_Length/2 + (Arm_Extension + 50.8)*sqrt(3)/2))*180/pi"
             }
           ]
@@ -11594,7 +11594,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": -28.791731141447606,
+              "ioValue": -28.408529924321805,
               "currentEquation": "-atan((Cart_Depth/2 + (Arm_Extension + 50.8)/2)/(Cart_Length/2 + (Arm_Extension + 50.8)*sqrt(3)/2))*180/pi"
             }
           ]
