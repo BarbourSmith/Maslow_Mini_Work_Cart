@@ -6,8 +6,8 @@
   "name": "Maslow_Mini_Work_Cart",
   "ioValues": [
     {
-      "name": "Beam_Extension",
-      "ioValue": 279.4
+      "name": "Arm_Extension",
+      "ioValue": 292.1
     }
   ],
   "topLevel": true,
@@ -232,8 +232,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 553.9,
-                      "currentEquation": "Work_Height - 216.5 - 8*Ply"
+                      "ioValue": 473.5,
+                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
                     }
                   ]
                 },
@@ -355,8 +355,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 553.9,
-                      "currentEquation": "Work_Height - 216.5 - 8*Ply"
+                      "ioValue": 473.5,
+                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
                     }
                   ]
                 },
@@ -505,8 +505,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 780.4,
-                      "currentEquation": "Work_Height - 6*Ply - 26"
+                      "ioValue": 700,
+                      "currentEquation": "Work_Height - 2*Ply - 178.4"
                     }
                   ]
                 },
@@ -601,8 +601,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 553.9,
-                      "currentEquation": "Work_Height - 216.5 - 8*Ply"
+                      "ioValue": 473.5,
+                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
                     }
                   ]
                 },
@@ -751,8 +751,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 494.45,
-                      "currentEquation": "190.5 + 2*Ply + (Work_Height - 216.5 - 9*Ply)/2"
+                      "ioValue": 454.25,
+                      "currentEquation": "190.5 + 2*Ply + (Work_Height - 368.9 - 5*Ply)/2"
                     }
                   ]
                 },
@@ -1011,8 +1011,8 @@
                 },
                 {
                   "name": "Front_Height",
-                  "ioValue": 134.725,
-                  "currentEquation": "(Work_Height - 216.5 - 8*Ply - 15)/4"
+                  "ioValue": 114.625,
+                  "currentEquation": "(Work_Height - 368.9 - 4*Ply - 15)/4"
                 }
               ],
               "topLevel": false,
@@ -2033,7 +2033,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 50.63249999999999,
+                          "ioValue": 40.582499999999996,
                           "currentEquation": "Front_Height/2 - 16.73"
                         }
                       ]
@@ -2091,7 +2091,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 134.725,
+                          "ioValue": 114.625,
                           "currentEquation": "Front_Height"
                         }
                       ]
@@ -2248,7 +2248,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 37.3625,
+                              "ioValue": 27.3125,
                               "currentEquation": "Front_Height/2 - 30"
                             },
                             {
@@ -2352,7 +2352,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 70.3625,
+                          "ioValue": 60.3125,
                           "currentEquation": "3 + Front_Height/2"
                         }
                       ]
@@ -2479,7 +2479,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 104.725,
+                          "ioValue": 84.625,
                           "currentEquation": "Front_Height - 30"
                         }
                       ]
@@ -2617,7 +2617,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 104.725,
+                          "ioValue": 84.625,
                           "currentEquation": "Front_Height - 30"
                         }
                       ]
@@ -3022,8 +3022,8 @@
                 },
                 {
                   "name": "distZ",
-                  "ioValue": 137.725,
-                  "currentEquation": "(Work_Height - 216.5 - 8*Ply - 15)/4 + 3"
+                  "ioValue": 117.625,
+                  "currentEquation": "(Work_Height - 368.9 - 4*Ply - 15)/4 + 3"
                 }
               ],
               "topLevel": false,
@@ -3187,7 +3187,7 @@
                     },
                     {
                       "name": "distZ",
-                      "ioValue": 137.725
+                      "ioValue": 117.625
                     }
                   ],
                   "interpreterVersion": 1,
@@ -4632,13 +4632,13 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1302.1371375550273,
-                      "currentEquation": "(Cart_Length/2 + Cart_Depth/2 - 95.25)*sqrt(2)"
+                      "ioValue": 1329.0779059182348,
+                      "currentEquation": "(Cart_Length/2 + Cart_Depth/2 - 76.2)*sqrt(2)"
                     },
                     {
                       "name": "y length",
-                      "ioValue": 1302.1371375550273,
-                      "currentEquation": "(Cart_Length/2 + Cart_Depth/2 - 95.25)*sqrt(2)"
+                      "ioValue": 1329.0779059182348,
+                      "currentEquation": "(Cart_Length/2 + Cart_Depth/2 - 76.2)*sqrt(2)"
                     }
                   ]
                 },
@@ -5600,7 +5600,7 @@
                         {
                           "atomType": "Circle",
                           "x": 0.05,
-                          "y": 0.5222,
+                          "y": 0.5295,
                           "uniqueID": "id-3132",
                           "ioValues": [
                             {
@@ -5612,7 +5612,7 @@
                         {
                           "atomType": "GitHubMolecule",
                           "x": 0.205,
-                          "y": 0.4222,
+                          "y": 0.5295,
                           "uniqueID": "id-3150",
                           "name": "Linear-Pattern",
                           "ioValues": [
@@ -5951,7 +5951,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.36,
-                          "y": 0.4222,
+                          "y": 0.5295,
                           "uniqueID": "id-3199",
                           "ioValues": [
                             {
@@ -5974,373 +5974,9 @@
                           ]
                         },
                         {
-                          "atomType": "GitHubMolecule",
-                          "x": 0.205,
-                          "y": 0.6222,
-                          "uniqueID": "id-3220",
-                          "name": "Linear-Pattern",
-                          "ioValues": [
-                            {
-                              "name": "Number",
-                              "ioValue": 6
-                            },
-                            {
-                              "name": "Geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "distX",
-                              "ioValue": 96
-                            },
-                            {
-                              "name": "distY",
-                              "ioValue": 96
-                            },
-                            {
-                              "name": "distZ",
-                              "ioValue": 0
-                            }
-                          ],
-                          "topLevel": false,
-                          "allAtoms": [
-                            {
-                              "atomType": "Output",
-                              "x": 0.98,
-                              "y": 0.5,
-                              "uniqueID": "id-3206",
-                              "ioValues": [
-                                {
-                                  "name": "number or geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Rectangle",
-                              "x": 0.2798,
-                              "y": 0.2117,
-                              "uniqueID": "id-3207",
-                              "ioValues": [
-                                {
-                                  "name": "x length",
-                                  "ioValue": 10
-                                },
-                                {
-                                  "name": "y length",
-                                  "ioValue": 10
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.1136,
-                              "uniqueID": "id-3208",
-                              "name": "Number",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.1818,
-                              "uniqueID": "id-3209",
-                              "name": "Geometry",
-                              "type": "geometry",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.25,
-                              "uniqueID": "id-3210",
-                              "name": "distX",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.3182,
-                              "uniqueID": "id-3211",
-                              "name": "distY",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.3863,
-                              "uniqueID": "id-3212",
-                              "name": "distZ",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Readme",
-                              "x": 0.7795,
-                              "y": 0.2788,
-                              "uniqueID": "id-3213",
-                              "name": "README",
-                              "ioValues": [
-                                {
-                                  "name": "value",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                }
-                              ],
-                              "readMeText": "Readme text here",
-                              "global": true
-                            },
-                            {
-                              "atomType": "Extrude",
-                              "x": 0.38,
-                              "y": 0.2896,
-                              "uniqueID": "id-3214",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "height",
-                                  "ioValue": 10
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Code",
-                              "x": 0.6035,
-                              "y": 0.2143,
-                              "uniqueID": "id-3215",
-                              "ioValues": [
-                                {
-                                  "name": "shape",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "count",
-                                  "ioValue": 5
-                                },
-                                {
-                                  "name": "distX",
-                                  "ioValue": 20
-                                },
-                                {
-                                  "name": "distY",
-                                  "ioValue": 0
-                                },
-                                {
-                                  "name": "distZ",
-                                  "ioValue": 0
-                                }
-                              ],
-                              "interpreterVersion": 1,
-                              "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0           \n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
-                              "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
-                            },
-                            {
-                              "atomType": "Code",
-                              "x": 0.4012,
-                              "y": 0.6829,
-                              "uniqueID": "id-3216",
-                              "ioValues": [
-                                {
-                                  "name": "shape",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "count",
-                                  "ioValue": 6
-                                },
-                                {
-                                  "name": "distX",
-                                  "ioValue": 96
-                                },
-                                {
-                                  "name": "distY",
-                                  "ioValue": 96
-                                },
-                                {
-                                  "name": "distZ",
-                                  "ioValue": 0
-                                }
-                              ],
-                              "interpreterVersion": 1,
-                              "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0\n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
-                              "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
-                            },
-                            {
-                              "atomType": "Move",
-                              "x": 0.459,
-                              "y": 0.4143,
-                              "uniqueID": "id-3217",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "xDist",
-                                  "ioValue": 3
-                                },
-                                {
-                                  "name": "yDist",
-                                  "ioValue": 0
-                                },
-                                {
-                                  "name": "zDist",
-                                  "ioValue": 9
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Assembly",
-                              "x": 0.5247,
-                              "y": 0.4743,
-                              "uniqueID": "id-3218",
-                              "ioValues": [
-                                {
-                                  "name": "makeDisjoint",
-                                  "ioValue": true
-                                },
-                                {
-                                  "name": "Shape 1",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "Shape 2",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Code",
-                              "x": 0.679,
-                              "y": 0.2171,
-                              "uniqueID": "id-3219",
-                              "ioValues": [
-                                {
-                                  "name": "Shape",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "Number",
-                                  "ioValue": 5
-                                },
-                                {
-                                  "name": "distX",
-                                  "ioValue": 10
-                                },
-                                {
-                                  "name": "distY",
-                                  "ioValue": 0
-                                },
-                                {
-                                  "name": "distZ",
-                                  "ioValue": 0
-                                }
-                              ],
-                              "interpreterVersion": 0,
-                              "code": "// Example Code\nconst Inputs = [\n  { inputName: \"Shape\", type: \"geometry\", defaultValue: null },\n  { inputName: \"Number\", type: \"number\", defaultValue: 5 },\n  { inputName: \"distX\", type: \"number\", defaultValue: 10 },\n    { inputName: \"distY\", type: \"number\", defaultValue: 0 },\n    { inputName: \"distZ\", type: \"number\", defaultValue: 0 }\n];\n\nlet shapesArray = [];\nfor (let i = 0; i < Number; i++) {\n    let rotatedShape = await Move(Shape, distX * i, distY * i,distZ * i);\n    shapesArray.push(rotatedShape);\n}\n\nlet assembledShape = await Assembly(shapesArray)\n\nreturn assembledShape;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
-                            }
-                          ],
-                          "allConnectors": [
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-3207",
-                              "ap2ID": "id-3214"
-                            },
-                            {
-                              "ap2Name": "count",
-                              "ap1ID": "id-3208",
-                              "ap2ID": "id-3216"
-                            },
-                            {
-                              "ap2Name": "shape",
-                              "ap1ID": "id-3209",
-                              "ap2ID": "id-3216"
-                            },
-                            {
-                              "ap2Name": "distX",
-                              "ap1ID": "id-3210",
-                              "ap2ID": "id-3216"
-                            },
-                            {
-                              "ap2Name": "distY",
-                              "ap1ID": "id-3211",
-                              "ap2ID": "id-3216"
-                            },
-                            {
-                              "ap2Name": "distZ",
-                              "ap1ID": "id-3212",
-                              "ap2ID": "id-3216"
-                            },
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-3214",
-                              "ap2ID": "id-3217"
-                            },
-                            {
-                              "ap2Name": "Shape 2",
-                              "ap1ID": "id-3214",
-                              "ap2ID": "id-3218"
-                            },
-                            {
-                              "ap2Name": "number or geometry",
-                              "ap1ID": "id-3216",
-                              "ap2ID": "id-3206"
-                            },
-                            {
-                              "ap2Name": "Shape 1",
-                              "ap1ID": "id-3217",
-                              "ap2ID": "id-3218"
-                            },
-                            {
-                              "ap2Name": "shape",
-                              "ap1ID": "id-3218",
-                              "ap2ID": "id-3215"
-                            }
-                          ],
-                          "parentRepo": {
-                            "owner": "alzatin",
-                            "repoName": "Linear-Pattern",
-                            "privateRepo": false,
-                            "dateModified": "2026-06-03T16:57:00Z"
-                          },
-                          "lastReloadedFromGithubAt": 1797904603692,
-                          "unitsKey": "MM",
-                          "fileTypeVersion": 1,
-                          "scaleToProjectUnits": true
-                        },
-                        {
-                          "atomType": "Move",
-                          "x": 0.36,
-                          "y": 0.6222,
-                          "uniqueID": "id-3269",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "xDist",
-                              "ioValue": 144
-                            },
-                            {
-                              "name": "yDist",
-                              "ioValue": -240
-                            },
-                            {
-                              "name": "zDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
-                            }
-                          ]
-                        },
-                        {
                           "atomType": "Assembly",
                           "x": 0.515,
-                          "y": 0.5222,
+                          "y": 0.5295,
                           "uniqueID": "id-3275",
                           "ioValues": [
                             {
@@ -6354,17 +5990,13 @@
                             {
                               "name": "Shape2",
                               "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape3",
-                              "ioValue": "__GEOMETRY_INPUT__"
                             }
                           ]
                         },
                         {
                           "atomType": "Rotate",
                           "x": 0.67,
-                          "y": 0.5694,
+                          "y": 0.574,
                           "uniqueID": "id-3281",
                           "ioValues": [
                             {
@@ -6417,11 +6049,6 @@
                           "ap2ID": "id-3150"
                         },
                         {
-                          "ap2Name": "Geometry",
-                          "ap1ID": "id-3132",
-                          "ap2ID": "id-3220"
-                        },
-                        {
                           "ap2Name": "geometry",
                           "ap1ID": "id-3150",
                           "ap2ID": "id-3199"
@@ -6429,16 +6056,6 @@
                         {
                           "ap2Name": "Shape 1",
                           "ap1ID": "id-3199",
-                          "ap2ID": "id-3275"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-3220",
-                          "ap2ID": "id-3269"
-                        },
-                        {
-                          "ap2Name": "Shape2",
-                          "ap1ID": "id-3269",
                           "ap2ID": "id-3275"
                         },
                         {
@@ -6684,13 +6301,12 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 1130.3,
-                          "currentEquation": "Cart_Length - 190.5"
+                          "ioValue": 1168.3999999999999,
+                          "currentEquation": "Cart_Length - 152.4"
                         },
                         {
                           "name": "y length",
-                          "ioValue": 98,
-                          "currentEquation": "4*Ply + 26"
+                          "ioValue": 178.4
                         }
                       ]
                     },
@@ -6727,11 +6343,11 @@
                             },
                             {
                               "name": "Y_Length",
-                              "ioValue": 56
+                              "ioValue": 100
                             },
                             {
                               "name": "Radius",
-                              "ioValue": 28
+                              "ioValue": 50
                             }
                           ],
                           "topLevel": false,
@@ -6784,11 +6400,11 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 56
+                                  "ioValue": 100
                                 },
                                 {
                                   "name": "cornerRadius",
-                                  "ioValue": 28
+                                  "ioValue": 50
                                 }
                               ],
                               "interpreterVersion": 1,
@@ -7014,8 +6630,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 847.4,
-                          "currentEquation": "Work_Height - 3*Ply - 13"
+                          "ioValue": 807.1999999999999,
+                          "currentEquation": "Work_Height - Ply - 89.2"
                         }
                       ]
                     },
@@ -7199,13 +6815,12 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 520.7,
-                          "currentEquation": "Cart_Depth - 190.5"
+                          "ioValue": 558.8000000000001,
+                          "currentEquation": "Cart_Depth - 152.4"
                         },
                         {
                           "name": "y length",
-                          "ioValue": 98,
-                          "currentEquation": "4*Ply + 26"
+                          "ioValue": 178.4
                         }
                       ]
                     },
@@ -7222,11 +6837,11 @@
                         },
                         {
                           "name": "Y_Length",
-                          "ioValue": 56
+                          "ioValue": 100
                         },
                         {
                           "name": "Radius",
-                          "ioValue": 28
+                          "ioValue": 50
                         }
                       ],
                       "topLevel": false,
@@ -7279,11 +6894,11 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 56
+                              "ioValue": 100
                             },
                             {
                               "name": "cornerRadius",
-                              "ioValue": 28
+                              "ioValue": 50
                             }
                           ],
                           "interpreterVersion": 1,
@@ -7403,8 +7018,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 847.4,
-                          "currentEquation": "Work_Height - 3*Ply - 13"
+                          "ioValue": 807.1999999999999,
+                          "currentEquation": "Work_Height - Ply - 89.2"
                         }
                       ]
                     },
@@ -7588,7 +7203,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 134.7038418160373
+                          "ioValue": 107.76307345282986
                         },
                         {
                           "name": "y length",
@@ -7609,8 +7224,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 98,
-                          "currentEquation": "4*Ply + 26"
+                          "ioValue": 178.4
                         }
                       ]
                     },
@@ -7691,18 +7305,18 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 606.411038969321,
-                      "currentEquation": "Cart_Length/2 - 47.625 - Ply/2/sqrt(2)"
+                      "ioValue": 615.936038969321,
+                      "currentEquation": "Cart_Length/2 - 38.1 - Ply/2/sqrt(2)"
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -301.6110389693211,
-                      "currentEquation": "-(Cart_Depth/2 - 47.625 - Ply/2/sqrt(2))"
+                      "ioValue": -311.1360389693211,
+                      "currentEquation": "-(Cart_Depth/2 - 38.1 - Ply/2/sqrt(2))"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 798.4,
-                      "currentEquation": "Work_Height - 5*Ply - 26"
+                      "ioValue": 718,
+                      "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
                 },
@@ -7718,18 +7332,18 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -606.411038969321,
-                      "currentEquation": "-(Cart_Length/2 - 47.625 - Ply/2/sqrt(2))"
+                      "ioValue": -615.936038969321,
+                      "currentEquation": "-(Cart_Length/2 - 38.1 - Ply/2/sqrt(2))"
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 301.6110389693211,
-                      "currentEquation": "Cart_Depth/2 - 47.625 - Ply/2/sqrt(2)"
+                      "ioValue": 311.1360389693211,
+                      "currentEquation": "Cart_Depth/2 - 38.1 - Ply/2/sqrt(2)"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 798.4,
-                      "currentEquation": "Work_Height - 5*Ply - 26"
+                      "ioValue": 718,
+                      "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
                 },
@@ -7769,18 +7383,18 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -606.411038969321,
-                      "currentEquation": "-(Cart_Length/2 - 47.625 - Ply/2/sqrt(2))"
+                      "ioValue": -615.936038969321,
+                      "currentEquation": "-(Cart_Length/2 - 38.1 - Ply/2/sqrt(2))"
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -301.6110389693211,
-                      "currentEquation": "-(Cart_Depth/2 - 47.625 - Ply/2/sqrt(2))"
+                      "ioValue": -311.1360389693211,
+                      "currentEquation": "-(Cart_Depth/2 - 38.1 - Ply/2/sqrt(2))"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 798.4,
-                      "currentEquation": "Work_Height - 5*Ply - 26"
+                      "ioValue": 718,
+                      "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
                 },
@@ -7796,18 +7410,18 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 606.411038969321,
-                      "currentEquation": "Cart_Length/2 - 47.625 - Ply/2/sqrt(2)"
+                      "ioValue": 615.936038969321,
+                      "currentEquation": "Cart_Length/2 - 38.1 - Ply/2/sqrt(2)"
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 301.6110389693211,
-                      "currentEquation": "Cart_Depth/2 - 47.625 - Ply/2/sqrt(2)"
+                      "ioValue": 311.1360389693211,
+                      "currentEquation": "Cart_Depth/2 - 38.1 - Ply/2/sqrt(2)"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 798.4,
-                      "currentEquation": "Work_Height - 5*Ply - 26"
+                      "ioValue": 718,
+                      "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
                 },
@@ -7968,8 +7582,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 98,
-                          "currentEquation": "4*Ply + 26"
+                          "ioValue": 178.4
                         }
                       ]
                     },
@@ -7995,8 +7608,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 798.4,
-                          "currentEquation": "Work_Height - 5*Ply - 26"
+                          "ioValue": 718,
+                          "currentEquation": "Work_Height - Ply - 178.4"
                         }
                       ]
                     },
@@ -8334,7 +7947,7 @@
                         },
                         {
                           "atomType": "Extrude",
-                          "x": 0.36,
+                          "x": 0.2825,
                           "y": 0.5,
                           "uniqueID": "id-3321",
                           "ioValues": [
@@ -8351,7 +7964,7 @@
                         },
                         {
                           "atomType": "Tag",
-                          "x": 0.67,
+                          "x": 0.7475,
                           "y": 0.5,
                           "uniqueID": "id-3325",
                           "name": "wood 18mm",
@@ -8364,6 +7977,30 @@
                           "tags": [
                             "wood 18mm"
                           ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.515,
+                          "y": 0.5,
+                          "uniqueID": "id-3879",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
                         }
                       ],
                       "allConnectors": [
@@ -8375,12 +8012,17 @@
                         {
                           "ap2Name": "geometry",
                           "ap1ID": "id-3321",
-                          "ap2ID": "id-3325"
+                          "ap2ID": "id-3879"
                         },
                         {
                           "ap2Name": "number or geometry",
                           "ap1ID": "id-3325",
                           "ap2ID": "id-3315"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-3879",
+                          "ap2ID": "id-3325"
                         }
                       ],
                       "fileTypeVersion": 1
@@ -8406,12 +8048,12 @@
                         },
                         {
                           "name": "distY",
-                          "ioValue": 0
+                          "ioValue": 18,
+                          "currentEquation": "Ply"
                         },
                         {
                           "name": "distZ",
-                          "ioValue": 18,
-                          "currentEquation": "Ply"
+                          "ioValue": 0
                         }
                       ],
                       "topLevel": false,
@@ -8571,11 +8213,11 @@
                             },
                             {
                               "name": "distY",
-                              "ioValue": 0
+                              "ioValue": 18
                             },
                             {
                               "name": "distZ",
-                              "ioValue": 18
+                              "ioValue": 0
                             }
                           ],
                           "interpreterVersion": 1,
@@ -8737,8 +8379,8 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -76.20000000000005,
-                          "currentEquation": "Beam_Extension - 355.6"
+                          "ioValue": -76.19999999999999,
+                          "currentEquation": "Arm_Extension - 368.3"
                         },
                         {
                           "name": "yDist",
@@ -8747,8 +8389,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
+                          "ioValue": 38.1
                         }
                       ]
                     },
@@ -8908,7 +8549,7 @@
                       "ioValues": [
                         {
                           "name": "Number",
-                          "ioValue": 3
+                          "ioValue": 5
                         },
                         {
                           "name": "Geometry",
@@ -9077,7 +8718,7 @@
                             },
                             {
                               "name": "count",
-                              "ioValue": 3
+                              "ioValue": 5
                             },
                             {
                               "name": "distX",
@@ -9251,8 +8892,8 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 304.79999999999995,
-                          "currentEquation": "25.4 + Beam_Extension"
+                          "ioValue": 304.8,
+                          "currentEquation": "Arm_Extension + 12.7"
                         },
                         {
                           "name": "yDist",
@@ -9261,8 +8902,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 36,
-                          "currentEquation": "2*Ply"
+                          "ioValue": 76.2
                         }
                       ]
                     },
@@ -9372,8 +9012,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 37,
-                              "currentEquation": "2*Ply + 1"
+                              "ioValue": 77.2
                             }
                           ]
                         },
@@ -9389,11 +9028,11 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -448.35192090801866
+                              "ioValue": -434.88153672641494
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 44.6
+                              "ioValue": 24.5
                             },
                             {
                               "name": "zDist",
@@ -9475,7 +9114,7 @@
                             },
                             {
                               "name": "y length",
-                              "ioValue": 101.2
+                              "ioValue": 61
                             }
                           ]
                         },
@@ -9507,7 +9146,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -448.35192090801866
+                              "ioValue": -434.88153672641494
                             },
                             {
                               "name": "yDist",
@@ -9516,8 +9155,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 37,
-                              "currentEquation": "2*Ply + 1"
+                              "ioValue": 77.2
                             }
                           ]
                         },
@@ -9579,7 +9217,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -89.2
+                          "ioValue": -49
                         },
                         {
                           "name": "zDist",
@@ -9708,7 +9346,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 110
+                          "ioValue": 76
                         }
                       ]
                     },
@@ -9819,16 +9457,15 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -56.85192090801864
+                          "ioValue": -43.38153672641492
                         },
                         {
                           "name": "yDist",
-                          "ioValue": -55
+                          "ioValue": -38
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 18,
-                          "currentEquation": "Ply"
+                          "ioValue": 38.1
                         }
                       ]
                     },
@@ -9859,8 +9496,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)",
-                          "currentEquation": "Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)"
+                          "ioValue": "Hillman 3/8 in x 3 in single-hole clevis pins, 5-pack (beam lock; add hitch pin clips)",
+                          "currentEquation": "Hillman 3/8 in x 3 in single-hole clevis pins, 5-pack (beam lock; add hitch pin clips)"
                         },
                         {
                           "name": "Number Needed",
@@ -9868,19 +9505,19 @@
                         },
                         {
                           "name": "Cost (USD)",
-                          "ioValue": 3.7475
+                          "ioValue": 2.1175
                         },
                         {
                           "name": "Source Link",
-                          "ioValue": "https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/",
-                          "currentEquation": "https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/"
+                          "ioValue": "https://www.homedepot.com/p/Hillman-3-8-in-x-3-in-Single-Hole-Clevis-Pin-5-Pack-883479/204726495",
+                          "currentEquation": "https://www.homedepot.com/p/Hillman-3-8-in-x-3-in-Single-Hole-Clevis-Pin-5-Pack-883479/204726495"
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)",
+                        "BOMitemName": "Hillman 3/8 in x 3 in single-hole clevis pins, 5-pack (beam lock; add hitch pin clips)",
                         "numberNeeded": 0.25,
-                        "costUSD": 3.7475,
-                        "source": "https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/"
+                        "costUSD": 2.1175,
+                        "source": "https://www.homedepot.com/p/Hillman-3-8-in-x-3-in-Single-Hole-Clevis-Pin-5-Pack-883479/204726495"
                       }
                     }
                   ],
@@ -9970,7 +9607,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 103.2
+                          "ioValue": 63
                         }
                       ]
                     },
@@ -9986,7 +9623,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 50
+                          "ioValue": 90.2
                         }
                       ]
                     },
@@ -10002,7 +9639,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -447.85192090801866
+                          "ioValue": -434.38153672641494
                         },
                         {
                           "name": "yDist",
@@ -10266,7 +9903,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 254
+                              "ioValue": 304.8
                             }
                           ]
                         },
@@ -10481,8 +10118,8 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 90,
-                              "currentEquation": "5*Ply"
+                              "ioValue": 166.2,
+                              "currentEquation": "76.2 + 5*Ply"
                             }
                           ]
                         },
@@ -10634,17 +10271,17 @@
                     {
                       "name": "xDist",
                       "ioValue": 875.9261469056596,
-                      "currentEquation": "Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2)"
+                      "currentEquation": "Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2)"
                     },
                     {
                       "name": "yDist",
                       "ioValue": -571.1261469056597,
-                      "currentEquation": "-(Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))"
+                      "currentEquation": "-(Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 798.4,
-                      "currentEquation": "Work_Height - 5*Ply - 26"
+                      "ioValue": 718,
+                      "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
                 },
@@ -10661,17 +10298,17 @@
                     {
                       "name": "xDist",
                       "ioValue": -875.9261469056596,
-                      "currentEquation": "-(Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2))"
+                      "currentEquation": "-(Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2))"
                     },
                     {
                       "name": "yDist",
                       "ioValue": 571.1261469056597,
-                      "currentEquation": "Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2)"
+                      "currentEquation": "Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2)"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 798.4,
-                      "currentEquation": "Work_Height - 5*Ply - 26"
+                      "ioValue": 718,
+                      "currentEquation": "Work_Height - Ply - 178.4"
                     }
                   ]
                 },
@@ -10688,17 +10325,17 @@
                     {
                       "name": "xDist",
                       "ioValue": -875.9261469056596,
-                      "currentEquation": "-(Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2))"
+                      "currentEquation": "-(Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2))"
                     },
                     {
                       "name": "yDist",
                       "ioValue": -571.1261469056597,
-                      "currentEquation": "-(Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))"
+                      "currentEquation": "-(Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 806.4,
-                      "currentEquation": "Work_Height - 6*Ply"
+                      "ioValue": 730.2,
+                      "currentEquation": "Work_Height - Ply - 166.2"
                     }
                   ]
                 },
@@ -10715,17 +10352,17 @@
                     {
                       "name": "xDist",
                       "ioValue": 875.9261469056596,
-                      "currentEquation": "Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2)"
+                      "currentEquation": "Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2)"
                     },
                     {
                       "name": "yDist",
                       "ioValue": 571.1261469056597,
-                      "currentEquation": "Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2)"
+                      "currentEquation": "Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2)"
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 806.4,
-                      "currentEquation": "Work_Height - 6*Ply"
+                      "ioValue": 730.2,
+                      "currentEquation": "Work_Height - Ply - 166.2"
                     }
                   ]
                 },
@@ -10857,8 +10494,8 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 798.4,
-                  "currentEquation": "Work_Height - 5*Ply - 26"
+                  "ioValue": 718,
+                  "currentEquation": "Work_Height - Ply - 178.4"
                 }
               ]
             },
@@ -10908,8 +10545,8 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 798.4,
-                  "currentEquation": "Work_Height - 5*Ply - 26"
+                  "ioValue": 718,
+                  "currentEquation": "Work_Height - Ply - 178.4"
                 }
               ]
             },
@@ -11266,12 +10903,12 @@
       "x": 0.0187,
       "y": 0.1136,
       "uniqueID": "id-116",
-      "name": "Beam_Extension",
+      "name": "Arm_Extension",
       "type": "range",
       "options": [],
       "min": 0,
-      "max": 279.4,
-      "step": 25.4
+      "max": 292.1,
+      "step": 12.7
     },
     {
       "atomType": "Output",
@@ -11506,7 +11143,7 @@
                 {
                   "name": "x length",
                   "ioValue": 929.6728410513015,
-                  "currentEquation": "sqrt((Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2))^2 + (Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))^2) - 116"
+                  "currentEquation": "sqrt((Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2))^2 + (Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))^2) - 116"
                 },
                 {
                   "name": "y length",
@@ -11543,7 +11180,7 @@
                 {
                   "name": "xDist",
                   "ioValue": 580.8364205256507,
-                  "currentEquation": "(sqrt((Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2))^2 + (Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))^2) + 116)/2"
+                  "currentEquation": "(sqrt((Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2))^2 + (Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))^2) + 116)/2"
                 },
                 {
                   "name": "yDist",
@@ -11615,7 +11252,7 @@
             {
               "name": "z-axis degrees",
               "ioValue": 33.10537391524333,
-              "currentEquation": "atan((Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))/(Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2)))*180/pi"
+              "currentEquation": "atan((Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))/(Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2)))*180/pi"
             }
           ]
         },
@@ -11640,7 +11277,7 @@
             {
               "name": "z-axis degrees",
               "ioValue": 146.89462608475668,
-              "currentEquation": "180 - atan((Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))/(Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2)))*180/pi"
+              "currentEquation": "180 - atan((Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))/(Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2)))*180/pi"
             }
           ]
         },
@@ -11665,7 +11302,7 @@
             {
               "name": "z-axis degrees",
               "ioValue": 213.10537391524332,
-              "currentEquation": "180 + atan((Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))/(Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2)))*180/pi"
+              "currentEquation": "180 + atan((Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))/(Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2)))*180/pi"
             }
           ]
         },
@@ -11690,7 +11327,7 @@
             {
               "name": "z-axis degrees",
               "ioValue": -33.10537391524333,
-              "currentEquation": "-atan((Cart_Depth/2 + (25.4 + Beam_Extension)/sqrt(2))/(Cart_Length/2 + (25.4 + Beam_Extension)/sqrt(2)))*180/pi"
+              "currentEquation": "-atan((Cart_Depth/2 + (Arm_Extension + 12.7)/sqrt(2))/(Cart_Length/2 + (Arm_Extension + 12.7)/sqrt(2)))*180/pi"
             }
           ]
         },
@@ -12381,8 +12018,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 132,
-              "faceCount": 134,
+              "downwardFaceIndex": 156,
+              "faceCount": 158,
               "faceNormal": [
                 0,
                 0,
@@ -12492,9 +12129,18 @@
               "downwardFaceIndex": 4,
               "faceCount": 6,
               "faceNormal": [
-                0,
-                0,
-                -1
+                0.7071067811865476,
+                0.7071067811865475,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                0.7071067811865475,
+                -1.11022302462516e-16
               ]
             },
             {
@@ -12546,9 +12192,18 @@
               "downwardFaceIndex": 4,
               "faceCount": 6,
               "faceNormal": [
-                0,
-                0,
-                -1
+                -0.7071067811865476,
+                -0.7071067811865475,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865476,
+                -0.7071067811865475,
+                -1.11022302462516e-16
               ]
             },
             {
@@ -12576,6 +12231,42 @@
                 0,
                 0,
                 -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                -0.7071067811865475,
+                2.2416491369128605e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                -0.7071067811865475,
+                2.2416491369128605e-16
               ]
             },
             {
@@ -12621,6 +12312,24 @@
                 -4.686520405326298e-17,
                 1.1314261122877003e-16,
                 1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865477,
+                0.7071067811865475,
+                1.5788750651577902e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865477,
+                0.7071067811865475,
+                1.5788750651577902e-16
               ]
             },
             {
@@ -12669,7 +12378,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 47
+          "orientationsForHashed": 55
         },
         {
           "atomType": "CutOrient",

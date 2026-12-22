@@ -6,7 +6,7 @@
 
 ## Inputs
 
-- **Beam_Extension** (range)
+- **Arm_Extension** (range)
 
 
 

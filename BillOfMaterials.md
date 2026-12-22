@@ -3,8 +3,8 @@
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
 |Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)|4|$8.84|https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647|
+|Hillman 3/8 in x 3 in single-hole clevis pins, 5-pack (beam lock; add hitch pin clips)|1|$8.48|https://www.homedepot.com/p/Hillman-3-8-in-x-3-in-Single-Hole-Clevis-Pin-5-Pack-883479/204726495|
 |Drawer Slide 22 inches|4|$152.00|https://www.mcmaster.com/11435A14/|
 |Global GSC-037-Z 3/8 in bore set-screw shaft collar, zinc-plated steel|4|$5.80|https://www.zoro.com/global-gsc-037-z-set-screw-collar-gsc-037-z/i/G6759200/|
 |POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)|1|$50.00|https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/|
-|Zoro Select 3/8 x 4 in zinc universal clevis pins, 10-pack (beam lock; add hitch pin clips)|1|$15.00|https://www.zoro.com/zoro-select-standard-clevis-pin-38-in-dia-steel-10-pk-wwg-clpuz-022/i/G1248222/|
-|Total: |14|$231.64| |
+|Total: |14|$225.12| |
