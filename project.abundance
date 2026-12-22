@@ -146,7 +146,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1093",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -154,7 +154,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -269,7 +269,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1114",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -277,7 +277,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -392,7 +392,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1135",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -400,7 +400,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -515,7 +515,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1156",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -523,7 +523,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -638,7 +638,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1177",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -646,7 +646,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -761,7 +761,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1198",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -769,7 +769,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -2362,7 +2362,7 @@
                       "x": 0.7143,
                       "y": 0.5,
                       "uniqueID": "id-1473",
-                      "name": "wood 18mm",
+                      "name": "cnc 18mm blank A",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -2370,7 +2370,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 18mm"
+                        "cnc 18mm blank A"
                       ]
                     },
                     {
@@ -2514,7 +2514,7 @@
                       "x": 0.608,
                       "y": 0.5,
                       "uniqueID": "id-1494",
-                      "name": "wood 12mm",
+                      "name": "panel saw 12mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -2522,7 +2522,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 12mm"
+                        "panel saw 12mm"
                       ]
                     },
                     {
@@ -2652,7 +2652,7 @@
                       "x": 0.608,
                       "y": 0.5,
                       "uniqueID": "id-1515",
-                      "name": "wood 12mm",
+                      "name": "panel saw 12mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -2660,7 +2660,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 12mm"
+                        "panel saw 12mm"
                       ]
                     },
                     {
@@ -2789,7 +2789,7 @@
                       "x": 0.608,
                       "y": 0.5,
                       "uniqueID": "id-1536",
-                      "name": "wood 6mm",
+                      "name": "panel saw 6mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -2797,7 +2797,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 6mm"
+                        "panel saw 6mm"
                       ]
                     },
                     {
@@ -3494,7 +3494,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 457.2
+                      "ioValue": 473.5,
+                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
                     }
                   ]
                 },
@@ -3530,7 +3531,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1660",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -3538,7 +3539,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -3616,7 +3617,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 457.2
+                      "ioValue": 473.5,
+                      "currentEquation": "Work_Height - 368.9 - 4*Ply"
                     }
                   ]
                 },
@@ -3652,7 +3654,7 @@
                   "x": 0.7475,
                   "y": 0.5,
                   "uniqueID": "id-1681",
-                  "name": "wood 18mm",
+                  "name": "panel saw 18mm",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -3660,7 +3662,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "panel saw 18mm"
                   ]
                 }
               ],
@@ -4791,7 +4793,7 @@
                   "x": 0.6958,
                   "y": 0.5,
                   "uniqueID": "id-1882",
-                  "name": "wood 18mm",
+                  "name": "cnc 18mm blank C",
                   "ioValues": [
                     {
                       "name": "geometry",
@@ -4799,7 +4801,7 @@
                     }
                   ],
                   "tags": [
-                    "wood 18mm"
+                    "cnc 18mm blank C"
                   ]
                 },
                 {
@@ -6428,7 +6430,7 @@
                       "x": 0.825,
                       "y": 0.5,
                       "uniqueID": "id-2780",
-                      "name": "wood 18mm",
+                      "name": "cnc 18mm blank B",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -6436,7 +6438,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 18mm"
+                        "cnc 18mm blank B"
                       ]
                     }
                   ],
@@ -6816,7 +6818,7 @@
                       "x": 0.825,
                       "y": 0.5,
                       "uniqueID": "id-2848",
-                      "name": "wood 18mm",
+                      "name": "cnc 18mm blank B",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -6824,7 +6826,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 18mm"
+                        "cnc 18mm blank B"
                       ]
                     }
                   ],
@@ -6948,13 +6950,13 @@
               "x": 0.05,
               "y": 0.6,
               "uniqueID": "id-2863",
-              "name": "Corner Blocks",
+              "name": "Corner Fillers",
               "topLevel": false,
               "allAtoms": [
                 {
                   "atomType": "Output",
                   "x": 0.98,
-                  "y": 0.4394,
+                  "y": 0.3869,
                   "uniqueID": "id-2865",
                   "ioValues": [
                     {
@@ -6966,9 +6968,9 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.05,
-                  "y": 0.4926,
+                  "y": 0.5222,
                   "uniqueID": "id-2867",
-                  "name": "Corner Block",
+                  "name": "Corner Filler",
                   "topLevel": false,
                   "allAtoms": [
                     {
@@ -6991,7 +6993,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 107.76307345282986
+                          "ioValue": 39
                         },
                         {
                           "name": "y length",
@@ -7002,7 +7004,7 @@
                     },
                     {
                       "atomType": "Extrude",
-                      "x": 0.2825,
+                      "x": 0.236,
                       "y": 0.5,
                       "uniqueID": "id-2875",
                       "ioValues": [
@@ -7018,7 +7020,7 @@
                     },
                     {
                       "atomType": "Rotate",
-                      "x": 0.515,
+                      "x": 0.608,
                       "y": 0.5,
                       "uniqueID": "id-2879",
                       "ioValues": [
@@ -7042,10 +7044,10 @@
                     },
                     {
                       "atomType": "Tag",
-                      "x": 0.7475,
+                      "x": 0.794,
                       "y": 0.5,
                       "uniqueID": "id-2885",
-                      "name": "wood 18mm",
+                      "name": "panel saw 18mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -7053,7 +7055,31 @@
                         }
                       ],
                       "tags": [
-                        "wood 18mm"
+                        "panel saw 18mm"
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.422,
+                      "y": 0.5,
+                      "uniqueID": "id-4516",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 25.25
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
                       ]
                     }
                   ],
@@ -7066,7 +7092,7 @@
                     {
                       "ap2Name": "geometry",
                       "ap1ID": "id-2875",
-                      "ap2ID": "id-2879"
+                      "ap2ID": "id-4516"
                     },
                     {
                       "ap2Name": "geometry",
@@ -7077,6 +7103,11 @@
                       "ap2Name": "number or geometry",
                       "ap1ID": "id-2885",
                       "ap2ID": "id-2869"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-4516",
+                      "ap2ID": "id-2879"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -7084,7 +7115,7 @@
                 {
                   "atomType": "Move",
                   "x": 0.2825,
-                  "y": 0.2926,
+                  "y": 0.2222,
                   "uniqueID": "id-2888",
                   "ioValues": [
                     {
@@ -7110,8 +7141,8 @@
                 },
                 {
                   "atomType": "Move",
-                  "x": 0.2825,
-                  "y": 0.4926,
+                  "x": 0.515,
+                  "y": 0.5944,
                   "uniqueID": "id-2894",
                   "ioValues": [
                     {
@@ -7138,7 +7169,7 @@
                 {
                   "atomType": "Rotate",
                   "x": 0.2825,
-                  "y": 0.6926,
+                  "y": 0.4222,
                   "uniqueID": "id-2900",
                   "ioValues": [
                     {
@@ -7162,7 +7193,7 @@
                 {
                   "atomType": "Move",
                   "x": 0.515,
-                  "y": 0.5549,
+                  "y": 0.3944,
                   "uniqueID": "id-2906",
                   "ioValues": [
                     {
@@ -7189,7 +7220,7 @@
                 {
                   "atomType": "Move",
                   "x": 0.515,
-                  "y": 0.7549,
+                  "y": 0.7944,
                   "uniqueID": "id-2912",
                   "ioValues": [
                     {
@@ -7216,7 +7247,7 @@
                 {
                   "atomType": "Assembly",
                   "x": 0.7475,
-                  "y": 0.4394,
+                  "y": 0.3869,
                   "uniqueID": "id-2918",
                   "ioValues": [
                     {
@@ -7244,6 +7275,54 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.2825,
+                  "y": 0.6222,
+                  "uniqueID": "id-4522",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 180
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.2825,
+                  "y": 0.8222,
+                  "uniqueID": "id-4528",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -90
+                    }
+                  ]
                 }
               ],
               "allConnectors": [
@@ -7255,12 +7334,17 @@
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-2867",
-                  "ap2ID": "id-2894"
+                  "ap2ID": "id-2900"
                 },
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-2867",
-                  "ap2ID": "id-2900"
+                  "ap2ID": "id-4522"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2867",
+                  "ap2ID": "id-4528"
                 },
                 {
                   "ap2Name": "Shape 1",
@@ -7278,11 +7362,6 @@
                   "ap2ID": "id-2906"
                 },
                 {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-2900",
-                  "ap2ID": "id-2912"
-                },
-                {
                   "ap2Name": "Shape3",
                   "ap1ID": "id-2906",
                   "ap2ID": "id-2918"
@@ -7296,6 +7375,16 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-2918",
                   "ap2ID": "id-2865"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-4522",
+                  "ap2ID": "id-2894"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-4528",
+                  "ap2ID": "id-2912"
                 }
               ],
               "fileTypeVersion": 1
@@ -7406,7 +7495,7 @@
                       "x": 0.7475,
                       "y": 0.5,
                       "uniqueID": "id-2948",
-                      "name": "wood 18mm",
+                      "name": "panel saw 18mm",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -7414,7 +7503,7 @@
                         }
                       ],
                       "tags": [
-                        "wood 18mm"
+                        "panel saw 18mm"
                       ]
                     }
                   ],
@@ -7645,7 +7734,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": 560
+                              "ioValue": 558.8
                             },
                             {
                               "name": "y length",
@@ -7699,7 +7788,7 @@
                           "x": 0.7475,
                           "y": 0.5,
                           "uniqueID": "id-3515",
-                          "name": "wood 12mm",
+                          "name": "panel saw 12mm",
                           "ioValues": [
                             {
                               "name": "geometry",
@@ -7707,7 +7796,7 @@
                             }
                           ],
                           "tags": [
-                            "wood 12mm"
+                            "panel saw 12mm"
                           ]
                         }
                       ],
@@ -8872,7 +8961,7 @@
                           "x": 0.7475,
                           "y": 0.5,
                           "uniqueID": "id-3954",
-                          "name": "wood 18mm",
+                          "name": "cnc 18mm blank A",
                           "ioValues": [
                             {
                               "name": "geometry",
@@ -8880,7 +8969,7 @@
                             }
                           ],
                           "tags": [
-                            "wood 18mm"
+                            "cnc 18mm blank A"
                           ]
                         }
                       ],
@@ -12085,7 +12174,7 @@
           "x": 0.1275,
           "y": 0.3222,
           "uniqueID": "id-3837",
-          "name": "Extract wood 18mm",
+          "name": "Extract cnc 18mm blank A",
           "ioValues": [
             {
               "name": "geometry",
@@ -12094,7 +12183,7 @@
           ],
           "tagIndex": 0,
           "selectedTags": [
-            "wood 18mm"
+            "cnc 18mm blank A"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -12104,7 +12193,7 @@
           "x": 0.1275,
           "y": 0.5222,
           "uniqueID": "id-3840",
-          "name": "Extract wood 12mm",
+          "name": "Extract cnc 18mm blank B",
           "ioValues": [
             {
               "name": "geometry",
@@ -12113,7 +12202,7 @@
           ],
           "tagIndex": 0,
           "selectedTags": [
-            "wood 12mm"
+            "cnc 18mm blank B"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -12123,7 +12212,7 @@
           "x": 0.1275,
           "y": 0.7222,
           "uniqueID": "id-3843",
-          "name": "Extract wood 6mm",
+          "name": "Extract cnc 18mm blank C",
           "ioValues": [
             {
               "name": "geometry",
@@ -12132,7 +12221,7 @@
           ],
           "tagIndex": 0,
           "selectedTags": [
-            "wood 6mm"
+            "cnc 18mm blank C"
           ],
           "includeUntagged": false,
           "notKeepOut": false
@@ -12151,78 +12240,6 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                -1,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
               "downwardFaceIndex": 10,
               "faceCount": 12,
               "faceNormal": [
@@ -12256,159 +12273,6 @@
                 0,
                 1,
                 -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                -1,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 136,
-              "faceCount": 138,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 7,
-              "faceNormal": [
-                0.707106781186548,
-                -0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 7,
-              "faceNormal": [
-                0.707106781186548,
-                -0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 6,
-              "faceCount": 7,
-              "faceNormal": [
-                -0.707106781186548,
-                0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 5,
-              "faceCount": 7,
-              "faceNormal": [
-                -0.707106781186548,
-                0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 6,
-              "faceCount": 7,
-              "faceNormal": [
-                -0.707106781186548,
-                -0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 5,
-              "faceCount": 7,
-              "faceNormal": [
-                -0.707106781186548,
-                -0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 7,
-              "faceNormal": [
-                0.707106781186548,
-                0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 7,
-              "faceNormal": [
-                0.707106781186548,
-                0.707106781186547,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 16,
-              "faceCount": 18,
-              "faceNormal": [
-                0,
-                1,
-                -1.1102230246251565e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 16,
-              "faceCount": 18,
-              "faceNormal": [
-                0,
-                1,
-                -1.1102230246251565e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 10,
-              "faceCount": 12,
-              "faceNormal": [
-                -1.0000000000000004,
-                -2.2204460492503136e-16,
-                -4.930380657631324e-32
-              ]
-            },
-            {
-              "downwardFaceIndex": 10,
-              "faceCount": 12,
-              "faceNormal": [
-                -1.0000000000000004,
-                -2.2204460492503136e-16,
-                -4.930380657631324e-32
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
               ]
             },
             {
@@ -12484,7 +12348,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 37
+          "orientationsForHashed": 12
         },
         {
           "atomType": "CutOrient",
@@ -12500,187 +12364,43 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
+              "downwardFaceIndex": 16,
+              "faceCount": 18,
               "faceNormal": [
+                0,
                 1,
-                0,
-                0
+                -1.1102230246251565e-16
               ]
             },
             {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
+              "downwardFaceIndex": 16,
+              "faceCount": 18,
               "faceNormal": [
+                0,
                 1,
-                0,
-                0
+                -1.1102230246251565e-16
               ]
             },
             {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
               "faceNormal": [
-                0,
-                -1,
-                0
+                -1.0000000000000004,
+                -2.2204460492503136e-16,
+                -4.930380657631324e-32
               ]
             },
             {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
               "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                -1,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                -1,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 1,
-              "faceCount": 6,
-              "faceNormal": [
-                1,
-                0,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                -1,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                -0.49999999999999994,
-                -0.8660254037844387,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                -0.49999999999999994,
-                -0.8660254037844387,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0.49999999999999994,
-                0.8660254037844388,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0.49999999999999994,
-                0.8660254037844388,
-                0
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                -0.5000000000000003,
-                0.8660254037844389,
-                -1.1829179713786698e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                -0.5000000000000003,
-                0.8660254037844389,
-                -1.1829179713786698e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0.5000000000000003,
-                -0.8660254037844396,
-                -3.1696191514317643e-17
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0.5000000000000003,
-                -0.8660254037844396,
-                -3.1696191514317643e-17
+                -1.0000000000000004,
+                -2.2204460492503136e-16,
+                -4.930380657631324e-32
               ]
             }
           ],
-          "orientationsForHashed": 20
+          "orientationsForHashed": 4
         },
         {
           "atomType": "CutOrient",
@@ -12696,35 +12416,8 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
+              "downwardFaceIndex": 136,
+              "faceCount": 138,
               "faceNormal": [
                 0,
                 0,
@@ -12732,7 +12425,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 4
+          "orientationsForHashed": 1
         },
         {
           "atomType": "CutLayout",
@@ -12747,11 +12440,11 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 2438.4
+              "ioValue": 1114.4
             },
             {
               "name": "Sheet Height",
-              "ioValue": 1219.2
+              "ioValue": 818.1
             },
             {
               "name": "Part Padding",
@@ -12763,311 +12456,107 @@
             },
             {
               "name": "Search Time (minutes)",
-              "ioValue": 2
+              "ioValue": 4
             }
           ],
           "placements": [
             [
               {
-                "id": 5,
-                "rotate": 270,
-                "translate": {
-                  "x": 664.9000244140625,
-                  "y": 360.0899963378906
-                }
-              },
-              {
-                "id": 12,
-                "rotate": 270,
-                "translate": {
-                  "x": 664.9000244140625,
-                  "y": 953.2900390625
-                }
-              },
-              {
                 "id": 7,
-                "rotate": 180,
+                "rotate": 270,
                 "translate": {
-                  "x": 1650.989990234375,
-                  "y": 351.1000061035156
-                }
-              },
-              {
-                "id": 6,
-                "rotate": 90,
-                "translate": {
-                  "x": 1680.9000244140625,
-                  "y": 943.449951171875
-                }
-              },
-              {
-                "id": 24,
-                "rotate": 0,
-                "translate": {
-                  "x": 2125.68017578125,
-                  "y": 588.7000122070312
-                }
-              },
-              {
-                "id": 26,
-                "rotate": 0,
-                "translate": {
-                  "x": 2313.070068359375,
-                  "y": 283.9000244140625
-                }
-              },
-              {
-                "id": 27,
-                "rotate": 0,
-                "translate": {
-                  "x": 2313.070068359375,
-                  "y": 851.7000122070312
-                }
-              },
-              {
-                "id": 19,
-                "rotate": 0,
-                "translate": {
-                  "x": 1986.8299560546875,
-                  "y": 608.489990234375
-                }
-              },
-              {
-                "id": 21,
-                "rotate": 90,
-                "translate": {
-                  "x": 2313.06982421875,
-                  "y": 1167.0899658203125
-                }
-              },
-              {
-                "id": 22,
-                "rotate": 0,
-                "translate": {
-                  "x": 1998.8599853515625,
-                  "y": 421.0899963378906
-                }
-              },
-              {
-                "id": 18,
-                "rotate": 180,
-                "translate": {
-                  "x": 2003.679931640625,
-                  "y": 233.69000244140625
-                }
-              }
-            ],
-            [
-              {
-                "id": 1,
-                "rotate": 90,
-                "translate": {
-                  "x": 664.9000244140625,
-                  "y": 413.54998779296875
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 0,
-                "translate": {
-                  "x": 1571.050048828125,
-                  "y": 360.1000061035156
-                }
-              },
-              {
-                "id": 25,
-                "rotate": 90,
-                "translate": {
-                  "x": 588.7000122070312,
-                  "y": 920.7899780273438
-                }
-              },
-              {
-                "id": 30,
-                "rotate": 90,
-                "translate": {
-                  "x": 1561.340087890625,
-                  "y": 932.2999877929688
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 180,
-                "translate": {
-                  "x": 2053.530029296875,
-                  "y": 467.0000305175781
-                }
-              },
-              {
-                "id": 13,
-                "rotate": 90,
-                "translate": {
-                  "x": 1562.9000244140625,
-                  "y": 778.1599731445312
+                  "x": 383.95001220703125,
+                  "y": 105.19999694824219
                 }
               },
               {
                 "id": 8,
                 "rotate": 90,
                 "translate": {
-                  "x": 318.20001220703125,
-                  "y": 1076.2899169921875
+                  "x": 383.95001220703125,
+                  "y": 315.57000732421875
                 }
               },
               {
-                "id": 11,
+                "id": 10,
                 "rotate": 0,
                 "translate": {
-                  "x": 2356.579833984375,
-                  "y": 318.20001220703125
+                  "x": 770.8599853515625,
+                  "y": 383.95001220703125
                 }
               },
               {
-                "id": 14,
+                "id": 5,
+                "rotate": 180,
+                "translate": {
+                  "x": 959.02001953125,
+                  "y": 383.95001220703125
+                }
+              },
+              {
+                "id": 3,
                 "rotate": 270,
                 "translate": {
-                  "x": 869.5,
-                  "y": 1063.419921875
+                  "x": 318.20001220703125,
+                  "y": 480.6000061035156
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 270,
+                "translate": {
+                  "x": 318.20001220703125,
+                  "y": 604.219970703125
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 270,
+                "translate": {
+                  "x": 318.20001220703125,
+                  "y": 727.8400268554688
+                }
+              }
+            ],
+            [
+              {
+                "id": 11,
+                "rotate": 90,
+                "translate": {
+                  "x": 383.95001220703125,
+                  "y": 105.19999694824219
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 270,
+                "translate": {
+                  "x": 383.95001220703125,
+                  "y": 293.3599853515625
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 90,
+                "translate": {
+                  "x": 383.95001220703125,
+                  "y": 503.760009765625
                 }
               },
               {
                 "id": 9,
                 "rotate": 270,
                 "translate": {
-                  "x": 1420.800048828125,
-                  "y": 1094.60009765625
+                  "x": 383.95001220703125,
+                  "y": 691.9500122070312
                 }
               },
               {
-                "id": 10,
-                "rotate": 90,
-                "translate": {
-                  "x": 2057.199951171875,
-                  "y": 1099.2999267578125
-                }
-              },
-              {
-                "id": 16,
-                "rotate": 270,
-                "translate": {
-                  "x": 730.0999755859375,
-                  "y": 1127
-                }
-              },
-              {
-                "id": 23,
-                "rotate": 180,
-                "translate": {
-                  "x": 1959.9300537109375,
-                  "y": 943.7899780273438
-                }
-              },
-              {
-                "id": 17,
-                "rotate": 180,
-                "translate": {
-                  "x": 2001.239990234375,
-                  "y": 943.7899780273438
-                }
-              },
-              {
-                "id": 20,
-                "rotate": 180,
-                "translate": {
-                  "x": 2047.3699951171875,
-                  "y": 943.7899780273438
-                }
-              }
-            ],
-            [
-              {
-                "id": 15,
-                "rotate": 90,
-                "translate": {
-                  "x": 664.9000854492188,
-                  "y": 360.10003662109375
-                }
-              },
-              {
-                "id": 4,
-                "rotate": 270,
-                "translate": {
-                  "x": 646.9000244140625,
-                  "y": 961.4400024414062
-                }
-              },
-              {
-                "id": 32,
-                "rotate": 90,
-                "translate": {
-                  "x": 1677.75,
-                  "y": 779.8999633789062
-                }
-              },
-              {
-                "id": 31,
-                "rotate": 270,
-                "translate": {
-                  "x": 1677.75,
-                  "y": 968.0499877929688
-                }
-              },
-              {
-                "id": 36,
-                "rotate": 90,
-                "translate": {
-                  "x": 1713.75,
-                  "y": 569.510009765625
-                }
-              },
-              {
-                "id": 34,
-                "rotate": 90,
-                "translate": {
-                  "x": 1713.7498779296875,
-                  "y": 359.1199951171875
-                }
-              },
-              {
-                "id": 33,
-                "rotate": 270,
-                "translate": {
-                  "x": 1713.75,
-                  "y": 148.72000122070312
-                }
-              },
-              {
-                "id": 35,
+                "id": 1,
                 "rotate": 0,
                 "translate": {
-                  "x": 2202.89013671875,
-                  "y": 383.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 0,
-                "rotate": 270,
-                "translate": {
-                  "x": 664.9000244140625,
-                  "y": 413.54998779296875
-                }
-              },
-              {
-                "id": 29,
-                "rotate": 90,
-                "translate": {
-                  "x": 383.95001220703125,
-                  "y": 932.2899780273438
-                }
-              },
-              {
-                "id": 28,
-                "rotate": 90,
-                "translate": {
-                  "x": 1110,
-                  "y": 920.7899780273438
+                  "x": 829.7100219726562,
+                  "y": 318.20001220703125
                 }
               }
             ]
@@ -13087,11 +12576,12 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 2438.4
+              "ioValue": 2438.4,
+              "currentEquation": "2438.4"
             },
             {
               "name": "Sheet Height",
-              "ioValue": 1219.2
+              "ioValue": 397.9
             },
             {
               "name": "Part Padding",
@@ -13099,7 +12589,7 @@
             },
             {
               "name": "Orientations",
-              "ioValue": 12
+              "ioValue": 4
             },
             {
               "name": "Search Time (minutes)",
@@ -13109,163 +12599,35 @@
           "placements": [
             [
               {
-                "id": 12,
-                "rotate": 180,
+                "id": 0,
+                "rotate": 90,
                 "translate": {
-                  "x": 93.69999694824219,
-                  "y": 284.4999694824219
-                }
-              },
-              {
-                "id": 5,
-                "rotate": 180,
-                "translate": {
-                  "x": 234.20999145507812,
-                  "y": 296.4999694824219
-                }
-              },
-              {
-                "id": 16,
-                "rotate": 270,
-                "translate": {
-                  "x": 284.5,
-                  "y": 686.7000122070312
-                }
-              },
-              {
-                "id": 11,
-                "rotate": 180,
-                "translate": {
-                  "x": 610.510009765625,
-                  "y": 296.4999694824219
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 0,
-                "translate": {
-                  "x": 704.1300048828125,
-                  "y": 296.5
-                }
-              },
-              {
-                "id": 14,
-                "rotate": 0,
-                "translate": {
-                  "x": 374.72003173828125,
-                  "y": 308.5
-                }
-              },
-              {
-                "id": 15,
-                "rotate": 270,
-                "translate": {
-                  "x": 284.5,
-                  "y": 874.1000366210938
-                }
-              },
-              {
-                "id": 18,
-                "rotate": 0,
-                "translate": {
-                  "x": 662.7000122070312,
-                  "y": 877.5
-                }
-              },
-              {
-                "id": 13,
-                "rotate": 270,
-                "translate": {
-                  "x": 1035.6600341796875,
-                  "y": 502.8900146484375
+                  "x": 588.7000122070312,
+                  "y": 93.69999694824219
                 }
               },
               {
                 "id": 1,
-                "rotate": 0,
-                "translate": {
-                  "x": 515.22998046875,
-                  "y": 309.1000061035156
-                }
-              },
-              {
-                "id": 17,
                 "rotate": 90,
                 "translate": {
-                  "x": 1035.4400634765625,
-                  "y": 315.489990234375
+                  "x": 588.7000122070312,
+                  "y": 281.0999755859375
                 }
               },
               {
-                "id": 7,
-                "rotate": 0,
+                "id": 2,
+                "rotate": 270,
                 "translate": {
-                  "x": 803.2100219726562,
-                  "y": 877.5
-                }
-              },
-              {
-                "id": 8,
-                "rotate": 180,
-                "translate": {
-                  "x": 896.8300170898438,
-                  "y": 890.7000732421875
-                }
-              },
-              {
-                "id": 10,
-                "rotate": 180,
-                "translate": {
-                  "x": 990.4500122070312,
-                  "y": 878.68994140625
-                }
-              },
-              {
-                "id": 4,
-                "rotate": 0,
-                "translate": {
-                  "x": 1084.0699462890625,
-                  "y": 879.280029296875
-                }
-              },
-              {
-                "id": 0,
-                "rotate": 90,
-                "translate": {
-                  "x": 283.89996337890625,
-                  "y": 1014.6100463867188
+                  "x": 1461.300048828125,
+                  "y": 93.69999694824219
                 }
               },
               {
                 "id": 3,
-                "rotate": 0,
-                "translate": {
-                  "x": 1177.68994140625,
-                  "y": 879.8800048828125
-                }
-              },
-              {
-                "id": 19,
                 "rotate": 270,
                 "translate": {
-                  "x": 1035.4400634765625,
-                  "y": 128.08999633789062
-                }
-              },
-              {
-                "id": 6,
-                "rotate": 180,
-                "translate": {
-                  "x": 1271.31005859375,
-                  "y": 880.4100341796875
-                }
-              },
-              {
-                "id": 9,
-                "rotate": 90,
-                "translate": {
-                  "x": 283.89996337890625,
-                  "y": 1108.22998046875
+                  "x": 1461.300048828125,
+                  "y": 281.0999755859375
                 }
               }
             ]
@@ -13285,11 +12647,11 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 2438.4
+              "ioValue": 1346.2
             },
             {
               "name": "Sheet Height",
-              "ioValue": 1219.2
+              "ioValue": 736.6
             },
             {
               "name": "Part Padding",
@@ -13297,7 +12659,7 @@
             },
             {
               "name": "Orientations",
-              "ioValue": 12
+              "ioValue": 4
             },
             {
               "name": "Search Time (minutes)",
@@ -13307,35 +12669,11 @@
           "placements": [
             [
               {
-                "id": 1,
-                "rotate": 0,
-                "translate": {
-                  "x": 283.8999938964844,
-                  "y": 308.5
-                }
-              },
-              {
                 "id": 0,
                 "rotate": 90,
                 "translate": {
-                  "x": 308.4999694824219,
-                  "y": 900.9000244140625
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 90,
-                "translate": {
-                  "x": 876.300048828125,
-                  "y": 333.1000061035156
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 90,
-                "translate": {
-                  "x": 925.5,
-                  "y": 900.8900146484375
+                  "x": 664.9000854492188,
+                  "y": 360.10003662109375
                 }
               }
             ]
