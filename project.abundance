@@ -9806,7 +9806,7 @@
                       "x": 0.05,
                       "y": 0.4,
                       "uniqueID": "id-3645",
-                      "name": "Anchor Bolt",
+                      "name": "Anchor Pin",
                       "topLevel": false,
                       "allAtoms": [
                         {
@@ -9822,67 +9822,9 @@
                           ]
                         },
                         {
-                          "atomType": "RegularPolygon",
-                          "x": 0.05,
-                          "y": 0.4104,
-                          "uniqueID": "id-3649",
-                          "ioValues": [
-                            {
-                              "name": "number of sides",
-                              "ioValue": 32
-                            },
-                            {
-                              "name": "diameter",
-                              "ioValue": 22.2
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Extrude",
-                          "x": 0.205,
-                          "y": 0.4104,
-                          "uniqueID": "id-3653",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "height",
-                              "ioValue": 5.2
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Move",
-                          "x": 0.36,
-                          "y": 0.466,
-                          "uniqueID": "id-3657",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "xDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
-                            },
-                            {
-                              "name": "yDist",
-                              "ioValue": 0,
-                              "currentEquation": "0"
-                            },
-                            {
-                              "name": "zDist",
-                              "ioValue": -5.2
-                            }
-                          ]
-                        },
-                        {
                           "atomType": "Circle",
                           "x": 0.05,
-                          "y": 0.6104,
+                          "y": 0.5,
                           "uniqueID": "id-3663",
                           "ioValues": [
                             {
@@ -9893,8 +9835,8 @@
                         },
                         {
                           "atomType": "Extrude",
-                          "x": 0.205,
-                          "y": 0.6104,
+                          "x": 0.2825,
+                          "y": 0.5,
                           "uniqueID": "id-3666",
                           "ioValues": [
                             {
@@ -9908,25 +9850,8 @@
                           ]
                         },
                         {
-                          "atomType": "Fusion",
-                          "x": 0.515,
-                          "y": 0.5,
-                          "uniqueID": "id-3670",
-                          "ioValues": [
-                            {
-                              "name": "Shape 1",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape2",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ],
-                          "unionType": "Fusion"
-                        },
-                        {
                           "atomType": "Color",
-                          "x": 0.67,
+                          "x": 0.515,
                           "y": 0.5,
                           "uniqueID": "id-3676",
                           "ioValues": [
@@ -9940,7 +9865,7 @@
                         },
                         {
                           "atomType": "Add-BOM-Tag",
-                          "x": 0.825,
+                          "x": 0.7475,
                           "y": 0.5,
                           "uniqueID": "id-3679",
                           "name": "Add BOM Tag",
@@ -9951,60 +9876,40 @@
                             },
                             {
                               "name": "Item Name",
-                              "ioValue": "Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)",
-                              "currentEquation": "Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)"
+                              "ioValue": "Everbilt 3/8 in x 4 ft plain steel round rod, cut into four 12 in anchor pins",
+                              "currentEquation": "Everbilt 3/8 in x 4 ft plain steel round rod, cut into four 12 in anchor pins"
                             },
                             {
                               "name": "Number Needed",
-                              "ioValue": 1
+                              "ioValue": 0.25
                             },
                             {
                               "name": "Cost (USD)",
-                              "ioValue": 2.21
+                              "ioValue": 2.7325
                             },
                             {
                               "name": "Source Link",
-                              "ioValue": "https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647",
-                              "currentEquation": "https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647"
+                              "ioValue": "https://www.homedepot.com/p/Everbilt-3-8-in-x-4-ft-Plain-Steel-Solid-Round-Rod-0008/332734010",
+                              "currentEquation": "https://www.homedepot.com/p/Everbilt-3-8-in-x-4-ft-Plain-Steel-Solid-Round-Rod-0008/332734010"
                             }
                           ],
                           "BOMitem": {
-                            "BOMitemName": "Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)",
-                            "numberNeeded": 1,
-                            "costUSD": 2.21,
-                            "source": "https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647"
+                            "BOMitemName": "Everbilt 3/8 in x 4 ft plain steel round rod, cut into four 12 in anchor pins",
+                            "numberNeeded": 0.25,
+                            "costUSD": 2.7325,
+                            "source": "https://www.homedepot.com/p/Everbilt-3-8-in-x-4-ft-Plain-Steel-Solid-Round-Rod-0008/332734010"
                           }
                         }
                       ],
                       "allConnectors": [
                         {
                           "ap2Name": "geometry",
-                          "ap1ID": "id-3649",
-                          "ap2ID": "id-3653"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-3653",
-                          "ap2ID": "id-3657"
-                        },
-                        {
-                          "ap2Name": "Shape 1",
-                          "ap1ID": "id-3657",
-                          "ap2ID": "id-3670"
-                        },
-                        {
-                          "ap2Name": "geometry",
                           "ap1ID": "id-3663",
                           "ap2ID": "id-3666"
                         },
                         {
-                          "ap2Name": "Shape2",
-                          "ap1ID": "id-3666",
-                          "ap2ID": "id-3670"
-                        },
-                        {
                           "ap2Name": "geometry",
-                          "ap1ID": "id-3670",
+                          "ap1ID": "id-3666",
                           "ap2ID": "id-3676"
                         },
                         {
@@ -11774,7 +11679,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# Maslow Mini Work Cart\n\nA rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms, drawers and open shelves below, and a rack on the back for 24 x 48 in sheets.\n\n## Layout\n- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 98 mm (3.9 in) storage space between them, reached through rounded slots in the front, back and end aprons. Corners are chamfered 3.75 in so the arms can come out of them.\n- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued flat (3 in wide x 1-1/2 in thick x 33 in long). The belts pull sideways in the plane of the table, so the 3 in width takes that load. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box. The front-right and back-left arms run on the bottom skin; the other two hang under the top skin, so the pairs cross without touching.\n- **Anchors:** a 3/8 in pin (10 in carriage bolt through the arm and a 3-layer plywood riser, held by a shaft collar) sits 1 ft past each corner when the arm is out (Beam_Extension = 11 in) and 1 in past it when stowed. The Maslow belt end ring drops over it; it covers ring heights up to about 5 in above the top.\n- **Lock:** with the arm out, a 3/8 x 4 in clevis pin goes through the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.\n- **Below:** four drawers on 22 in full-extension slides (left bay), a shelf and open storage sized for the Mini (right bay).\n- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge.\n- **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.\n\n## Inputs\n- `Beam_Extension` (slider, 0 to 11 in in 1 in steps): slides all four arms out. The Mini placeholder's belts follow the anchors.\n- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).\n\n## Notes\n- Work surface height assumes a 7.5 in caster mounting height. Check yours and adjust `Work_Height` if needed.\n- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).\n- Dog holes over the two arms that run under the top skin are left out, because the sleeves block them.\n- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.\n- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout.",
+      "readMeText": "# Maslow Mini Work Cart\n\nA rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms, drawers and open shelves below, and a rack on the back for 24 x 48 in sheets.\n\n## Layout\n- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 7 in (178 mm) storage space between them, reached through rounded slots in the front, back and end aprons. Corners are chamfered 3 in so the arms can come out of them.\n- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued face to face and stood on edge: 3 in tall x 1-1/2 in wide x 33 in long, so the deep direction resists vertical bending. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box. The front-right and back-left arms run on the bottom skin; the other two hang under the top skin, so the pairs cross without touching.\n- **Anchors:** a 12 in smooth 3/8 in steel pin stands in a 5-layer plywood riser at the end of each arm, held by a shaft collar on top (glue it in or add a second collar under the arm). The Maslow belt end ring drops over it; the pin reaches about 4 in above the work surface.\n- **Lock:** with the arm out, a 3/8 x 3 in clevis pin goes across the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.\n- **Below:** four drawers on 22 in full-extension slides (left bay), a shelf and open storage sized for the Mini (right bay).\n- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge.\n- **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.\n\n## Inputs\n- `Arm_Extension` (slider, 0 to 11.5 in in 1/2 in steps): 0 pushes all four arms in, with the anchor pins just past the corners; 11.5 in pulls them out to the cutting position, with the pins 12 in past the corners. The Mini placeholder's belts follow the anchors.\n- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).\n\n## Notes\n- Work surface height assumes a 7.5 in caster mounting height. Check yours and adjust `Work_Height` if needed.\n- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).\n- Dog holes directly over the two arms that run under the top skin are left out, because the arms block them.\n- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.\n- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout; see the Cut Sheets molecule.",
       "global": true
     },
     {
@@ -12699,341 +12604,285 @@
           "placements": [
             [
               {
-                "id": 6,
+                "id": 0,
                 "rotate": 270,
                 "translate": {
-                  "x": 351.1000061035156,
-                  "y": 281.45001220703125
-                }
-              },
-              {
-                "id": 0,
-                "rotate": 90,
-                "translate": {
-                  "x": 1367.0999755859375,
+                  "x": 664.9000244140625,
                   "y": 413.54998779296875
                 }
               },
               {
-                "id": 20,
-                "rotate": 90,
-                "translate": {
-                  "x": 569.6500244140625,
-                  "y": 880.5999755859375
-                }
-              },
-              {
-                "id": 8,
-                "rotate": 90,
-                "translate": {
-                  "x": 318.20001220703125,
-                  "y": 755.239990234375
-                }
-              },
-              {
-                "id": 21,
-                "rotate": 180,
-                "translate": {
-                  "x": 2085.5,
-                  "y": 569.6500244140625
-                }
-              },
-              {
-                "id": 37,
+                "id": 7,
                 "rotate": 270,
                 "translate": {
-                  "x": 423.6000061035156,
-                  "y": 976.6900024414062
+                  "x": 1680.89990234375,
+                  "y": 321.19000244140625
                 }
               },
               {
-                "id": 42,
-                "rotate": 180,
+                "id": 6,
+                "rotate": 90,
                 "translate": {
-                  "x": 2181.590087890625,
-                  "y": 423.6000061035156
+                  "x": 1680.9000244140625,
+                  "y": 883.6400146484375
                 }
               },
               {
-                "id": 17,
+                "id": 20,
                 "rotate": 180,
                 "translate": {
-                  "x": 900.7000122070312,
-                  "y": 1005.9400024414062
+                  "x": 2125.68994140625,
+                  "y": 588.7000122070312
+                }
+              },
+              {
+                "id": 26,
+                "rotate": 90,
+                "translate": {
+                  "x": 342.1000061035156,
+                  "y": 920.7899780273438
+                }
+              },
+              {
+                "id": 24,
+                "rotate": 0,
+                "translate": {
+                  "x": 2313.070068359375,
+                  "y": 342.1000061035156
+                }
+              },
+              {
+                "id": 22,
+                "rotate": 270,
+                "translate": {
+                  "x": 968.1000366210938,
+                  "y": 920.7999877929688
+                }
+              },
+              {
+                "id": 23,
+                "rotate": 90,
+                "translate": {
+                  "x": 283.89996337890625,
+                  "y": 1108.1800537109375
                 }
               },
               {
                 "id": 25,
                 "rotate": 270,
                 "translate": {
-                  "x": 342.1000061035156,
-                  "y": 1072.780029296875
-                }
-              },
-              {
-                "id": 11,
-                "rotate": 90,
-                "translate": {
-                  "x": 1272.39990234375,
-                  "y": 1005.9500732421875
-                }
-              },
-              {
-                "id": 27,
-                "rotate": 90,
-                "translate": {
-                  "x": 1562.9000244140625,
-                  "y": 891.5
-                }
-              },
-              {
-                "id": 14,
-                "rotate": 0,
-                "translate": {
-                  "x": 2273.130126953125,
-                  "y": 233.10000610351562
-                }
-              },
-              {
-                "id": 10,
-                "rotate": 180,
-                "translate": {
-                  "x": 2296.0400390625,
-                  "y": 784.3999633789062
-                }
-              },
-              {
-                "id": 28,
-                "rotate": 90,
-                "translate": {
-                  "x": 1107.800048828125,
-                  "y": 1120.4000244140625
-                }
-              },
-              {
-                "id": 34,
-                "rotate": 90,
-                "translate": {
-                  "x": 42.59000015258789,
-                  "y": 640.7899780273438
-                }
-              },
-              {
-                "id": 24,
-                "rotate": 270,
-                "translate": {
-                  "x": 1886.3299560546875,
-                  "y": 1155.0699462890625
-                }
-              },
-              {
-                "id": 19,
-                "rotate": 90,
-                "translate": {
-                  "x": 157.02999877929688,
-                  "y": 629.8800048828125
+                  "x": 909.8900146484375,
+                  "y": 1108.199951171875
                 }
               },
               {
                 "id": 13,
-                "rotate": 90,
-                "translate": {
-                  "x": 461.97998046875,
-                  "y": 634.4400024414062
-                }
-              },
-              {
-                "id": 35,
                 "rotate": 0,
                 "translate": {
-                  "x": 1633.1800537109375,
-                  "y": 1058.969970703125
+                  "x": 2268.330078125,
+                  "y": 917.300048828125
                 }
               },
               {
-                "id": 16,
+                "id": 14,
                 "rotate": 180,
                 "translate": {
-                  "x": 1729.27001953125,
-                  "y": 1029.7100830078125
-                }
-              },
-              {
-                "id": 18,
-                "rotate": 90,
-                "translate": {
-                  "x": 1854.6199951171875,
-                  "y": 1048.06005859375
-                }
-              },
-              {
-                "id": 30,
-                "rotate": 270,
-                "translate": {
-                  "x": 1969.0599365234375,
-                  "y": 1058.969970703125
-                }
-              },
-              {
-                "id": 41,
-                "rotate": 180,
-                "translate": {
-                  "x": 2271.02001953125,
-                  "y": 1145.1900634765625
-                }
-              },
-              {
-                "id": 40,
-                "rotate": 0,
-                "translate": {
-                  "x": 2356.199951171875,
-                  "y": 1145.18994140625
+                  "x": 2366.2099609375,
+                  "y": 917.2999877929688
                 }
               },
               {
                 "id": 31,
                 "rotate": 180,
                 "translate": {
-                  "x": 2364.66015625,
-                  "y": 423.5999755859375
+                  "x": 1294.5799560546875,
+                  "y": 1167.4700927734375
+                }
+              },
+              {
+                "id": 30,
+                "rotate": 0,
+                "translate": {
+                  "x": 1379.760009765625,
+                  "y": 1167.469970703125
+                }
+              },
+              {
+                "id": 33,
+                "rotate": 90,
+                "translate": {
+                  "x": 1464.9400634765625,
+                  "y": 1167.4700927734375
                 }
               },
               {
                 "id": 29,
-                "rotate": 90,
-                "translate": {
-                  "x": 2364.66015625,
-                  "y": 338.4100036621094
-                }
-              },
-              {
-                "id": 46,
                 "rotate": 0,
                 "translate": {
-                  "x": 2364.659912109375,
-                  "y": 253.22999572753906
-                }
-              },
-              {
-                "id": 45,
-                "rotate": 270,
-                "translate": {
-                  "x": 2181.579833984375,
-                  "y": 1058.969970703125
-                }
-              },
-              {
-                "id": 36,
-                "rotate": 0,
-                "translate": {
-                  "x": 2364.659912109375,
-                  "y": 168.0399932861328
-                }
-              },
-              {
-                "id": 44,
-                "rotate": 0,
-                "translate": {
-                  "x": 2364.659912109375,
-                  "y": 82.85000610351562
-                }
-              }
-            ],
-            [
-              {
-                "id": 4,
-                "rotate": 90,
-                "translate": {
-                  "x": 646.9000244140625,
-                  "y": 281.45001220703125
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 270,
-                "translate": {
-                  "x": 360.1000061035156,
-                  "y": 844.3400268554688
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 270,
-                "translate": {
-                  "x": 1080.300048828125,
-                  "y": 844.3400268554688
-                }
-              },
-              {
-                "id": 7,
-                "rotate": 0,
-                "translate": {
-                  "x": 1761.60009765625,
-                  "y": 351.1000061035156
-                }
-              },
-              {
-                "id": 9,
-                "rotate": 90,
-                "translate": {
-                  "x": 1758.599853515625,
-                  "y": 774.0599975585938
-                }
-              },
-              {
-                "id": 43,
-                "rotate": 0,
-                "translate": {
-                  "x": 2125.3798828125,
-                  "y": 423.6000061035156
+                  "x": 1550.1199951171875,
+                  "y": 1167.469970703125
                 }
               },
               {
                 "id": 38,
                 "rotate": 180,
                 "translate": {
-                  "x": 2210.56005859375,
-                  "y": 423.6000061035156
+                  "x": 1635.2999267578125,
+                  "y": 1167.4700927734375
                 }
               },
               {
-                "id": 33,
+                "id": 36,
                 "rotate": 270,
                 "translate": {
-                  "x": 1864,
-                  "y": 889.7899780273438
+                  "x": 1720.469970703125,
+                  "y": 1167.469970703125
                 }
               },
               {
-                "id": 26,
-                "rotate": 0,
-                "translate": {
-                  "x": 2306.64990234375,
-                  "y": 749.47998046875
-                }
-              },
-              {
-                "id": 22,
-                "rotate": 0,
-                "translate": {
-                  "x": 1347.300048828125,
-                  "y": 298.03997802734375
-                }
-              },
-              {
-                "id": 23,
+                "id": 37,
                 "rotate": 270,
                 "translate": {
-                  "x": 1705.25,
-                  "y": 985.8800048828125
+                  "x": 1805.64990234375,
+                  "y": 1167.469970703125
+                }
+              },
+              {
+                "id": 43,
+                "rotate": 270,
+                "translate": {
+                  "x": 1890.8199462890625,
+                  "y": 1167.469970703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 12,
+                "rotate": 90,
+                "translate": {
+                  "x": 664.9000244140625,
+                  "y": 233.10000610351562
+                }
+              },
+              {
+                "id": 5,
+                "rotate": 90,
+                "translate": {
+                  "x": 664.9000244140625,
+                  "y": 826.300048828125
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 270,
+                "translate": {
+                  "x": 1689.89990234375,
+                  "y": 241.24000549316406
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 0,
+                "translate": {
+                  "x": 1391.6099853515625,
+                  "y": 800.6900024414062
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 1813.52001953125,
+                  "y": 723.72998046875
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 270,
+                "translate": {
+                  "x": 1771.6201171875,
+                  "y": 1026.7900390625
+                }
+              },
+              {
+                "id": 21,
+                "rotate": 180,
+                "translate": {
+                  "x": 2267.31005859375,
+                  "y": 588.7000122070312
+                }
+              },
+              {
+                "id": 19,
+                "rotate": 270,
+                "translate": {
+                  "x": 1547.1201171875,
+                  "y": 1146.97998046875
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 270,
+                "translate": {
+                  "x": 1734.52001953125,
+                  "y": 1146.97998046875
+                }
+              },
+              {
+                "id": 16,
+                "rotate": 180,
+                "translate": {
+                  "x": 2108.3701171875,
+                  "y": 388.7799987792969
+                }
+              },
+              {
+                "id": 18,
+                "rotate": 90,
+                "translate": {
+                  "x": 1921.919921875,
+                  "y": 1146.97998046875
+                }
+              },
+              {
+                "id": 40,
+                "rotate": 270,
+                "translate": {
+                  "x": 1372.389892578125,
+                  "y": 1161.47998046875
                 }
               },
               {
                 "id": 39,
                 "rotate": 270,
                 "translate": {
-                  "x": 1482.989990234375,
-                  "y": 1081.969970703125
+                  "x": 2058.18994140625,
+                  "y": 1136.6400146484375
+                }
+              },
+              {
+                "id": 32,
+                "rotate": 90,
+                "translate": {
+                  "x": 2092.590087890625,
+                  "y": 252.489990234375
+                }
+              },
+              {
+                "id": 45,
+                "rotate": 90,
+                "translate": {
+                  "x": 2092.590087890625,
+                  "y": 167.30999755859375
+                }
+              },
+              {
+                "id": 47,
+                "rotate": 270,
+                "translate": {
+                  "x": 2092.579833984375,
+                  "y": 82.1199951171875
                 }
               }
             ],
@@ -13047,39 +12896,157 @@
                 }
               },
               {
-                "id": 32,
+                "id": 9,
                 "rotate": 0,
                 "translate": {
-                  "x": 1372.3900146484375,
-                  "y": 423.6000061035156
-                }
-              }
-            ],
-            [
-              {
-                "id": 12,
-                "rotate": 270,
-                "translate": {
-                  "x": 664.9000244140625,
-                  "y": 233.10000610351562
+                  "x": 1391.6099853515625,
+                  "y": 318.20001220703125
                 }
               },
               {
-                "id": 5,
+                "id": 27,
+                "rotate": 270,
+                "translate": {
+                  "x": 423.6000061035156,
+                  "y": 869.6900024414062
+                }
+              },
+              {
+                "id": 11,
+                "rotate": 0,
+                "translate": {
+                  "x": 1515.22998046875,
+                  "y": 318.20001220703125
+                }
+              },
+              {
+                "id": 28,
                 "rotate": 90,
                 "translate": {
-                  "x": 664.9000244140625,
-                  "y": 826.300048828125
+                  "x": 423.6000061035156,
+                  "y": 954.8699951171875
+                }
+              },
+              {
+                "id": 42,
+                "rotate": 180,
+                "translate": {
+                  "x": 1619.6300048828125,
+                  "y": 423.6000061035156
+                }
+              },
+              {
+                "id": 34,
+                "rotate": 270,
+                "translate": {
+                  "x": 1270.800048828125,
+                  "y": 889.7900390625
+                }
+              },
+              {
+                "id": 48,
+                "rotate": 270,
+                "translate": {
+                  "x": 1270.800048828125,
+                  "y": 974.9700317382812
+                }
+              },
+              {
+                "id": 49,
+                "rotate": 90,
+                "translate": {
+                  "x": 423.6000061035156,
+                  "y": 1054.8699951171875
+                }
+              },
+              {
+                "id": 35,
+                "rotate": 180,
+                "translate": {
+                  "x": 1731.7099609375,
+                  "y": 423.6000061035156
+                }
+              },
+              {
+                "id": 41,
+                "rotate": 270,
+                "translate": {
+                  "x": 1270.489990234375,
+                  "y": 1060.1500244140625
+                }
+              },
+              {
+                "id": 44,
+                "rotate": 0,
+                "translate": {
+                  "x": 1372.3900146484375,
+                  "y": 804.6099853515625
+                }
+              },
+              {
+                "id": 52,
+                "rotate": 270,
+                "translate": {
+                  "x": 1372.389892578125,
+                  "y": 719.4300537109375
+                }
+              },
+              {
+                "id": 50,
+                "rotate": 90,
+                "translate": {
+                  "x": 1457.56005859375,
+                  "y": 724.699951171875
+                }
+              },
+              {
+                "id": 51,
+                "rotate": 270,
+                "translate": {
+                  "x": 1736.679931640625,
+                  "y": 1055.1800537109375
+                }
+              },
+              {
+                "id": 46,
+                "rotate": 90,
+                "translate": {
+                  "x": 1736.989990234375,
+                  "y": 970
+                }
+              },
+              {
+                "id": 53,
+                "rotate": 90,
+                "translate": {
+                  "x": 42.59000015258789,
+                  "y": 1140.050048828125
+                }
+              },
+              {
+                "id": 54,
+                "rotate": 270,
+                "translate": {
+                  "x": 127.77000427246094,
+                  "y": 1140.0499267578125
                 }
               }
             ],
             [
               {
-                "id": 15,
+                "id": 4,
                 "rotate": 90,
                 "translate": {
-                  "x": 664.9000854492188,
-                  "y": 360.0999755859375
+                  "x": 646.9000244140625,
+                  "y": 241.24998474121094
+                }
+              },
+              {
+                "id": 15,
+                "rotate": 270,
+                "translate": {
+                  "x": 664.9000244140625,
+                  "y": 842.5899658203125
                 }
               }
             ]
@@ -13121,195 +13088,195 @@
           "placements": [
             [
               {
-                "id": 5,
-                "rotate": 180,
-                "translate": {
-                  "x": 56.86000061035156,
-                  "y": 296.4999694824219
-                }
-              },
-              {
-                "id": 11,
-                "rotate": 90,
-                "translate": {
-                  "x": 296.4999694824219,
-                  "y": 649.8599853515625
-                }
-              },
-              {
-                "id": 3,
+                "id": 22,
                 "rotate": 270,
                 "translate": {
-                  "x": 283.9000244140625,
-                  "y": 763.5799560546875
-                }
-              },
-              {
-                "id": 23,
-                "rotate": 0,
-                "translate": {
-                  "x": 648.0899658203125,
-                  "y": 385.5
-                }
-              },
-              {
-                "id": 20,
-                "rotate": 0,
-                "translate": {
-                  "x": 758.2799682617188,
-                  "y": 385.5
-                }
-              },
-              {
-                "id": 9,
-                "rotate": 0,
-                "translate": {
-                  "x": 170.5800018310547,
-                  "y": 309.0899963378906
-                }
-              },
-              {
-                "id": 14,
-                "rotate": 90,
-                "translate": {
                   "x": 385.5,
-                  "y": 875.5299682617188
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 90,
-                "translate": {
-                  "x": 296.4999694824219,
-                  "y": 987.47998046875
-                }
-              },
-              {
-                "id": 17,
-                "rotate": 0,
-                "translate": {
-                  "x": 868.4600219726562,
-                  "y": 385.5
-                }
-              },
-              {
-                "id": 8,
-                "rotate": 90,
-                "translate": {
-                  "x": 296.4999694824219,
-                  "y": 1101.1900634765625
-                }
-              },
-              {
-                "id": 4,
-                "rotate": 90,
-                "translate": {
-                  "x": 876.9000244140625,
-                  "y": 987.47998046875
-                }
-              },
-              {
-                "id": 7,
-                "rotate": 180,
-                "translate": {
-                  "x": 284.29998779296875,
-                  "y": 309.0999755859375
-                }
-              },
-              {
-                "id": 10,
-                "rotate": 90,
-                "translate": {
-                  "x": 876.9000244140625,
-                  "y": 1101.1900634765625
-                }
-              },
-              {
-                "id": 6,
-                "rotate": 90,
-                "translate": {
-                  "x": 1054.9000244140625,
-                  "y": 873.760009765625
+                  "y": 43.09000015258789
                 }
               },
               {
                 "id": 12,
-                "rotate": 180,
+                "rotate": 90,
                 "translate": {
-                  "x": 946.5599975585938,
-                  "y": 431.4000244140625
+                  "x": 385.5,
+                  "y": 129.27000427246094
+                }
+              },
+              {
+                "id": 13,
+                "rotate": 270,
+                "translate": {
+                  "x": 385.5,
+                  "y": 215.4499969482422
                 }
               },
               {
                 "id": 16,
-                "rotate": 0,
-                "translate": {
-                  "x": 992.5599975585938,
-                  "y": 431.3999938964844
-                }
-              },
-              {
-                "id": 1,
-                "rotate": 0,
-                "translate": {
-                  "x": 398.02001953125,
-                  "y": 309.0899963378906
-                }
-              },
-              {
-                "id": 0,
-                "rotate": 0,
-                "translate": {
-                  "x": 511.739990234375,
-                  "y": 309.0899963378906
-                }
-              },
-              {
-                "id": 18,
                 "rotate": 270,
                 "translate": {
-                  "x": 386.2799987792969,
-                  "y": 1181.0400390625
+                  "x": 385.5,
+                  "y": 301.6300048828125
                 }
               },
               {
-                "id": 22,
-                "rotate": 0,
+                "id": 21,
+                "rotate": 90,
                 "translate": {
-                  "x": 1038.56005859375,
-                  "y": 431.3999938964844
+                  "x": 385.5,
+                  "y": 387.80999755859375
+                }
+              },
+              {
+                "id": 19,
+                "rotate": 90,
+                "translate": {
+                  "x": 385.5,
+                  "y": 473.9900207519531
+                }
+              },
+              {
+                "id": 14,
+                "rotate": 270,
+                "translate": {
+                  "x": 385.5,
+                  "y": 552.0800170898438
                 }
               },
               {
                 "id": 15,
                 "rotate": 0,
                 "translate": {
-                  "x": 1084.5400390625,
-                  "y": 431.3999938964844
+                  "x": 814.0899658203125,
+                  "y": 385.5
                 }
               },
               {
-                "id": 19,
+                "id": 11,
+                "rotate": 270,
+                "translate": {
+                  "x": 296.5,
+                  "y": 633.8800048828125
+                }
+              },
+              {
+                "id": 5,
+                "rotate": 270,
+                "translate": {
+                  "x": 296.5,
+                  "y": 727.5
+                }
+              },
+              {
+                "id": 0,
                 "rotate": 0,
                 "translate": {
-                  "x": 1130.510009765625,
-                  "y": 431.4000244140625
+                  "x": 903.989990234375,
+                  "y": 283.9000244140625
                 }
               },
               {
-                "id": 13,
+                "id": 3,
                 "rotate": 180,
                 "translate": {
-                  "x": 1176.5,
-                  "y": 431.4000244140625
+                  "x": 997.6099853515625,
+                  "y": 283.89996337890625
                 }
               },
               {
-                "id": 21,
+                "id": 18,
+                "rotate": 180,
+                "translate": {
+                  "x": 1087.510009765625,
+                  "y": 385.5
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 270,
+                "translate": {
+                  "x": 283.9000244140625,
+                  "y": 821.1199951171875
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 90,
+                "translate": {
+                  "x": 385.5,
+                  "y": 902.9199829101562
+                }
+              },
+              {
+                "id": 2,
                 "rotate": 0,
                 "translate": {
-                  "x": 1222.47998046875,
-                  "y": 431.3999938964844
+                  "x": 1177.409912109375,
+                  "y": 296.5
+                }
+              },
+              {
+                "id": 20,
+                "rotate": 270,
+                "translate": {
+                  "x": 385.5,
+                  "y": 972.9099731445312
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 90,
+                "translate": {
+                  "x": 884.2000732421875,
+                  "y": 821.1199951171875
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 270,
+                "translate": {
+                  "x": 283.9000244140625,
+                  "y": 1054.719970703125
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 270,
+                "translate": {
+                  "x": 851.7000122070312,
+                  "y": 1054.719970703125
+                }
+              },
+              {
+                "id": 9,
+                "rotate": 90,
+                "translate": {
+                  "x": 283.89996337890625,
+                  "y": 1148.3399658203125
+                }
+              },
+              {
+                "id": 23,
+                "rotate": 90,
+                "translate": {
+                  "x": 953.2900390625,
+                  "y": 1136.530029296875
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 90,
+                "translate": {
+                  "x": 1054.9000244140625,
+                  "y": 961.0999755859375
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 0,
+                "translate": {
+                  "x": 1271.0299072265625,
+                  "y": 630.3800048828125
                 }
               }
             ]
@@ -13359,7 +13326,7 @@
                 }
               },
               {
-                "id": 1,
+                "id": 2,
                 "rotate": 180,
                 "translate": {
                   "x": 851.699951171875,
@@ -13375,11 +13342,11 @@
                 }
               },
               {
-                "id": 2,
-                "rotate": 270,
+                "id": 1,
+                "rotate": 90,
                 "translate": {
-                  "x": 925.489990234375,
-                  "y": 900.9000244140625
+                  "x": 925.5,
+                  "y": 900.8900146484375
                 }
               }
             ]

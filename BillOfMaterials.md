@@ -2,9 +2,9 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Everbilt 3/8 in.-16 x 10 in. zinc-plated carriage bolt (belt anchor pin)|4|$8.84|https://www.homedepot.com/p/Everbilt-3-8-in-16-x-10-in-Zinc-Plated-Carriage-Bolt-800366/204633647|
+|Everbilt 3/8 in x 4 ft plain steel round rod, cut into four 12 in anchor pins|1|$10.92|https://www.homedepot.com/p/Everbilt-3-8-in-x-4-ft-Plain-Steel-Solid-Round-Rod-0008/332734010|
 |Hillman 3/8 in x 3 in single-hole clevis pins, 5-pack (beam lock; add hitch pin clips)|1|$8.48|https://www.homedepot.com/p/Hillman-3-8-in-x-3-in-Single-Hole-Clevis-Pin-5-Pack-883479/204726495|
 |Drawer Slide 22 inches|4|$152.00|https://www.mcmaster.com/11435A14/|
 |Global GSC-037-Z 3/8 in bore set-screw shaft collar, zinc-plated steel|4|$5.80|https://www.zoro.com/global-gsc-037-z-set-screw-collar-gsc-037-z/i/G6759200/|
 |POWERTEC 17216N 6 in dual-locking swivel plate casters, polyurethane (4-pack)|1|$50.00|https://www.zoro.com/powertec-6-in-swivel-caster-wheels-with-dual-locking-brake-1390-lbs-load-heavy-duty-industrial-grade-4pk-17216n/i/G015878066/|
-|Total: |14|$225.12| |
+|Total: |11|$227.20| |
