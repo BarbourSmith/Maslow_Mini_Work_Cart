@@ -11080,8 +11080,8 @@
             },
             {
               "atomType": "ExtractTag",
-              "x": 0.3406,
-              "y": 0.5,
+              "x": 0.1275,
+              "y": 0.4,
               "uniqueID": "id-8659",
               "name": "Extract panel saw 18mm, panel saw + cnc 18mm",
               "ioValues": [
@@ -11100,8 +11100,8 @@
             },
             {
               "atomType": "CutOrient",
-              "x": 0.5537,
-              "y": 0.5,
+              "x": 0.3406,
+              "y": 0.4,
               "uniqueID": "id-8660",
               "name": "Cut Orient",
               "ioValues": [
@@ -11422,8 +11422,8 @@
             },
             {
               "atomType": "CutLayout",
-              "x": 0.7669,
-              "y": 0.5,
+              "x": 0.5537,
+              "y": 0.4,
               "uniqueID": "id-8661",
               "name": "Cut Layout",
               "ioValues": [
@@ -11740,28 +11740,1509 @@
               "options": []
             },
             {
-              "atomType": "Text",
-              "x": 0.1275,
-              "y": 0.1333,
-              "uniqueID": "id-8722",
-              "ioValues": [
+              "atomType": "Molecule",
+              "x": 0.5537,
+              "y": 0.6,
+              "uniqueID": "id-8887",
+              "name": "Guide Drawings",
+              "topLevel": false,
+              "allAtoms": [
                 {
-                  "name": "Font Size",
-                  "ioValue": 60
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-8889",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
                 },
                 {
-                  "name": "Text",
-                  "ioValue": "TOP SKIN",
-                  "currentEquation": "TOP SKIN"
+                  "atomType": "Molecule",
+                  "x": 0.05,
+                  "y": 0.4,
+                  "uniqueID": "id-8891",
+                  "name": "Header",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-8893",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Text",
+                      "x": 0.05,
+                      "y": 0.3,
+                      "uniqueID": "id-8895",
+                      "ioValues": [
+                        {
+                          "name": "Font Size",
+                          "ioValue": 90
+                        },
+                        {
+                          "name": "Text",
+                          "ioValue": "TRACK SAW CUT GUIDE",
+                          "currentEquation": "TRACK SAW CUT GUIDE"
+                        },
+                        {
+                          "name": "Font Family",
+                          "ioValue": "ROBOTO",
+                          "currentEquation": "ROBOTO"
+                        }
+                      ],
+                      "fontFamily": "ROBOTO",
+                      "selectedFontIndex": 0
+                    },
+                    {
+                      "atomType": "Text",
+                      "x": 0.05,
+                      "y": 0.5,
+                      "uniqueID": "id-8900",
+                      "ioValues": [
+                        {
+                          "name": "Font Size",
+                          "ioValue": 38
+                        },
+                        {
+                          "name": "Text",
+                          "ioValue": "Cut in the numbered order. Sizes in inches, 1/8 in kerf.",
+                          "currentEquation": "Cut in the numbered order. Sizes in inches, 1/8 in kerf."
+                        },
+                        {
+                          "name": "Font Family",
+                          "ioValue": "ROBOTO",
+                          "currentEquation": "ROBOTO"
+                        }
+                      ],
+                      "fontFamily": "ROBOTO",
+                      "selectedFontIndex": 0
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.36,
+                      "y": 0.3,
+                      "uniqueID": "id-8905",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1219.2
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 3053.6
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.36,
+                      "y": 0.5,
+                      "uniqueID": "id-8911",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1219.2
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 2973.6
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.67,
+                      "y": 0.5,
+                      "uniqueID": "id-8917",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Text",
+                      "x": 0.05,
+                      "y": 0.7,
+                      "uniqueID": "id-8947",
+                      "ioValues": [
+                        {
+                          "name": "Font Size",
+                          "ioValue": 38
+                        },
+                        {
+                          "name": "Text",
+                          "ioValue": "Parts marked + CNC get their holes and slots on the CNC after sawing.",
+                          "currentEquation": "Parts marked + CNC get their holes and slots on the CNC after sawing."
+                        },
+                        {
+                          "name": "Font Family",
+                          "ioValue": "ROBOTO",
+                          "currentEquation": "ROBOTO"
+                        }
+                      ],
+                      "fontFamily": "ROBOTO",
+                      "selectedFontIndex": 0
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.36,
+                      "y": 0.7,
+                      "uniqueID": "id-8952",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": -1219.2
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 2913.6
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-8895",
+                      "ap2ID": "id-8905"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-8900",
+                      "ap2ID": "id-8911"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-8905",
+                      "ap2ID": "id-8917"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-8911",
+                      "ap2ID": "id-8917"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-8917",
+                      "ap2ID": "id-8893"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-8947",
+                      "ap2ID": "id-8952"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-8952",
+                      "ap2ID": "id-8917"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 },
                 {
-                  "name": "Font Family",
-                  "ioValue": "ROBOTO",
-                  "currentEquation": "ROBOTO"
+                  "atomType": "Assembly",
+                  "x": 0.236,
+                  "y": 0.5,
+                  "uniqueID": "id-8923",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.422,
+                  "y": 0.5,
+                  "uniqueID": "id-8928",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 1
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.608,
+                  "y": 0.5,
+                  "uniqueID": "id-8932",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 18.5
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.794,
+                  "y": 0.5,
+                  "uniqueID": "id-8938",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Black"
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.05,
+                  "y": 0.6,
+                  "uniqueID": "id-8959",
+                  "name": "Sheet 1",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5722,
+                      "uniqueID": "id-8961",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.05,
+                      "y": 0.2722,
+                      "uniqueID": "id-8963",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 2450.4
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 1231.2
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.05,
+                      "y": 0.4722,
+                      "uniqueID": "id-8967",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 2438.4
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 1219.2
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Difference",
+                      "x": 0.2825,
+                      "y": 0.3722,
+                      "uniqueID": "id-8971",
+                      "ioValues": [
+                        {
+                          "name": "retain",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "remove",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.515,
+                      "y": 0.3722,
+                      "uniqueID": "id-8975",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 1974
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.515,
+                      "y": 0.5722,
+                      "uniqueID": "id-8981",
+                      "name": "Title and Steps",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-8983",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.1333,
+                          "uniqueID": "id-8985",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 56
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "SHEET 1 OF 3  -  96 x 48 x 3/4 PLYWOOD",
+                              "currentEquation": "SHEET 1 OF 3  -  96 x 48 x 3/4 PLYWOOD"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.36,
+                          "y": 0.1333,
+                          "uniqueID": "id-8990",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -1219.2
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2783.6
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.4444,
+                          "uniqueID": "id-8996",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 34
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "1) Rip 28: TOP SKIN, CENTER DIVIDER, SHELF",
+                              "currentEquation": "1) Rip 28: TOP SKIN, CENTER DIVIDER, SHELF"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.36,
+                          "y": 0.4444,
+                          "uniqueID": "id-9001",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -1219.2
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2708.6
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.7556,
+                          "uniqueID": "id-9007",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 34
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "2) Rip DIVIDER and SHELF to 27-5/16",
+                              "currentEquation": "2) Rip DIVIDER and SHELF to 27-5/16"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.36,
+                          "y": 0.7556,
+                          "uniqueID": "id-9012",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -420.3
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2708.6
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.2889,
+                          "uniqueID": "id-9018",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 34
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "3) Rip 19-3/4: BACK PANEL",
+                              "currentEquation": "3) Rip 19-3/4: BACK PANEL"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.36,
+                          "y": 0.2889,
+                          "uniqueID": "id-9023",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 248.3
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2708.6
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.6,
+                          "uniqueID": "id-9029",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 34
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "4) From the leftover rip 7: CENTER RIB, SLEEVE GUIDE",
+                              "currentEquation": "4) From the leftover rip 7: CENTER RIB, SLEEVE GUIDE"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.36,
+                          "y": 0.6,
+                          "uniqueID": "id-9034",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -1219.2
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2643.6
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.9111,
+                          "uniqueID": "id-9040",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 34
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "5) Rip 6-15/16: ARM LAYER",
+                              "currentEquation": "5) Rip 6-15/16: ARM LAYER"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.36,
+                          "y": 0.9111,
+                          "uniqueID": "id-9045",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -302.5
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2643.6
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.67,
+                          "y": 0.5,
+                          "uniqueID": "id-9051",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape4",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape5",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape6",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape7",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-8985",
+                          "ap2ID": "id-8990"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-8990",
+                          "ap2ID": "id-9051"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-8996",
+                          "ap2ID": "id-9001"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-9001",
+                          "ap2ID": "id-9051"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9007",
+                          "ap2ID": "id-9012"
+                        },
+                        {
+                          "ap2Name": "Shape3",
+                          "ap1ID": "id-9012",
+                          "ap2ID": "id-9051"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9018",
+                          "ap2ID": "id-9023"
+                        },
+                        {
+                          "ap2Name": "Shape4",
+                          "ap1ID": "id-9023",
+                          "ap2ID": "id-9051"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9029",
+                          "ap2ID": "id-9034"
+                        },
+                        {
+                          "ap2Name": "Shape5",
+                          "ap1ID": "id-9034",
+                          "ap2ID": "id-9051"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9040",
+                          "ap2ID": "id-9045"
+                        },
+                        {
+                          "ap2Name": "Shape6",
+                          "ap1ID": "id-9045",
+                          "ap2ID": "id-9051"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-9051",
+                          "ap2ID": "id-8983"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.515,
+                      "y": 0.7722,
+                      "uniqueID": "id-9061",
+                      "name": "Part Labels",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-9063",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.1333,
+                          "uniqueID": "id-9065",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 60
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "BACK PANEL  50-9/16 x 19-3/4",
+                              "currentEquation": "BACK PANEL  50-9/16 x 19-3/4"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.3926,
+                          "uniqueID": "id-9070",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 40
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "CENTER DIVIDER  27-5/16 x 19-3/4",
+                              "currentEquation": "CENTER DIVIDER  27-5/16 x 19-3/4"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.2825,
+                          "y": 0.3926,
+                          "uniqueID": "id-9075",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 90
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.7815,
+                          "uniqueID": "id-9081",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 58
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "SHELF  27-5/16 x 23-3/4",
+                              "currentEquation": "SHELF  27-5/16 x 23-3/4"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.2825,
+                          "y": 0.7815,
+                          "uniqueID": "id-9086",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 90
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.9111,
+                          "uniqueID": "id-9092",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 60
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "TOP SKIN  52 x 28  + CNC",
+                              "currentEquation": "TOP SKIN  52 x 28  + CNC"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.263,
+                          "uniqueID": "id-9097",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 40
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "CENTER RIB  26-9/16 x 7",
+                              "currentEquation": "CENTER RIB  26-9/16 x 7"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.5222,
+                          "uniqueID": "id-9102",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 38
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "SLEEVE GUIDE  17 x 7",
+                              "currentEquation": "SLEEVE GUIDE  17 x 7"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Text",
+                          "x": 0.05,
+                          "y": 0.6519,
+                          "uniqueID": "id-9107",
+                          "ioValues": [
+                            {
+                              "name": "Font Size",
+                              "ioValue": 36
+                            },
+                            {
+                              "name": "Text",
+                              "ioValue": "ARM LAYER  29-7/8 x 6-15/16",
+                              "currentEquation": "ARM LAYER  29-7/8 x 6-15/16"
+                            },
+                            {
+                              "name": "Font Family",
+                              "ioValue": "ROBOTO",
+                              "currentEquation": "ROBOTO"
+                            }
+                          ],
+                          "fontFamily": "ROBOTO",
+                          "selectedFontIndex": 0
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.2825,
+                          "y": 0.1333,
+                          "uniqueID": "id-9112",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -991.3
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2308.3
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.515,
+                          "y": 0.487,
+                          "uniqueID": "id-9118",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 369.8
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1400
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.515,
+                          "y": 0.6648,
+                          "uniqueID": "id-9124",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 931.8
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1395.5
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.2825,
+                          "y": 0.9111,
+                          "uniqueID": "id-9130",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -901.5
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1394.4
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.2825,
+                          "y": 0.263,
+                          "uniqueID": "id-9136",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 186.1
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2153.8
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.2825,
+                          "y": 0.5222,
+                          "uniqueID": "id-9142",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 778.4
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2154.5
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.2825,
+                          "y": 0.6519,
+                          "uniqueID": "id-9148",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 209.3
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 2272.3
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.7475,
+                          "y": 0.5,
+                          "uniqueID": "id-9154",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape4",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape5",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape6",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape7",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape8",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9065",
+                          "ap2ID": "id-9112"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9070",
+                          "ap2ID": "id-9075"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9075",
+                          "ap2ID": "id-9118"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9081",
+                          "ap2ID": "id-9086"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9086",
+                          "ap2ID": "id-9124"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9092",
+                          "ap2ID": "id-9130"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9097",
+                          "ap2ID": "id-9136"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9102",
+                          "ap2ID": "id-9142"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-9107",
+                          "ap2ID": "id-9148"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-9112",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-9118",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "Shape3",
+                          "ap1ID": "id-9124",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "Shape4",
+                          "ap1ID": "id-9130",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "Shape5",
+                          "ap1ID": "id-9136",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "Shape6",
+                          "ap1ID": "id-9142",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "Shape7",
+                          "ap1ID": "id-9148",
+                          "ap2ID": "id-9154"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-9154",
+                          "ap2ID": "id-9063"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.7475,
+                      "y": 0.5722,
+                      "uniqueID": "id-9165",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "retain",
+                      "ap1ID": "id-8963",
+                      "ap2ID": "id-8971"
+                    },
+                    {
+                      "ap2Name": "remove",
+                      "ap1ID": "id-8967",
+                      "ap2ID": "id-8971"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-8971",
+                      "ap2ID": "id-8975"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-8975",
+                      "ap2ID": "id-9165"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-8981",
+                      "ap2ID": "id-9165"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-9061",
+                      "ap2ID": "id-9165"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-9165",
+                      "ap2ID": "id-8961"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 }
               ],
-              "fontFamily": "ROBOTO",
-              "selectedFontIndex": 0
+              "allConnectors": [
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-8891",
+                  "ap2ID": "id-8923"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-8923",
+                  "ap2ID": "id-8928"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-8928",
+                  "ap2ID": "id-8932"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-8932",
+                  "ap2ID": "id-8938"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-8938",
+                  "ap2ID": "id-8889"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-8959",
+                  "ap2ID": "id-8923"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.7669,
+              "y": 0.5,
+              "uniqueID": "id-8941",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -11776,14 +13257,24 @@
               "ap2ID": "id-8661"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "Shape 1",
               "ap1ID": "id-8661",
-              "ap2ID": "id-8657"
+              "ap2ID": "id-8941"
             },
             {
               "ap2Name": "geometry",
               "ap1ID": "id-8673",
               "ap2ID": "id-8659"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-8887",
+              "ap2ID": "id-8941"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-8941",
+              "ap2ID": "id-8657"
             }
           ],
           "fileTypeVersion": 1
