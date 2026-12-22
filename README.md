@@ -25,20 +25,20 @@ A rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 
 - **Casters:** four 6 in dual-locking swivel casters bolted through a single 3/4 in base. Use 5/16 in carriage bolts with washers and nuts rather than lag screws, since the base is one layer.
 
 ## Cutting
-Buy three 4 x 8 sheets and one 2 x 4 ft panel of 3/4 in plywood. Every part, including the ones that go to the CNC, is a rectangle cut to its final size on a panel saw or track saw: rip each sheet into strips, then crosscut the strips, always cutting all the way through. Sizes allow a 1/8 in kerf; the millimeter sizes in the model are exact. The Cut Sheets molecule's panel saw layout shows all four boards (sheet 1 at the bottom, the 2 x 4 panel at the top).
+Buy three 4 x 8 sheets and one 2 x 4 ft panel of 3/4 in plywood. Every part, including the ones that go to the CNC, is a rectangle cut to its final size on a panel saw or track saw: rip each sheet into strips, then crosscut the strips, always cutting all the way through. Sizes allow a 1/8 in kerf; the millimeter sizes in the model are exact. Open the Cut Sheets molecule for the track saw cut guide: the four boards in cutting order (sheet 1 at the top), every part labeled with its name and size, and the rips for each board listed above it.
 
 | Board | Cuts and parts |
 |---|---|
-| Sheet 1 | Rip a 28 in strip and crosscut it: **Top Skin** 52, then 19-3/4 (rip to 27-5/16: **Center Divider**) and 23-3/4 (rip to 27-5/16: **Shelf**). Rip the other strip to 19-3/4 in: **Back Panel** 50-9/16. Rip the 45-1/4 in piece left over into a 7 in strip (**Center Rib** 26-9/16, **Sleeve Guide** 17) and a 6-15/16 in strip (**Arm Layer** 29-7/8). |
-| Sheet 2 | Rip a 28 in strip and crosscut it: **Bottom Skin** 52. Rip the 43-7/8 in end into 7, 7 and 6-15/16 in strips: **End Apron** 22 + **Sleeve Guide** 17, **End Apron** 22 + **Bolt Board** 17, and an **Arm Layer** 29-7/8. Rip the other strip to 19-3/4 in: **Rack Wall** 50-9/16, then rip the 45-1/4 in piece left over into two 6-15/16 in strips, an **Arm Layer** from each. |
-| Sheet 3 | Rip a 32-3/16 in strip and crosscut it: **Base Panel** 52, **End Panel** 19-3/4, **End Panel** 19-3/4. The last 4-1/4 in gives the four **Corner Fillers** (7 x 1-5/16). From the other strip rip 7 in: two **Long Aprons** 46. Rip what's left to 6-15/16 in: three **Arm Layers** 29-7/8. |
+| Sheet 1 | Rip a 28 in strip and crosscut it: **Top Skin** 52, then 19-3/4 (rip to 27-5/16: **Center Divider**) and 23-3/4 (rip to 27-5/16: **Shelf**). Rip the other strip to 19-3/4 in: **Back Panel** 50-9/16. Rip the 45-5/16 in piece left over into a 7 in strip (**Center Rib** 26-9/16, **Sleeve Guide** 17) and a 6-15/16 in strip (**Arm Layer** 29-7/8). |
+| Sheet 2 | Rip a 28 in strip and crosscut it: **Bottom Skin** 52. Rip the 43-7/8 in end into 7, 7 and 6-15/16 in strips: **End Apron** 22 + **Sleeve Guide** 17, **End Apron** 22 + **Bolt Board** 17, and an **Arm Layer** 29-7/8. Rip the other strip to 19-3/4 in: **Rack Wall** 50-9/16, then rip the 45-5/16 in piece left over into two 6-15/16 in strips, an **Arm Layer** from each. |
+| Sheet 3 | Rip a 32-3/16 in strip and crosscut it: **Base Panel** 52, **End Panel** 19-3/4, **End Panel** 19-3/4. The 4-1/8 in tail gives the four **Corner Fillers** (7 x 1-5/16). From the other strip rip 7 in: two **Long Aprons** 46. Rip what's left to 6-15/16 in: three **Arm Layers** 29-7/8. |
 | 2 x 4 panel | Rip three 7 in strips: **Arm Layer** 29-7/8 + **Sleeve Guide** 17 (then rip the arm piece to 6-15/16), **Sleeve Guide** 17 + **Bolt Board** 17, and **Bolt Board** 17 + **Bolt Board** 17. |
 
 The corner fillers are small; cut them on a table or miter saw if the panel saw won't take pieces that size.
 
 **CNC** (after sawing; layouts in the Cut Sheets molecule)
 - The top skin, long aprons, end aprons and bolt boards go to the CNC already cut to size: the CNC adds the dog holes and corner chamfers, the apron slots and the bolt-board holes. The CNC Panels layout puts all nine on one 4 x 8 bed. Its outline cuts follow the sawn edges, so line each panel up with its outline. Everything else, including the arms, needs only a saw and a drill.
-- The panel saw layout is placed by hand to show the straight cuts. Don't press Compute Layout on it; that would re-nest the parts in shapes a panel saw can't cut.
+- The cut guide's layout (Track Saw Cut Guide, Cut Layout) is placed by hand to show the straight cuts. Don't press Compute Layout on it; that would re-nest the parts in shapes a panel saw can't cut.
 
 ## Inputs
 - `Arm_Extension` (slider, 0 to 10 in, in 2 in steps, one per bolt position): 0 pushes all four arms in, with the holders 2 in past the corners; 10 in pulls them out to the cutting position, with the belt pins 12 in past the corners. The lock knobs and the Mini placeholder's belts follow the arms.
