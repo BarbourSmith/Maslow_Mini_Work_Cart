@@ -23,7 +23,7 @@
     {
       "atomType": "Molecule",
       "x": 0.4848,
-      "y": 0.7,
+      "y": 0.74,
       "uniqueID": "id-1067",
       "name": "Cart",
       "topLevel": false,
@@ -11288,7 +11288,7 @@
     {
       "atomType": "Molecule",
       "x": 0.4848,
-      "y": 0.3,
+      "y": 0.34,
       "uniqueID": "id-2459",
       "name": "Maslow Mini Placeholder",
       "topLevel": false,
@@ -11820,7 +11820,7 @@
     {
       "atomType": "Molecule",
       "x": 0.4848,
-      "y": 0.5,
+      "y": 0.54,
       "uniqueID": "id-2614",
       "name": "Example Sheets",
       "topLevel": false,
@@ -12139,6 +12139,1593 @@
       ],
       "readMeText": "# Maslow Mini Work Cart\n\nA rolling plywood work cart for the Maslow Mini: a 24 x 48 in cutting area on a 28 x 52 in dog-hole top, belt anchors on four pull-out plywood arms, drawers and open shelves below, and a rack on the back for 24 x 48 in sheets.\n\n## Layout\n- **Top:** a two-skin torsion box like a dog-hole workbench. 3/4 in top skin with 20 mm dog holes on a 96 mm grid, 3/4 in bottom skin (also the cabinet top), and a 98 mm (3.9 in) storage space between them, reached through rounded slots in the front, back and end aprons. Corners are chamfered 3.75 in so the arms can come out of them.\n- **Anchor arms:** four arms slide out at 45 degrees from the corners. Each is two layers of 3/4 in plywood glued flat (3 in wide x 1-1/2 in thick x 33 in long). The belts pull sideways in the plane of the table, so the 3 in width takes that load. Each arm rides in a sleeve of 1/2 in plywood (two guides and a cap) inside the top box. The front-right and back-left arms run on the bottom skin; the other two hang under the top skin, so the pairs cross without touching.\n- **Anchors:** a 3/8 in pin (10 in carriage bolt through the arm and a 3-layer plywood riser, held by a shaft collar) sits 1 ft past each corner when the arm is out (Beam_Extension = 11 in) and 1 in past it when stowed. The Maslow belt end ring drops over it; it covers ring heights up to about 5 in above the top.\n- **Lock:** with the arm out, a 3/8 x 4 in clevis pin goes through the arm right outside the corner and bears on the corner face, so belt tension can't pull the arm back in. Drill a 3/8 in hole across each arm at that spot.\n- **Below:** four drawers on 22 in full-extension slides (left bay), a shelf and open storage sized for the Mini (right bay).\n- **Back:** a 3.5 in wide rack that holds 24 x 48 in sheets on edge.\n- **Casters:** four 6 in dual-locking swivel casters under a doubled 3/4 in base.\n\n## Inputs\n- `Beam_Extension` (slider, 0 to 11 in in 1 in steps): slides all four arms out. The Mini placeholder's belts follow the anchors.\n- Constants: `Cart_Length` (52 in), `Cart_Depth` (28 in), `Work_Height` (36 in to the top surface), `Ply` (18 mm), `Sheet_Bin_Depth` (3.5 in).\n\n## Notes\n- Work surface height assumes a 7.5 in caster mounting height. Check yours and adjust `Work_Height` if needed.\n- The Maslow Mini is a rough placeholder (214 mm body, 234 mm arm circle, belts to the four anchors).\n- Dog holes over the two arms that run under the top skin are left out, because the sleeves block them.\n- When cutting through stock, lay a sacrificial sheet (1/4 in MDF or similar) on the dog-hole top.\n- Plywood parts are tagged by thickness (wood 18mm, wood 12mm, wood 6mm) for cut layout.",
       "global": true
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.6499,
+      "y": 0.74,
+      "uniqueID": "id-3830",
+      "name": "Cut Sheets",
+      "ioValues": [
+        {
+          "name": "Parts",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-3832",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0187,
+          "y": 0.1136,
+          "uniqueID": "id-3834",
+          "name": "Parts",
+          "type": "geometry",
+          "options": []
+        },
+        {
+          "atomType": "ExtractTag",
+          "x": 0.1275,
+          "y": 0.3222,
+          "uniqueID": "id-3837",
+          "name": "Extract wood 18mm",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tagIndex": 0,
+          "selectedTags": [
+            "wood 18mm"
+          ],
+          "includeUntagged": false,
+          "notKeepOut": false
+        },
+        {
+          "atomType": "ExtractTag",
+          "x": 0.1275,
+          "y": 0.5222,
+          "uniqueID": "id-3840",
+          "name": "Extract wood 12mm",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tagIndex": 0,
+          "selectedTags": [
+            "wood 12mm"
+          ],
+          "includeUntagged": false,
+          "notKeepOut": false
+        },
+        {
+          "atomType": "ExtractTag",
+          "x": 0.1275,
+          "y": 0.7222,
+          "uniqueID": "id-3843",
+          "name": "Extract wood 6mm",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "tagIndex": 0,
+          "selectedTags": [
+            "wood 6mm"
+          ],
+          "includeUntagged": false,
+          "notKeepOut": false
+        },
+        {
+          "atomType": "CutOrient",
+          "x": 0.4117,
+          "y": 0.3222,
+          "uniqueID": "id-3846",
+          "name": "Cut Orient",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "orientations": [
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                0,
+                1,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                0,
+                1,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                0,
+                1,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                0,
+                1,
+                -1.11022302462516e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 132,
+              "faceCount": 134,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 12,
+              "faceNormal": [
+                0.707106781186548,
+                -0.707106781186547,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 9,
+              "faceCount": 12,
+              "faceNormal": [
+                -0.707106781186548,
+                0.707106781186547,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                -0.707106781186548,
+                -0.707106781186547,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 12,
+              "faceNormal": [
+                0.707106781186548,
+                0.707106781186547,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 16,
+              "faceCount": 18,
+              "faceNormal": [
+                0,
+                1,
+                -1.1102230246251565e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 16,
+              "faceCount": 18,
+              "faceNormal": [
+                0,
+                1,
+                -1.1102230246251565e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                -1.0000000000000004,
+                -2.2204460492503136e-16,
+                -4.930380657631324e-32
+              ]
+            },
+            {
+              "downwardFaceIndex": 10,
+              "faceCount": 12,
+              "faceNormal": [
+                -1.0000000000000004,
+                -2.2204460492503136e-16,
+                -4.930380657631324e-32
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 14,
+              "faceNormal": [
+                -1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 14,
+              "faceNormal": [
+                -1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -4.686520405326298e-17,
+                1.1314261122877003e-16,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -4.686520405326298e-17,
+                1.1314261122877003e-16,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -4.686520405326298e-17,
+                1.1314261122877003e-16,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -4.686520405326298e-17,
+                1.1314261122877003e-16,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -4.686520405326298e-17,
+                1.1314261122877003e-16,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                1.1314261122877005e-16,
+                4.686520405326299e-17,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                1.1314261122877005e-16,
+                4.686520405326299e-17,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                1.1314261122877005e-16,
+                4.686520405326299e-17,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                1.1314261122877005e-16,
+                4.686520405326299e-17,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                1.1314261122877005e-16,
+                4.686520405326299e-17,
+                1
+              ]
+            }
+          ],
+          "orientationsForHashed": 47
+        },
+        {
+          "atomType": "CutOrient",
+          "x": 0.4117,
+          "y": 0.5222,
+          "uniqueID": "id-3849",
+          "name": "Cut Orient",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "orientations": [
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
+              "faceNormal": [
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865476,
+                -0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865476,
+                -0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865476,
+                0.7071067811865475,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865476,
+                0.7071067811865475,
+                -1.1314261122877003e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                -0.7071067811865476,
+                0.7071067811865475,
+                -1.1314261122877003e-16
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                -4.686520405326298e-17,
+                1.1314261122877003e-16,
+                1
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865477,
+                -0.7071067811865475,
+                -4.686520405326299e-17
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0.7071067811865477,
+                -0.7071067811865475,
+                -4.686520405326299e-17
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                1.1314261122877005e-16,
+                4.686520405326299e-17,
+                1
+              ]
+            }
+          ],
+          "orientationsForHashed": 24
+        },
+        {
+          "atomType": "CutOrient",
+          "x": 0.4117,
+          "y": 0.7222,
+          "uniqueID": "id-3852",
+          "name": "Cut Orient",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "orientations": [
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            }
+          ],
+          "orientationsForHashed": 4
+        },
+        {
+          "atomType": "CutLayout",
+          "x": 0.6958,
+          "y": 0.3222,
+          "uniqueID": "id-3855",
+          "name": "Cut Layout",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Sheet Width",
+              "ioValue": 2438.4
+            },
+            {
+              "name": "Sheet Height",
+              "ioValue": 1219.2
+            },
+            {
+              "name": "Part Padding",
+              "ioValue": 8
+            },
+            {
+              "name": "Orientations",
+              "ioValue": 4
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
+            }
+          ],
+          "placements": [
+            [
+              {
+                "id": 6,
+                "rotate": 270,
+                "translate": {
+                  "x": 351.1000061035156,
+                  "y": 281.45001220703125
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 90,
+                "translate": {
+                  "x": 1367.0999755859375,
+                  "y": 413.54998779296875
+                }
+              },
+              {
+                "id": 20,
+                "rotate": 90,
+                "translate": {
+                  "x": 569.6500244140625,
+                  "y": 880.5999755859375
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 90,
+                "translate": {
+                  "x": 318.20001220703125,
+                  "y": 755.239990234375
+                }
+              },
+              {
+                "id": 21,
+                "rotate": 180,
+                "translate": {
+                  "x": 2085.5,
+                  "y": 569.6500244140625
+                }
+              },
+              {
+                "id": 37,
+                "rotate": 270,
+                "translate": {
+                  "x": 423.6000061035156,
+                  "y": 976.6900024414062
+                }
+              },
+              {
+                "id": 42,
+                "rotate": 180,
+                "translate": {
+                  "x": 2181.590087890625,
+                  "y": 423.6000061035156
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 180,
+                "translate": {
+                  "x": 900.7000122070312,
+                  "y": 1005.9400024414062
+                }
+              },
+              {
+                "id": 25,
+                "rotate": 270,
+                "translate": {
+                  "x": 342.1000061035156,
+                  "y": 1072.780029296875
+                }
+              },
+              {
+                "id": 11,
+                "rotate": 90,
+                "translate": {
+                  "x": 1272.39990234375,
+                  "y": 1005.9500732421875
+                }
+              },
+              {
+                "id": 27,
+                "rotate": 90,
+                "translate": {
+                  "x": 1562.9000244140625,
+                  "y": 891.5
+                }
+              },
+              {
+                "id": 14,
+                "rotate": 0,
+                "translate": {
+                  "x": 2273.130126953125,
+                  "y": 233.10000610351562
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 180,
+                "translate": {
+                  "x": 2296.0400390625,
+                  "y": 784.3999633789062
+                }
+              },
+              {
+                "id": 28,
+                "rotate": 90,
+                "translate": {
+                  "x": 1107.800048828125,
+                  "y": 1120.4000244140625
+                }
+              },
+              {
+                "id": 34,
+                "rotate": 90,
+                "translate": {
+                  "x": 42.59000015258789,
+                  "y": 640.7899780273438
+                }
+              },
+              {
+                "id": 24,
+                "rotate": 270,
+                "translate": {
+                  "x": 1886.3299560546875,
+                  "y": 1155.0699462890625
+                }
+              },
+              {
+                "id": 19,
+                "rotate": 90,
+                "translate": {
+                  "x": 157.02999877929688,
+                  "y": 629.8800048828125
+                }
+              },
+              {
+                "id": 13,
+                "rotate": 90,
+                "translate": {
+                  "x": 461.97998046875,
+                  "y": 634.4400024414062
+                }
+              },
+              {
+                "id": 35,
+                "rotate": 0,
+                "translate": {
+                  "x": 1633.1800537109375,
+                  "y": 1058.969970703125
+                }
+              },
+              {
+                "id": 16,
+                "rotate": 180,
+                "translate": {
+                  "x": 1729.27001953125,
+                  "y": 1029.7100830078125
+                }
+              },
+              {
+                "id": 18,
+                "rotate": 90,
+                "translate": {
+                  "x": 1854.6199951171875,
+                  "y": 1048.06005859375
+                }
+              },
+              {
+                "id": 30,
+                "rotate": 270,
+                "translate": {
+                  "x": 1969.0599365234375,
+                  "y": 1058.969970703125
+                }
+              },
+              {
+                "id": 41,
+                "rotate": 180,
+                "translate": {
+                  "x": 2271.02001953125,
+                  "y": 1145.1900634765625
+                }
+              },
+              {
+                "id": 40,
+                "rotate": 0,
+                "translate": {
+                  "x": 2356.199951171875,
+                  "y": 1145.18994140625
+                }
+              },
+              {
+                "id": 31,
+                "rotate": 180,
+                "translate": {
+                  "x": 2364.66015625,
+                  "y": 423.5999755859375
+                }
+              },
+              {
+                "id": 29,
+                "rotate": 90,
+                "translate": {
+                  "x": 2364.66015625,
+                  "y": 338.4100036621094
+                }
+              },
+              {
+                "id": 46,
+                "rotate": 0,
+                "translate": {
+                  "x": 2364.659912109375,
+                  "y": 253.22999572753906
+                }
+              },
+              {
+                "id": 45,
+                "rotate": 270,
+                "translate": {
+                  "x": 2181.579833984375,
+                  "y": 1058.969970703125
+                }
+              },
+              {
+                "id": 36,
+                "rotate": 0,
+                "translate": {
+                  "x": 2364.659912109375,
+                  "y": 168.0399932861328
+                }
+              },
+              {
+                "id": 44,
+                "rotate": 0,
+                "translate": {
+                  "x": 2364.659912109375,
+                  "y": 82.85000610351562
+                }
+              }
+            ],
+            [
+              {
+                "id": 4,
+                "rotate": 90,
+                "translate": {
+                  "x": 646.9000244140625,
+                  "y": 281.45001220703125
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 270,
+                "translate": {
+                  "x": 360.1000061035156,
+                  "y": 844.3400268554688
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 1080.300048828125,
+                  "y": 844.3400268554688
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 0,
+                "translate": {
+                  "x": 1761.60009765625,
+                  "y": 351.1000061035156
+                }
+              },
+              {
+                "id": 9,
+                "rotate": 90,
+                "translate": {
+                  "x": 1758.599853515625,
+                  "y": 774.0599975585938
+                }
+              },
+              {
+                "id": 43,
+                "rotate": 0,
+                "translate": {
+                  "x": 2125.3798828125,
+                  "y": 423.6000061035156
+                }
+              },
+              {
+                "id": 38,
+                "rotate": 180,
+                "translate": {
+                  "x": 2210.56005859375,
+                  "y": 423.6000061035156
+                }
+              },
+              {
+                "id": 33,
+                "rotate": 270,
+                "translate": {
+                  "x": 1864,
+                  "y": 889.7899780273438
+                }
+              },
+              {
+                "id": 26,
+                "rotate": 0,
+                "translate": {
+                  "x": 2306.64990234375,
+                  "y": 749.47998046875
+                }
+              },
+              {
+                "id": 22,
+                "rotate": 0,
+                "translate": {
+                  "x": 1347.300048828125,
+                  "y": 298.03997802734375
+                }
+              },
+              {
+                "id": 23,
+                "rotate": 270,
+                "translate": {
+                  "x": 1705.25,
+                  "y": 985.8800048828125
+                }
+              },
+              {
+                "id": 39,
+                "rotate": 270,
+                "translate": {
+                  "x": 1482.989990234375,
+                  "y": 1081.969970703125
+                }
+              }
+            ],
+            [
+              {
+                "id": 1,
+                "rotate": 90,
+                "translate": {
+                  "x": 664.9000244140625,
+                  "y": 413.54998779296875
+                }
+              },
+              {
+                "id": 32,
+                "rotate": 0,
+                "translate": {
+                  "x": 1372.3900146484375,
+                  "y": 423.6000061035156
+                }
+              }
+            ],
+            [
+              {
+                "id": 12,
+                "rotate": 270,
+                "translate": {
+                  "x": 664.9000244140625,
+                  "y": 233.10000610351562
+                }
+              },
+              {
+                "id": 5,
+                "rotate": 90,
+                "translate": {
+                  "x": 664.9000244140625,
+                  "y": 826.300048828125
+                }
+              }
+            ],
+            [
+              {
+                "id": 15,
+                "rotate": 90,
+                "translate": {
+                  "x": 664.9000854492188,
+                  "y": 360.0999755859375
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2
+        },
+        {
+          "atomType": "CutLayout",
+          "x": 0.6958,
+          "y": 0.5222,
+          "uniqueID": "id-3863",
+          "name": "Cut Layout",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Sheet Width",
+              "ioValue": 2438.4
+            },
+            {
+              "name": "Sheet Height",
+              "ioValue": 1219.2
+            },
+            {
+              "name": "Part Padding",
+              "ioValue": 8
+            },
+            {
+              "name": "Orientations",
+              "ioValue": 12
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
+            }
+          ],
+          "placements": [
+            [
+              {
+                "id": 5,
+                "rotate": 180,
+                "translate": {
+                  "x": 56.86000061035156,
+                  "y": 296.4999694824219
+                }
+              },
+              {
+                "id": 11,
+                "rotate": 90,
+                "translate": {
+                  "x": 296.4999694824219,
+                  "y": 649.8599853515625
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 283.9000244140625,
+                  "y": 763.5799560546875
+                }
+              },
+              {
+                "id": 23,
+                "rotate": 0,
+                "translate": {
+                  "x": 648.0899658203125,
+                  "y": 385.5
+                }
+              },
+              {
+                "id": 20,
+                "rotate": 0,
+                "translate": {
+                  "x": 758.2799682617188,
+                  "y": 385.5
+                }
+              },
+              {
+                "id": 9,
+                "rotate": 0,
+                "translate": {
+                  "x": 170.5800018310547,
+                  "y": 309.0899963378906
+                }
+              },
+              {
+                "id": 14,
+                "rotate": 90,
+                "translate": {
+                  "x": 385.5,
+                  "y": 875.5299682617188
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 90,
+                "translate": {
+                  "x": 296.4999694824219,
+                  "y": 987.47998046875
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 0,
+                "translate": {
+                  "x": 868.4600219726562,
+                  "y": 385.5
+                }
+              },
+              {
+                "id": 8,
+                "rotate": 90,
+                "translate": {
+                  "x": 296.4999694824219,
+                  "y": 1101.1900634765625
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 90,
+                "translate": {
+                  "x": 876.9000244140625,
+                  "y": 987.47998046875
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 180,
+                "translate": {
+                  "x": 284.29998779296875,
+                  "y": 309.0999755859375
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 90,
+                "translate": {
+                  "x": 876.9000244140625,
+                  "y": 1101.1900634765625
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 90,
+                "translate": {
+                  "x": 1054.9000244140625,
+                  "y": 873.760009765625
+                }
+              },
+              {
+                "id": 12,
+                "rotate": 180,
+                "translate": {
+                  "x": 946.5599975585938,
+                  "y": 431.4000244140625
+                }
+              },
+              {
+                "id": 16,
+                "rotate": 0,
+                "translate": {
+                  "x": 992.5599975585938,
+                  "y": 431.3999938964844
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 0,
+                "translate": {
+                  "x": 398.02001953125,
+                  "y": 309.0899963378906
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 0,
+                "translate": {
+                  "x": 511.739990234375,
+                  "y": 309.0899963378906
+                }
+              },
+              {
+                "id": 18,
+                "rotate": 270,
+                "translate": {
+                  "x": 386.2799987792969,
+                  "y": 1181.0400390625
+                }
+              },
+              {
+                "id": 22,
+                "rotate": 0,
+                "translate": {
+                  "x": 1038.56005859375,
+                  "y": 431.3999938964844
+                }
+              },
+              {
+                "id": 15,
+                "rotate": 0,
+                "translate": {
+                  "x": 1084.5400390625,
+                  "y": 431.3999938964844
+                }
+              },
+              {
+                "id": 19,
+                "rotate": 0,
+                "translate": {
+                  "x": 1130.510009765625,
+                  "y": 431.4000244140625
+                }
+              },
+              {
+                "id": 13,
+                "rotate": 180,
+                "translate": {
+                  "x": 1176.5,
+                  "y": 431.4000244140625
+                }
+              },
+              {
+                "id": 21,
+                "rotate": 0,
+                "translate": {
+                  "x": 1222.47998046875,
+                  "y": 431.3999938964844
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2
+        },
+        {
+          "atomType": "CutLayout",
+          "x": 0.6958,
+          "y": 0.7222,
+          "uniqueID": "id-3871",
+          "name": "Cut Layout",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Sheet Width",
+              "ioValue": 2438.4
+            },
+            {
+              "name": "Sheet Height",
+              "ioValue": 1219.2
+            },
+            {
+              "name": "Part Padding",
+              "ioValue": 8
+            },
+            {
+              "name": "Orientations",
+              "ioValue": 12
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
+            }
+          ],
+          "placements": [
+            [
+              {
+                "id": 0,
+                "rotate": 180,
+                "translate": {
+                  "x": 283.8999938964844,
+                  "y": 308.4999694824219
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 180,
+                "translate": {
+                  "x": 851.699951171875,
+                  "y": 308.4999694824219
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 90,
+                "translate": {
+                  "x": 308.4999694824219,
+                  "y": 900.8900146484375
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 270,
+                "translate": {
+                  "x": 925.489990234375,
+                  "y": 900.9000244140625
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3834",
+          "ap2ID": "id-3837"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3834",
+          "ap2ID": "id-3840"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3834",
+          "ap2ID": "id-3843"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3837",
+          "ap2ID": "id-3846"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3840",
+          "ap2ID": "id-3849"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3843",
+          "ap2ID": "id-3852"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3846",
+          "ap2ID": "id-3855"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3849",
+          "ap2ID": "id-3863"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-3852",
+          "ap2ID": "id-3871"
+        }
+      ],
+      "fileTypeVersion": 1
     }
   ],
   "allConnectors": [
@@ -12146,6 +13733,11 @@
       "ap2Name": "Shape 1",
       "ap1ID": "id-1067",
       "ap2ID": "id-2667"
+    },
+    {
+      "ap2Name": "Parts",
+      "ap1ID": "id-1067",
+      "ap2ID": "id-3830"
     },
     {
       "ap2Name": "Shape2",
