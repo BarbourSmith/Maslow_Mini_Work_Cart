@@ -214,8 +214,8 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 711.2,
-                      "currentEquation": "Cart_Depth"
+                      "ioValue": 818.1,
+                      "currentEquation": "Cart_Depth + Sheet_Bin_Depth + Ply"
                     }
                   ]
                 },
@@ -253,7 +253,8 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0
+                      "ioValue": 53.45,
+                      "currentEquation": "(Sheet_Bin_Depth + Ply)/2"
                     },
                     {
                       "name": "zDist",
@@ -1012,8 +1013,8 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1320.8,
-                      "currentEquation": "Cart_Length"
+                      "ioValue": 1284.8,
+                      "currentEquation": "Cart_Length - 2*Ply"
                     },
                     {
                       "name": "y length",
@@ -1107,154 +1108,6 @@
               "fileTypeVersion": 1
             },
             {
-              "atomType": "Molecule",
-              "x": 0.05,
-              "y": 0.5865,
-              "uniqueID": "id-1663",
-              "name": "Rack End",
-              "topLevel": false,
-              "allAtoms": [
-                {
-                  "atomType": "Output",
-                  "x": 0.98,
-                  "y": 0.5,
-                  "uniqueID": "id-1665",
-                  "ioValues": [
-                    {
-                      "name": "number or geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Rectangle",
-                  "x": 0.05,
-                  "y": 0.5,
-                  "uniqueID": "id-1667",
-                  "ioValues": [
-                    {
-                      "name": "x length",
-                      "ioValue": 18,
-                      "currentEquation": "Ply"
-                    },
-                    {
-                      "name": "y length",
-                      "ioValue": 88.9,
-                      "currentEquation": "Sheet_Bin_Depth"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Extrude",
-                  "x": 0.2825,
-                  "y": 0.5,
-                  "uniqueID": "id-1671",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 501.65,
-                      "currentEquation": "Work_Height - 368.9 - 3*Ply"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.515,
-                  "y": 0.5,
-                  "uniqueID": "id-1675",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": -651.4,
-                      "currentEquation": "-(Cart_Length/2 - Ply/2)"
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 400.05,
-                      "currentEquation": "Cart_Depth/2 + Sheet_Bin_Depth/2"
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 208.5,
-                      "currentEquation": "190.5 + Ply"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Tag",
-                  "x": 0.7475,
-                  "y": 0.5,
-                  "uniqueID": "id-1681",
-                  "name": "panel saw 18mm",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ],
-                  "tags": [
-                    "panel saw 18mm"
-                  ]
-                }
-              ],
-              "allConnectors": [
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-1667",
-                  "ap2ID": "id-1671"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-1671",
-                  "ap2ID": "id-1675"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-1675",
-                  "ap2ID": "id-1681"
-                },
-                {
-                  "ap2Name": "number or geometry",
-                  "ap1ID": "id-1681",
-                  "ap2ID": "id-1665"
-                }
-              ],
-              "fileTypeVersion": 1
-            },
-            {
-              "atomType": "Move",
-              "x": 0.2825,
-              "y": 0.6309,
-              "uniqueID": "id-1684",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 1302.8,
-                  "currentEquation": "Cart_Length - Ply"
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 0
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": 0
-                }
-              ]
-            },
-            {
               "atomType": "Assembly",
               "x": 0.515,
               "y": 0.5,
@@ -1270,14 +1123,6 @@
                 },
                 {
                   "name": "Shape2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape3",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape4",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
@@ -1300,21 +1145,6 @@
             {
               "ap2Name": "Shape 1",
               "ap1ID": "id-1642",
-              "ap2ID": "id-1690"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-1663",
-              "ap2ID": "id-1684"
-            },
-            {
-              "ap2Name": "Shape2",
-              "ap1ID": "id-1663",
-              "ap2ID": "id-1690"
-            },
-            {
-              "ap2Name": "Shape3",
-              "ap1ID": "id-1684",
               "ap2ID": "id-1690"
             },
             {
@@ -5370,7 +5200,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 457.2
+                          "ioValue": 431.8
                         },
                         {
                           "name": "y length",
@@ -5407,7 +5237,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -340.25
+                          "ioValue": -327.55
                         },
                         {
                           "name": "yDist",
@@ -5526,7 +5356,7 @@
                           "ioValues": [
                             {
                               "name": "x length",
-                              "ioValue": 457.2
+                              "ioValue": 431.8
                             },
                             {
                               "name": "y length",
@@ -5546,7 +5376,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -321.2
+                              "ioValue": -308.5
                             },
                             {
                               "name": "yDist",
@@ -7514,131 +7344,6 @@
                                   "ioValue": 0
                                 }
                               ]
-                            },
-                            {
-                              "atomType": "Rectangle",
-                              "x": 0.05,
-                              "y": 0.4931,
-                              "uniqueID": "id-3911",
-                              "ioValues": [
-                                {
-                                  "name": "x length",
-                                  "ioValue": 76.2
-                                },
-                                {
-                                  "name": "y length",
-                                  "ioValue": 52.4
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Move",
-                              "x": 0.2825,
-                              "y": 0.4931,
-                              "uniqueID": "id-3915",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "xDist",
-                                  "ioValue": 50.8
-                                },
-                                {
-                                  "name": "yDist",
-                                  "ioValue": 176.2
-                                },
-                                {
-                                  "name": "zDist",
-                                  "ioValue": 0
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Rectangle",
-                              "x": 0.05,
-                              "y": 0.6931,
-                              "uniqueID": "id-3921",
-                              "ioValues": [
-                                {
-                                  "name": "x length",
-                                  "ioValue": 33.941125496954285
-                                },
-                                {
-                                  "name": "y length",
-                                  "ioValue": 33.941125496954285
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Rotate",
-                              "x": 0.2825,
-                              "y": 0.6931,
-                              "uniqueID": "id-3925",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "x-axis degrees",
-                                  "ioValue": 0
-                                },
-                                {
-                                  "name": "y-axis degrees",
-                                  "ioValue": 0
-                                },
-                                {
-                                  "name": "z-axis degrees",
-                                  "ioValue": 45
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Move",
-                              "x": 0.515,
-                              "y": 0.5856,
-                              "uniqueID": "id-3931",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "xDist",
-                                  "ioValue": 12.7
-                                },
-                                {
-                                  "name": "yDist",
-                                  "ioValue": 177.4
-                                },
-                                {
-                                  "name": "zDist",
-                                  "ioValue": 0
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Fusion",
-                              "x": 0.7475,
-                              "y": 0.5,
-                              "uniqueID": "id-3937",
-                              "ioValues": [
-                                {
-                                  "name": "Shape 1",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "Shape2",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "Shape3",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                }
-                              ],
-                              "unionType": "Fusion"
                             }
                           ],
                           "allConnectors": [
@@ -7648,38 +7353,8 @@
                               "ap2ID": "id-3905"
                             },
                             {
-                              "ap2Name": "Shape 1",
-                              "ap1ID": "id-3905",
-                              "ap2ID": "id-3937"
-                            },
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-3911",
-                              "ap2ID": "id-3915"
-                            },
-                            {
-                              "ap2Name": "Shape2",
-                              "ap1ID": "id-3915",
-                              "ap2ID": "id-3937"
-                            },
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-3921",
-                              "ap2ID": "id-3925"
-                            },
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-3925",
-                              "ap2ID": "id-3931"
-                            },
-                            {
-                              "ap2Name": "Shape3",
-                              "ap1ID": "id-3931",
-                              "ap2ID": "id-3937"
-                            },
-                            {
                               "ap2Name": "number or geometry",
-                              "ap1ID": "id-3937",
+                              "ap1ID": "id-3905",
                               "ap2ID": "id-3899"
                             }
                           ],
@@ -7731,7 +7406,7 @@
                           "x": 0.794,
                           "y": 0.5,
                           "uniqueID": "id-3954",
-                          "name": "cnc arm 18mm",
+                          "name": "panel saw 18mm",
                           "ioValues": [
                             {
                               "name": "geometry",
@@ -7739,7 +7414,7 @@
                             }
                           ],
                           "tags": [
-                            "cnc arm 18mm"
+                            "panel saw 18mm"
                           ]
                         },
                         {
@@ -8699,7 +8374,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 8
+                                  "ioValue": 33
                                 }
                               ]
                             },
@@ -8723,7 +8398,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0
+                                  "ioValue": -25
                                 }
                               ]
                             }
@@ -8983,7 +8658,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 80
+                                  "ioValue": 100
                                 }
                               ]
                             },
@@ -9011,7 +8686,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 8
+                                  "ioValue": 33
                                 }
                               ]
                             },
@@ -9035,7 +8710,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0
+                                  "ioValue": -25
                                 }
                               ]
                             },
@@ -9059,7 +8734,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 0
+                                  "ioValue": -25
                                 }
                               ]
                             },
@@ -9090,6 +8765,32 @@
                                   "ioValue": "__GEOMETRY_INPUT__"
                                 }
                               ]
+                            },
+                            {
+                              "atomType": "Move",
+                              "x": 0.4025,
+                              "y": 0.3843,
+                              "uniqueID": "id-6988",
+                              "ioValues": [
+                                {
+                                  "name": "geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "xDist",
+                                  "ioValue": 0,
+                                  "currentEquation": "0"
+                                },
+                                {
+                                  "name": "yDist",
+                                  "ioValue": 0,
+                                  "currentEquation": "0"
+                                },
+                                {
+                                  "name": "zDist",
+                                  "ioValue": -20
+                                }
+                              ]
                             }
                           ],
                           "allConnectors": [
@@ -9099,9 +8800,9 @@
                               "ap2ID": "id-4240"
                             },
                             {
-                              "ap2Name": "Shape 1",
+                              "ap2Name": "geometry",
                               "ap1ID": "id-4240",
-                              "ap2ID": "id-4263"
+                              "ap2ID": "id-6988"
                             },
                             {
                               "ap2Name": "geometry",
@@ -9132,6 +8833,11 @@
                               "ap2Name": "number or geometry",
                               "ap1ID": "id-4263",
                               "ap2ID": "id-4235"
+                            },
+                            {
+                              "ap2Name": "Shape 1",
+                              "ap1ID": "id-6988",
+                              "ap2ID": "id-4263"
                             }
                           ],
                           "fileTypeVersion": 1
@@ -9572,7 +9278,7 @@
                             },
                             {
                               "name": "height",
-                              "ioValue": 32
+                              "ioValue": 57
                             }
                           ]
                         },
@@ -9596,7 +9302,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": -24
+                              "ioValue": -49
                             }
                           ]
                         },
@@ -9696,28 +9402,28 @@
                             },
                             {
                               "name": "Item Name",
-                              "ioValue": "#10 x 1-1/4 in zinc Phillips flat head wood screws, 100-pack (belt holders)",
-                              "currentEquation": "#10 x 1-1/4 in zinc Phillips flat head wood screws, 100-pack (belt holders)"
+                              "ioValue": "Everbilt #10 x 2-1/4 in zinc Phillips flat head wood screws, 4-pack (belt holders)",
+                              "currentEquation": "Everbilt #10 x 2-1/4 in zinc Phillips flat head wood screws, 4-pack (belt holders)"
                             },
                             {
                               "name": "Number Needed",
-                              "ioValue": 0.125
+                              "ioValue": 0.25
                             },
                             {
                               "name": "Cost (USD)",
-                              "ioValue": 1.43375
+                              "ioValue": 0.345
                             },
                             {
                               "name": "Source Link",
-                              "ioValue": "https://www.homedepot.com/p/10-x-1-1-4-in-Zinc-Plated-Phillips-Flat-Head-Wood-Screw-100-Pack-801892/204275484",
-                              "currentEquation": "https://www.homedepot.com/p/10-x-1-1-4-in-Zinc-Plated-Phillips-Flat-Head-Wood-Screw-100-Pack-801892/204275484"
+                              "ioValue": "https://www.homedepot.com/p/Everbilt-10-x-2-1-4-in-Phillips-Flat-Head-Zinc-Plated-Wood-Screw-4-Pack-807561/204587423",
+                              "currentEquation": "https://www.homedepot.com/p/Everbilt-10-x-2-1-4-in-Phillips-Flat-Head-Zinc-Plated-Wood-Screw-4-Pack-807561/204587423"
                             }
                           ],
                           "BOMitem": {
-                            "BOMitemName": "#10 x 1-1/4 in zinc Phillips flat head wood screws, 100-pack (belt holders)",
-                            "numberNeeded": 0.125,
-                            "costUSD": 1.43375,
-                            "source": "https://www.homedepot.com/p/10-x-1-1-4-in-Zinc-Plated-Phillips-Flat-Head-Wood-Screw-100-Pack-801892/204275484"
+                            "BOMitemName": "Everbilt #10 x 2-1/4 in zinc Phillips flat head wood screws, 4-pack (belt holders)",
+                            "numberNeeded": 0.25,
+                            "costUSD": 0.345,
+                            "source": "https://www.homedepot.com/p/Everbilt-10-x-2-1-4-in-Phillips-Flat-Head-Zinc-Plated-Wood-Screw-4-Pack-807561/204587423"
                           }
                         }
                       ],
@@ -11351,25 +11057,6 @@
         {
           "atomType": "ExtractTag",
           "x": 0.1275,
-          "y": 0.3222,
-          "uniqueID": "id-3837",
-          "name": "Extract cnc arm 18mm",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "tagIndex": 0,
-          "selectedTags": [
-            "cnc arm 18mm"
-          ],
-          "includeUntagged": false,
-          "notKeepOut": false
-        },
-        {
-          "atomType": "ExtractTag",
-          "x": 0.1275,
           "y": 0.5222,
           "uniqueID": "id-3840",
           "name": "Extract panel saw + cnc 18mm",
@@ -11406,94 +11093,6 @@
           ],
           "includeUntagged": false,
           "notKeepOut": false
-        },
-        {
-          "atomType": "CutOrient",
-          "x": 0.4117,
-          "y": 0.3222,
-          "uniqueID": "id-3846",
-          "name": "Cut Orient",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "orientations": [
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                0.49999999999999994,
-                0.8660254037844387,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                0.49999999999999994,
-                0.8660254037844387,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                -0.49999999999999994,
-                -0.8660254037844388,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                -0.49999999999999994,
-                -0.8660254037844388,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                -0.49999999999999994,
-                0.8660254037844387,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                -0.49999999999999994,
-                0.8660254037844387,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                0.49999999999999994,
-                -0.8660254037844388,
-                -1.11022302462516e-16
-              ]
-            },
-            {
-              "downwardFaceIndex": 13,
-              "faceCount": 15,
-              "faceNormal": [
-                0.49999999999999994,
-                -0.8660254037844388,
-                -1.11022302462516e-16
-              ]
-            }
-          ],
-          "orientationsForHashed": 8
         },
         {
           "atomType": "CutOrient",
@@ -11931,122 +11530,6 @@
             }
           ],
           "orientationsForHashed": 36
-        },
-        {
-          "atomType": "CutLayout",
-          "x": 0.6944,
-          "y": 0.3072,
-          "uniqueID": "id-3855",
-          "name": "Cut Layout",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Sheet Width",
-              "ioValue": 215.9
-            },
-            {
-              "name": "Sheet Height",
-              "ioValue": 787.4
-            },
-            {
-              "name": "Part Padding",
-              "ioValue": 2
-            },
-            {
-              "name": "Orientations",
-              "ioValue": 4
-            },
-            {
-              "name": "Search Time (minutes)",
-              "ioValue": 1
-            }
-          ],
-          "placements": [
-            [
-              {
-                "id": 7,
-                "rotate": 0,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 0,
-                "rotate": 0,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 5,
-                "rotate": 180,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 6,
-                "rotate": 180,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 3,
-                "rotate": 180,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 2,
-                "rotate": 180,
-                "translate": {
-                  "x": 102.19000244140625,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 1,
-                "rotate": 0,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ],
-            [
-              {
-                "id": 4,
-                "rotate": 0,
-                "translate": {
-                  "x": 102.19999694824219,
-                  "y": 380.95001220703125
-                }
-              }
-            ]
-          ],
-          "placementsVersion": 2
         },
         {
           "atomType": "CutLayout",
@@ -12490,22 +11973,12 @@
         {
           "ap2Name": "geometry",
           "ap1ID": "id-3834",
-          "ap2ID": "id-3837"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-3834",
           "ap2ID": "id-3840"
         },
         {
           "ap2Name": "geometry",
           "ap1ID": "id-3834",
           "ap2ID": "id-3843"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-3837",
-          "ap2ID": "id-3846"
         },
         {
           "ap2Name": "geometry",
@@ -12516,11 +11989,6 @@
           "ap2Name": "geometry",
           "ap1ID": "id-3843",
           "ap2ID": "id-3852"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-3846",
-          "ap2ID": "id-3855"
         },
         {
           "ap2Name": "geometry",
