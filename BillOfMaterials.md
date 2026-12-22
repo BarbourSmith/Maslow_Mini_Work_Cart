@@ -2,3 +2,6 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|6 in total-lock swivel plate caster, polyurethane wheel, 4 x 4-1/2 in plate|4|$0.00||
+|Drawer Slide 22 inches|4|$152.00|https://www.mcmaster.com/11435A14/|
+|Total: |8|$152.00| |
